@@ -311,6 +311,7 @@ Rows live in Cloudflare Workers Analytics Engine. Rows expire after 90 days. ctr
 | `key_pasted` | Mac app (screen) | `result`: ok, bad, expired, conflict | A key was pasted and the engine answered. Never the key. | Yes |
 | `exp_exposed` | Mac app (screen) | `exp`: pro\_headline | An experiment variant was rendered. The variant rides in x. | No |
 | `site_download_click` | ctrlall.app | `via`: direct, pricing, other | /download was opened. | Yes |
+| `site_channel_visit` | ctrlall.app | `channel`: ig, yt, hn, ph, reddit, x, email | A channel link (/r/<channel>) was opened. | No |
 | `site_checkout_click` | ctrlall.app | `plan`: monthly, yearly, founders | A pricing-page checkout link was followed (/buy/<plan>). | Yes |
 | `site_gate_signed_in` | ctrlall.app | none | The download gate accepted a Google sign-in. | No |
 | `key_minted` | ctrlall.app | `plan`: monthly, yearly, founders | A licence key was issued after payment. | Yes |
@@ -403,7 +404,7 @@ The app also downloads the list of models each engine offers from this site (`ct
 
 **Waitlists.** When you join a waitlist on this site, we add the email address you type to the same release-news list.
 
-**Site counts.** The site counts a few events, such as a press of the download button, in Cloudflare Workers Analytics Engine. They hold no visitor id. Some may be copied to Google Analytics.
+**Site counts.** The site counts a few events, such as a press of the download button or a visit through a campaign link (`ctrlall.app/r/<channel>`, which stores only the channel name), in Cloudflare Workers Analytics Engine. They hold no visitor id. Some may be copied to Google Analytics.
 
 ## Pro payments
 
