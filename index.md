@@ -3,9 +3,9 @@
 > Humans and coding agents in one shared flow. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-11-20
+Last updated: 2026-11-27
 
-## Run coding agents as a team.
+## Every coding agent you pay for, in one inbox, with your team, from your pocket.
 
 Run Claude Code or Codex on your Mac. Your teammates pair their own phones, take a role, and watch, steer and approve the same session, from anywhere. No calls, no screen shares, no prompt handoffs.
 

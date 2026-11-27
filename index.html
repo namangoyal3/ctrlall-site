@@ -107,7 +107,7 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 
 /* hero: the headline rises word by word, then the product plays itself */
 .hero{padding:clamp(56px,7vw,88px) 0 0;text-align:center}
-.hero .h1{max-width:12em;margin-inline:auto}
+.hero .h1{max-width:16em;margin-inline:auto;font-size:clamp(30px,4.3vw,58px);line-height:1.06;letter-spacing:-.035em;text-wrap:initial}
 .hero .h1 .w{animation:rise .9s var(--ease) both;animation-delay:calc(.08s * var(--i))}
 .lede{margin:22px auto 0;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);max-width:30em;text-wrap:balance;animation:up .9s var(--ease) .6s both}
 .ctas{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:up .9s var(--ease) .75s both}
@@ -228,7 +228,12 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .feature-art > img{width:68px;height:68px;filter:invert(.88)}
 .feature-art.providers{flex-wrap:wrap;padding:20px;gap:8px}
 .feature-art.providers img{width:42px;height:42px;padding:4px;border-radius:11px;background:#fff;filter:none}
-.feature-art.phone-preview img{width:148px;height:auto;align-self:flex-start;filter:none;border:3px solid var(--line);border-radius:18px;margin-top:14px}
+.caps .bento{gap:0 clamp(28px,4vw,56px);border-top:1px solid var(--line-2)}
+.caps .tile{background:none;border:0;border-bottom:1px solid var(--line-2);border-radius:0;padding:26px 0 28px;overflow:visible}
+.caps .feature-art{height:auto;border:0;border-radius:0;background:none;justify-content:flex-start}
+.caps .feature-art > img{width:26px;height:26px}
+.caps .feature-art.providers{padding:0;flex-wrap:nowrap} .caps .feature-art.providers img{width:26px;height:26px;padding:3px;border-radius:7px}
+.caps .tile h3{padding-top:14px;font-size:18px}
 .stage,.walk-stage{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 
 /* zero */
@@ -469,7 +474,7 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
 <div class="bg bg-flat" aria-hidden="true"><canvas class="well"></canvas></div>
   <div class="wrap">
     <div class="hero-copy">
-    <h1 class="h1" id="hero-h"><span class="w" style="--i:0">Run</span> <span class="w" style="--i:1">coding</span> <span class="w" style="--i:2">agents</span><br> <span class="w" style="--i:3">as</span> <span class="w" style="--i:4"><em>a team.</em></span></h1>
+    <h1 class="h1" id="hero-h"><span class="w" style="--i:0">Every</span> <span class="w" style="--i:1">coding</span> <span class="w" style="--i:2">agent</span> <span class="w" style="--i:3">you</span> <span class="w" style="--i:4">pay</span> <span class="w" style="--i:5">for,</span><br> <span class="w" style="--i:6">in</span> <span class="w" style="--i:7">one</span> <span class="w" style="--i:8">inbox,</span> <span class="w" style="--i:9">with</span> <span class="w" style="--i:10">your</span> <span class="w" style="--i:11">team,</span><br> <span class="w" style="--i:12"><em>from your pocket.</em></span></h1>
     <p class="lede">Run Claude Code or Codex on your Mac. Your teammates pair their own phones, take a role, and watch, steer and approve the same session, from anywhere. No calls, no screen shares, no prompt handoffs.</p>
     <div class="ctas">
       <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
@@ -751,7 +756,7 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
     <h2 class="h2 reveal head" id="caps-h">From a project chat to your phone.</h2>
     <div class="bento">
       <article class="tile reveal">
-        <div class="mock feature-art phone-preview" aria-hidden="true"><img src="assets/phone-chat-light.png" width="945" height="2048" alt="" loading="lazy" decoding="async"></div>
+        <div class="mock feature-art" aria-hidden="true"><img src="assets/icons/device-mobile.svg" width="68" height="68" alt="" loading="lazy"></div>
         <h3>Android and iPhone</h3>
         <p>Scan the QR code. Continue from your phone browser.</p>
       </article>
@@ -1115,13 +1120,13 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
     var range = sec.offsetHeight - pin.offsetHeight;
     var p = range > 0 ? clamp01((window.scrollY - sec.offsetTop) / range) : 0;
     window.__heroP = p;
-    var a = out3(seg(p, 0, .18)), r = out3(seg(p, 0, .22)), s = smooth(seg(p, .52, .82)), gone = p > .84;
+    var a = out3(seg(p, 0, .18)), r = out3(seg(p, 0, .22)), flat = bg.classList.contains('bg-flat'), s = flat ? 0 : smooth(seg(p, .52, .82)), gone = !flat && p > .84;
     copy.style.opacity = String(1 - a);
     copy.style.transform = 'translate3d(0,' + (-48 * a).toFixed(1) + 'px,0)';
     copy.style.pointerEvents = a >= 1 ? 'none' : '';
     copy.inert = a >= 1;
     stage.style.transform = 'translate3d(0,' + (-rise * r).toFixed(1) + 'px,0) scale(' + (1 - 0.97 * s).toFixed(4) + ')';
-    stage.style.opacity = String(1 - seg(p, .74, .84));
+    stage.style.opacity = String(flat ? 1 : 1 - seg(p, .74, .84));
     stage.style.visibility = gone ? 'hidden' : '';
     stage.inert = gone;
     bg.style.opacity = String(1 - 0.55 * seg(p, .86, 1));
