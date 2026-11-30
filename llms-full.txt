@@ -1,19 +1,19 @@
 # ctrl+all - full content
-> Humans and coding agents in one shared flow. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
-Generated: 2026-11-27
+> Multiplayer AI: your team watches, corrects and hands off one live agent session. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
+Generated: 2026-11-30
 
 ---
 <!-- source: https://ctrlall.app/ -->
 # ctrl+all
 
-> Humans and coding agents in one shared flow. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
+> Multiplayer AI: your team watches, corrects and hands off one live agent session. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-11-27
+Last updated: 2026-11-30
 
-## Every coding agent you pay for, in one inbox, with your team, from your pocket.
+## Multiplayer AI for your coding agents, from your pocket.
 
-Run Claude Code or Codex on your Mac. Your teammates pair their own phones, take a role, and watch, steer and approve the same session, from anywhere. No calls, no screen shares, no prompt handoffs.
+Run Claude Code or Codex on your Mac. Each teammate joins by invite link from their own phone, watches a long-running task, corrects it mid-run and takes it over. A live session for the whole team, not a read-only transcript.
 
 [Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [Try it live](https://ctrlall.app/#try)
 
@@ -30,13 +30,13 @@ Claude Code and Codex. Other engines are experimental.
 - Hermes
 - Ollama
 
-## Watch. Redirect. Hand off.
+## Watch. Correct. Hand off.
 
-Today an agent lives in one person's terminal. Every handoff means a call, a screen share, and a retelling of every prompt. ctrl+all gives the session a room.
+Today an agent lives in one person's terminal, and the best you can send a teammate is a read-only transcript. Y Combinator's Fall 2026 Requests for Startups names the fix Multiplayer AI: agent sessions a team can watch, correct and hand between them. ctrl+all gives the session a room.
 
 1. **Watch** One session. Every paired phone sees the same turn, live.
-2. **Redirect** Steer it mid-run from any phone. A permission card takes one Allow, from whoever has the role.
-3. **Hand off** Invite teammates as owner, operator or viewer. Goals keep building overnight.
+2. **Correct** Steer it mid-run from any phone. A permission card takes one Allow, from whoever has the role.
+3. **Hand off** Send an invite link. Each teammate joins as owner, operator or viewer. Goals keep building overnight.
 
 ## From a project chat to your phone.
 
