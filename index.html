@@ -109,7 +109,9 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .hero{padding:clamp(56px,7vw,88px) 0 0;text-align:center}
 .hero .h1{max-width:16em;margin-inline:auto;font-size:clamp(30px,4.3vw,58px);line-height:1.06;letter-spacing:-.035em;text-wrap:initial}
 .hero .h1 .w{animation:rise .9s var(--ease) both;animation-delay:calc(.08s * var(--i))}
-.lede{margin:22px auto 0;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);max-width:30em;text-wrap:balance;animation:up .9s var(--ease) .6s both}
+.hero-copy{position:relative;isolation:isolate}
+.hero-copy::before{content:"";position:absolute;z-index:-1;inset:-6% -10% -14%;pointer-events:none;background:radial-gradient(closest-side,rgba(11,12,14,.82),rgba(11,12,14,.56) 62%,transparent)}
+.lede{margin:22px auto 0;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:#d6d6da;max-width:30em;text-wrap:balance;animation:up .9s var(--ease) .6s both}
 .ctas{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:up .9s var(--ease) .75s both}
 
 /* the stage: a Mac window and a phone, playing one turn on a loop */
@@ -183,11 +185,11 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .walk{padding:clamp(96px,12vw,150px) 0 0}
 .walk-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,5vw,84px);align-items:start}
 .walk-steps{margin-top:48px;padding-bottom:10vh}
-.walk-step{border-top:1px solid var(--line);padding:22px 0;min-height:52vh;opacity:.32;transition:opacity .4s var(--ease)}
-.walk-step:last-child{min-height:60vh} .walk-step[data-active]{opacity:1}
+.walk-step{border-top:1px solid var(--line);padding:22px 0;min-height:44vh;opacity:.32;transition:opacity .4s var(--ease)}
+.walk-step:last-child{min-height:46vh} .walk-step[data-active]{opacity:1}
 .walk-step b{display:block;font-size:24px;letter-spacing:-.025em;font-weight:600}
 .walk-step p{margin-top:6px;font-size:16px;color:var(--ink-2);max-width:26em}
-.walk-stage{position:sticky;top:calc(var(--nav-h) + 28px);height:min(560px,calc(100vh - var(--nav-h) - 56px));border-radius:var(--r-tile);background:var(--bg-2);border:1px solid var(--line-2);overflow:hidden;isolation:isolate}
+.walk-stage{position:sticky;top:calc(var(--nav-h) + 28px);height:min(420px,calc(100vh - var(--nav-h) - 56px));border-radius:var(--r-tile);background:var(--bg-2);border:1px solid var(--line-2);overflow:hidden;isolation:isolate}
 .walk-stage::after{content:"";position:absolute;inset:auto -20% -40% -20%;height:70%;z-index:-1;background:radial-gradient(closest-side,rgba(255,91,46,.18),transparent 70%)}
 .walk-stage .pane{position:absolute;inset:0;padding:clamp(18px,2.6vw,32px);display:none;flex-direction:column;gap:10px;font-size:13.5px;line-height:1.45;color:var(--ink-2)}
 .walk-stage[data-step="1"] .pane-1,.walk-stage[data-step="2"] .pane-2,.walk-stage[data-step="3"] .pane-3{display:flex;animation:fade .4s both}
@@ -295,6 +297,8 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .story.story-on{height:calc(var(--story,3.1) * (100vh - var(--nav-h)));padding:0}
 .story.story-on .pin{position:sticky;top:var(--nav-h);height:calc(100vh - var(--nav-h));overflow:clip;padding-top:clamp(40px,5vw,64px)}
 .story.story-on .hero-copy{will-change:opacity,transform}
+/* The statement rises over the foot of the backdrop, so the hole is not alone on screen for a whole viewport. */
+.story.story-on + .stmt{position:relative;z-index:1;margin-top:-24vh;background:linear-gradient(to bottom,transparent,var(--bg) 20vh)}
 .story.story-on .stage{animation:none;will-change:transform}
 .story.story-on .st-mac,.story.story-on .st-phone{animation:upo 1.1s var(--ease) .9s both}
 @supports (height:100svh){.story.story-on{height:calc(var(--story,3.1) * (100svh - var(--nav-h)))} .story.story-on .pin{height:calc(100svh - var(--nav-h))}}
@@ -439,7 +443,7 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
   .hero{padding-top:40px} .ctas .btn{width:100%}
   .stage::before{display:none} .st-body{min-height:0} .st-chat{padding:14px}
   .stmt p{font-size:26px}
-  .form{flex-direction:column} .form input{width:100%} .form .btn{width:100%}
+  .form{flex-direction:column} .form input{width:100%;flex:none} .form .btn{width:100%}
   .channels{gap:8px} .channels li{font-size:12px}
   .caps,.steps,.faq,.window-sec,.walk,.dl,.stmt{padding-top:72px} .zero{margin-top:72px} .tile > p{font-size:16px}
   .walk-stage .pane{padding:14px;gap:6px;font-size:12px} .walk-stage .pane .st-row{padding:7px 10px} .walk-stage .pane .goal{padding:10px;gap:7px}
@@ -1120,16 +1124,16 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
     var range = sec.offsetHeight - pin.offsetHeight;
     var p = range > 0 ? clamp01((window.scrollY - sec.offsetTop) / range) : 0;
     window.__heroP = p;
-    var a = out3(seg(p, 0, .18)), r = out3(seg(p, 0, .22)), flat = bg.classList.contains('bg-flat'), s = flat ? 0 : smooth(seg(p, .52, .82)), gone = !flat && p > .84;
+    var a = out3(seg(p, 0, .18)), r = out3(seg(p, 0, .22)), flat = bg.classList.contains('bg-flat'), s = flat ? 0 : smooth(seg(p, .64, .94)), gone = !flat && p > .96;
     copy.style.opacity = String(1 - a);
     copy.style.transform = 'translate3d(0,' + (-48 * a).toFixed(1) + 'px,0)';
     copy.style.pointerEvents = a >= 1 ? 'none' : '';
     copy.inert = a >= 1;
     stage.style.transform = 'translate3d(0,' + (-rise * r).toFixed(1) + 'px,0) scale(' + (1 - 0.97 * s).toFixed(4) + ')';
-    stage.style.opacity = String(flat ? 1 : 1 - seg(p, .74, .84));
+    stage.style.opacity = String(flat ? 1 : 1 - seg(p, .86, .96));
     stage.style.visibility = gone ? 'hidden' : '';
     stage.inert = gone;
-    bg.style.opacity = String(1 - 0.55 * seg(p, .86, 1));
+    bg.style.opacity = String(1 - 0.55 * seg(p, .9, 1));
     if (r >= 1 && !docked) { docked = true; if (typeof window.__stagePlay === 'function') window.__stagePlay(); }
     if (r < 1) docked = false;
   }
