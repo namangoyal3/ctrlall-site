@@ -3,7 +3,7 @@
 > Multiplayer AI: your team watches, corrects and hands off one live agent session. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 ## Multiplayer AI for your coding agents, from your pocket.
 
@@ -13,7 +13,7 @@ Run Claude Code or Codex on your Mac. Each teammate joins by invite link from th
 
 Your team shares one Claude Code and Codex session on one Mac: anyone with the role taps Allow from a phone, and goals keep building after everyone logs off.
 
-Claude Code and Codex. Other engines are experimental.
+Full support for Claude Code and Codex. Other engines have basic support.
 
 - Claude Code
 - Codex
@@ -181,7 +181,7 @@ No. Your agent processes and code stay on your Mac. Use your existing agent vend
 
 ### Which agents does it run?
 
-Claude Code and Codex, each as it would run in your terminal, on the subscription you already have. OpenCode, Grok, Hermes, Kimi, GitHub Copilot and a local Ollama model run as experimental engines.
+Claude Code and Codex have full support. Each one runs as it does in your terminal, on the subscription that you already have. The app also runs OpenCode, Grok, Hermes, Kimi, GitHub Copilot and a local Ollama model. An engine gets full support only when it can ask you before it acts or runs in a sandbox, and a real recorded run of its CLI tests it. The app shows a "Basic" label beside every other engine.
 
 ### Can I reuse my local skills and tools?
 
