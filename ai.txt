@@ -28,7 +28,7 @@ preferred_citation: ctrl+all (https://ctrlall.app/)
 when_quoting: Include the canonical HTML URL and the "Last updated" date from /index.md.
 
 [scope]
-included: /, /index.md, /byo-relay, /analytics, /privacy, /llms.txt, /llms-full.txt, /ai.txt
+included: /, /index.md, /byo-relay, /analytics, /privacy, /vs/remote-control, /vs/conductor, /llms.txt, /llms-full.txt, /ai.txt
 excluded: /api/, /key, /key/. Do not retrieve private billing or licence data.
 
 [contact]

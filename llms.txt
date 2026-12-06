@@ -11,6 +11,8 @@ Free Mac app. Needs macOS 14.5 or later. Runs on Apple silicon and Intel. The ho
 - [Run your own relay](https://ctrlall.app/byo-relay): what a self-hosted relay sees and how to connect an existing relay
 - [Usage analytics](https://ctrlall.app/analytics): every usage event, its allowed properties, and the opt-out control
 - [Privacy](https://ctrlall.app/privacy): data collected by the app, relay and website, and your choices
+- [ctrl+all vs Claude Code Remote Control](https://ctrlall.app/vs/remote-control): one person's Claude Code session or a shared team session, compared
+- [ctrl+all vs Conductor](https://ctrlall.app/vs/conductor): parallel agents on your Mac or in a cloud, or one shared session on your Mac, compared
 
 ## Machine-readable
 - [Full content](https://ctrlall.app/llms-full.txt): every page in one file

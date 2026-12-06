@@ -424,3 +424,89 @@ We keep a licence record on Cloudflare: the licence id, your key, the plan, the 
 When ctrl+all starts to handle data in a new way, we change this page first and update the date at the top.
 
 Questions about privacy? Write to [support@ctrlall.app](mailto:support@ctrlall.app).
+
+---
+<!-- source: https://ctrlall.app/vs/remote-control -->
+[Back to ctrl+all](https://ctrlall.app/)
+
+## ctrl+all and Claude Code Remote Control.
+
+Both let you drive a coding agent on your computer from your phone. Remote Control connects you to your own Claude Code session. ctrl+all makes one live session that your whole team watches, corrects and hands off.
+
+|  | Remote Control | ctrl+all |
+| --- | --- | --- |
+| Agents | Claude Code only | Claude Code and Codex with full support. OpenCode, Copilot, Grok, Kimi, Hermes and a local Ollama model with basic support |
+| --- | --- | --- |
+| Who joins | You, signed in to your Claude account | Each teammate, from their own phone, by invite link. Each one gets a role: owner, operator or viewer |
+| --- | --- | --- |
+| Approvals | You answer them from your devices | Anyone with the role answers a permission card, and the answer counts for everyone |
+| --- | --- | --- |
+| On the phone | The Claude app for iOS and Android, or claude.ai/code in a browser | Any phone browser, Android or iPhone. You install no app |
+| --- | --- | --- |
+| Where the agent runs | On your computer. The `claude` process must keep running | On your Mac. The Mac must stay awake |
+| --- | --- | --- |
+| Plans | Claude Pro, Max, Ultra, Team and Enterprise. API keys do not work. On Team and Enterprise, an Owner must turn it on | The Mac app is free with a relay you run. The Pro relay is $12 a month or $120 a year, with 30 days free |
+| --- | --- | --- |
+| The connection | Through Anthropic's servers | Through a relay that carries sealed messages and cannot read them. You can run your own relay for free |
+| --- | --- | --- |
+
+## Choose Remote Control if
+
+- You work alone and use only Claude Code.
+- You want the official Claude app on your phone.
+- Your Claude plan already includes it and you want nothing extra on your Mac.
+
+## Choose ctrl+all if
+
+- Your team shares the work. Teammates watch the same turn, steer it and take it over.
+- You use Codex too, or switch between engines in one chat.
+- You want approvals to go to the right person by role, and goals that keep building after everyone logs off.
+
+ctrl+all runs the agent CLIs you already pay for, on your own Mac, and adds no token charges.
+
+[Download ctrl+all for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
+
+We checked the Remote Control facts on 6 December 2026 against [Anthropic's Remote Control documentation](https://code.claude.com/docs/en/remote-control). Something out of date? Write to [support@ctrlall.app](mailto:support@ctrlall.app) and we will fix it.
+
+---
+<!-- source: https://ctrlall.app/vs/conductor -->
+[Back to ctrl+all](https://ctrlall.app/)
+
+## ctrl+all and Conductor.
+
+Conductor runs many coding agents side by side, each in its own workspace, on your Mac or in Conductor's cloud. ctrl+all keeps the agent and your code on your Mac, and gives your team one live session to steer from their phones.
+
+|  | Conductor | ctrl+all |
+| --- | --- | --- |
+| What it is | A Mac app that runs coding agents in parallel. Each workspace gets its own branch and git worktree | A Mac app that runs coding agents as one shared session for a team |
+| --- | --- | --- |
+| Agents | Claude Code, Codex, Cursor, OpenCode, Muse Code and Antigravity | Claude Code and Codex with full support. OpenCode, Copilot, Grok, Kimi, Hermes and a local Ollama model with basic support |
+| --- | --- | --- |
+| Where your code is | In local workspaces on your Mac, or in Conductor Cloud sandboxes. For Cloud, Conductor stores chats on its servers | Only on your Mac. Agent processes and code stay there |
+| --- | --- | --- |
+| Team | Share a workspace link, see who is active, and prompt agents together | Invite link with a role: owner, operator or viewer. Approvals go by role |
+| --- | --- | --- |
+| On the phone | An iOS app | Any phone browser, Android or iPhone. You install no app |
+| --- | --- | --- |
+| Made by | Meta. The site says "Conductor from Meta" | ctrl+all |
+| --- | --- | --- |
+| Price | See [Conductor's pricing page](https://www.conductor.build/pricing) | The Mac app is free with a relay you run. The Pro relay is $12 a month or $120 a year, with 30 days free |
+| --- | --- | --- |
+
+## Choose Conductor if
+
+- You want many agents on separate branches at once, and you review and merge each one.
+- You want agents to keep running in the cloud while your Mac is off.
+- You use Cursor or Antigravity agents.
+
+## Choose ctrl+all if
+
+- Your repository must stay on your Mac, not in a hosted sandbox.
+- Your team steers one session together, and approvals go to the right person by role.
+- Teammates join from any phone browser, Android included, with no app to install.
+
+ctrl+all runs the agent CLIs you already pay for, on your own Mac, and adds no token charges.
+
+[Download ctrl+all for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
+
+We checked the Conductor facts on 6 December 2026 against [conductor.build](https://www.conductor.build), its [documentation](https://www.conductor.build/llms-full.txt) and its privacy notice. Something out of date? Write to [support@ctrlall.app](mailto:support@ctrlall.app) and we will fix it.

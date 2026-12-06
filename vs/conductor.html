@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXNFMTE7CQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JXNFMTE7CQ');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ctrl+all vs Conductor | ctrl+all</title>
+<meta name="description" content="Conductor runs many coding agents in parallel, on your Mac or in its cloud. ctrl+all keeps one agent session on your Mac that your team steers from any phone.">
+<meta property="og:title" content="ctrl+all vs Conductor | ctrl+all">
+<meta property="og:description" content="Conductor runs many coding agents in parallel, on your Mac or in its cloud. ctrl+all keeps one agent session on your Mac that your team steers from any phone.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ctrlall.app/assets/og.png">
+<meta property="og:url" content="https://ctrlall.app/vs/conductor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0c0e">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://ctrlall.app/vs/conductor">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5b2e'/%3E%3Cpath d='M18 38 32 24l14 14' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+/* The same tokens as index.html, and only the rules this one page needs. */
+:root{
+  --bg:#0b0c0e; --bg-2:#131417; --bg-3:#1a1b1f; --ink:#f5f5f7; --ink-2:#b4b4b9; --ink-3:#8e8e93;
+  --line:rgba(255,255,255,.12); --line-2:rgba(255,255,255,.07);
+  --brand:#ff5b2e; --brand-deep:#e0431a;
+  --brand-fill:#ca4622; --brand-fill-hover:#ab3a1b; /* button fills: white text 4.76:1 / 6.26:1; --brand stays for non-text accents */
+  --r-pill:999px; --nav-h:60px; --w:1160px; --ease:cubic-bezier(.16,1,.3,1);
+  --mono:"SF Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,p{margin:0}
+.wrap{width:min(var(--w),100% - 40px);margin-inline:auto}
+/* nav */
+.nav{position:sticky;top:0;z-index:10;height:var(--nav-h);background:color-mix(in srgb,var(--bg) 78%,transparent);
+  -webkit-backdrop-filter:saturate(160%) blur(18px);backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid var(--line-2)}
+.nav .wrap{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mark{width:26px;height:26px;border-radius:7px;background:var(--brand);display:grid;place-items:center;flex:none}
+.mark svg{width:14px;height:14px}
+.nav-links{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--ink-2);justify-self:center}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{justify-self:end}
+.nav-cta .btn{height:36px;padding:0 16px;font-size:14px}
+/* buttons: pills, as on the home page */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border:0;border-radius:var(--r-pill);
+  background:var(--ink);color:var(--bg);font:inherit;font-size:16px;font-weight:600;cursor:pointer;white-space:nowrap;
+  transition:transform .2s var(--ease),background .2s,color .2s}
+.btn:hover{background:#fff;transform:translateY(-1px)}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn-dl{background:var(--brand);color:var(--bg)}
+.btn-dl:hover{background:var(--brand-deep);color:var(--bg)}
+a:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+/* the document */
+.doc{padding:clamp(72px,10vw,120px) 0 clamp(96px,12vw,150px)}
+.doc .wrap{max-width:720px}
+.crumb{display:inline-block;margin-bottom:22px;font-size:14px;font-weight:500;color:var(--ink-3);transition:color .2s}
+.crumb:hover{color:var(--ink)}
+.h1{font-size:clamp(34px,4.6vw,56px);line-height:1.06;letter-spacing:-.035em;font-weight:600;text-wrap:balance}
+.lede{margin-top:18px;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.doc .body p{margin-top:18px;font-size:17px;line-height:1.6;color:var(--ink-2);text-wrap:pretty}
+.doc .body p b{color:var(--ink);font-weight:600}
+.doc code{font:500 .92em var(--mono);color:var(--ink);background:var(--bg-3);padding:2px 6px;border-radius:5px;white-space:nowrap}
+.doc .body{margin-top:10px;padding-top:10px;border-top:1px solid var(--line-2)}
+.doc h2{margin:32px 0 12px;font-size:22px}
+.doc pre{margin:14px 0;padding:16px;overflow-x:auto;border:1px solid var(--line-2);border-radius:12px;background:var(--bg-2)}
+.doc pre code{padding:0;background:none;white-space:pre}
+.doc .btn{margin-top:32px}
+.fine{margin-top:28px;font-size:14px;line-height:1.5;color:var(--ink-3)}
+.fine a,.doc .body a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
+.fine a:hover,.doc .body a:hover{color:var(--brand)}
+/* the comparison table */
+.cmp{width:100%;margin:28px 0 8px;border-collapse:collapse;font-size:15px;line-height:1.45}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-2)}
+.cmp thead th{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--ink-3);border-bottom:1px solid var(--line)}
+.cmp tbody th{width:22%;font-weight:600;color:var(--ink)}
+.cmp td{color:var(--ink-2)}
+.cmp td.us{color:var(--ink);background:color-mix(in srgb,var(--brand) 6%,transparent)}
+.cmp-scroll{overflow-x:auto;margin:0 -4px;padding:0 4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.doc ul{margin:12px 0 0;padding-left:20px;color:var(--ink-2)}
+.doc li{margin-top:8px;line-height:1.55}
+/* footer */
+footer{border-top:1px solid var(--line-2);padding:28px 0 calc(28px + env(safe-area-inset-bottom));background:var(--bg)}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--ink-3);flex-wrap:wrap;row-gap:10px}
+footer .brand{font-size:15px;color:var(--ink)}
+footer .tm{flex-basis:100%;font-size:12px;line-height:1.5}
+footer a:hover{color:var(--ink)}
+@media (max-width:640px){
+  .nav .wrap{grid-template-columns:auto 1fr}
+  .nav-links{display:none}
+  .doc{padding-top:56px}
+  .doc .btn{width:100%}
+  .fine a{display:inline-block;padding:10px 0;margin:-10px 0}
+  footer .wrap{flex-direction:column;gap:12px;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="/" aria-label="ctrl+all home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M16 40 32 24l16 16" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      ctrl+all
+    </a>
+    <div class="nav-links"><a href="/#how">How it works</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a><a href="/#download">Download</a></div>
+    <div class="nav-cta"><a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a></div>
+  </nav>
+</header>
+
+<main id="top">
+<section class="doc" aria-labelledby="vs-h">
+  <div class="wrap">
+    <a class="crumb" href="/">Back to ctrl+all</a>
+    <h1 class="h1" id="vs-h">ctrl+all and Conductor.</h1>
+    <p class="lede">Conductor runs many coding agents side by side, each in its own workspace, on your Mac or in Conductor's cloud. ctrl+all keeps the agent and your code on your Mac, and gives your team one live session to steer from their phones.</p>
+    <div class="body">
+      <div class="cmp-scroll">
+      <table class="cmp">
+        <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Conductor</th><th scope="col">ctrl+all</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">What it is</th><td>A Mac app that runs coding agents in parallel. Each workspace gets its own branch and git worktree</td><td class="us">A Mac app that runs coding agents as one shared session for a team</td></tr>
+          <tr><th scope="row">Agents</th><td>Claude Code, Codex, Cursor, OpenCode, Muse Code and Antigravity</td><td class="us">Claude Code and Codex with full support. OpenCode, Copilot, Grok, Kimi, Hermes and a local Ollama model with basic support</td></tr>
+          <tr><th scope="row">Where your code is</th><td>In local workspaces on your Mac, or in Conductor Cloud sandboxes. For Cloud, Conductor stores chats on its servers</td><td class="us">Only on your Mac. Agent processes and code stay there</td></tr>
+          <tr><th scope="row">Team</th><td>Share a workspace link, see who is active, and prompt agents together</td><td class="us">Invite link with a role: owner, operator or viewer. Approvals go by role</td></tr>
+          <tr><th scope="row">On the phone</th><td>An iOS app</td><td class="us">Any phone browser, Android or iPhone. You install no app</td></tr>
+          <tr><th scope="row">Made by</th><td>Meta. The site says "Conductor from Meta"</td><td class="us">ctrl+all</td></tr>
+          <tr><th scope="row">Price</th><td>See <a href="https://www.conductor.build/pricing">Conductor's pricing page</a></td><td class="us">The Mac app is free with a relay you run. The Pro relay is $12 a month or $120 a year, with 30 days free</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h2>Choose Conductor if</h2>
+      <ul>
+        <li>You want many agents on separate branches at once, and you review and merge each one.</li>
+        <li>You want agents to keep running in the cloud while your Mac is off.</li>
+        <li>You use Cursor or Antigravity agents.</li>
+      </ul>
+      <h2>Choose ctrl+all if</h2>
+      <ul>
+        <li>Your repository must stay on your Mac, not in a hosted sandbox.</li>
+        <li>Your team steers one session together, and approvals go to the right person by role.</li>
+        <li>Teammates join from any phone browser, Android included, with no app to install.</li>
+      </ul>
+      <p>ctrl+all runs the agent CLIs you already pay for, on your own Mac, and adds no token charges.</p>
+      <a class="btn btn-dl" href="https://ctrlall.app/download">Download ctrl+all for Mac</a>
+    </div>
+    <p class="fine">We checked the Conductor facts on 6 December 2026 against <a href="https://www.conductor.build">conductor.build</a>, its <a href="https://www.conductor.build/llms-full.txt">documentation</a> and its privacy notice. Something out of date? Write to <a href="mailto:support@ctrlall.app">support@ctrlall.app</a> and we will fix it.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M16 40 32 24l16 16" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ctrl+all</a>
+    <span>Made for people who run agents. &copy; 2026 ctrl+all. <a href="/privacy">Privacy</a>. Help: <a href="mailto:support@ctrlall.app">support@ctrlall.app</a></span>
+    <span class="tm">Claude, Codex, Gemini, Copilot, Grok, Cursor and the other names and logos on this site are trademarks of their owners. ctrl+all is not affiliated with or endorsed by them.</span>
+  </div>
+</footer>
+
+</body>
+</html>

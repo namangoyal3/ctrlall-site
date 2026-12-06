@@ -10,7 +10,8 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 HERE = Path(__file__).resolve().parent
-PAGES = {"index.html": "", "byo-relay.html": "byo-relay", "analytics.html": "analytics", "privacy.html": "privacy"}
+PAGES = {"index.html": "", "byo-relay.html": "byo-relay", "analytics.html": "analytics", "privacy.html": "privacy",
+         "vs/remote-control.html": "vs/remote-control", "vs/conductor.html": "vs/conductor"}
 
 
 class Tags(HTMLParser):
@@ -51,13 +52,14 @@ class MarketingSEO(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
             for filename in [*PAGES, "build-md.py"]:
+                (folder / filename).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(HERE / filename, folder / filename)
             subprocess.run(["python3", str(folder / "build-md.py")], check=True, capture_output=True)
             ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
             tree = ET.fromstring((folder / "sitemap.xml").read_text())
             urls = [node.text for node in tree.findall("s:url/s:loc", ns)]
             self.assertEqual(set(urls), {"https://ctrlall.app/" + slug for slug in PAGES.values()})
-            for slug in ("byo-relay", "analytics", "privacy"):
+            for slug in ("byo-relay", "analytics", "privacy", "vs/remote-control", "vs/conductor"):
                 self.assertIn("https://ctrlall.app/" + slug, (folder / "llms.txt").read_text())
                 self.assertIn("<!-- source: https://ctrlall.app/" + slug + " -->", (folder / "llms-full.txt").read_text())
             self.assertIn('rel="canonical"', (folder / "_headers").read_text())
