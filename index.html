@@ -266,6 +266,7 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .need ul{margin-top:12px;display:grid;gap:8px;font-size:16px;color:var(--ink-2)}
 .need li{padding-left:18px;position:relative} .need li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:50%;background:var(--brand)}
 .need .btn{margin-top:20px}
+.alpha-cta{margin-top:14px;font-size:15px;font-weight:500} .alpha-cta a{color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--brand);text-underline-offset:3px;transition:color .2s} .alpha-cta a:hover{color:var(--ink)}
 .first ol{margin:12px 0 0;padding-left:22px;list-style:decimal;display:grid;gap:10px;font-size:16px;line-height:1.5;color:var(--ink-2)} .first ol b{color:var(--ink)}
 .fine{margin-top:16px;font-size:14px;color:var(--ink-3);max-width:40em;line-height:1.5}
 
@@ -450,6 +451,7 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
   .cta{padding:64px 0 160px}
   footer .wrap{flex-direction:column;gap:12px;align-items:flex-start}
 }
+.appstore{display:inline-block;line-height:0;margin-top:8px}.appstore img{height:40px;width:auto}.phone-apps{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.phone-apps .fine{margin:0}
 </style>
 <noscript><style>
 .reveal,.stage .a,.channels li{opacity:1;transform:none}
@@ -761,8 +763,9 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
     <div class="bento">
       <article class="tile reveal">
         <div class="mock feature-art" aria-hidden="true"><img src="assets/icons/device-mobile.svg" width="68" height="68" alt="" loading="lazy"></div>
-        <h3>Android and iPhone</h3>
-        <p>Scan the QR code. Continue from your phone browser.</p>
+        <h3>iPhone and Android</h3>
+        <p>Get the iPhone app, or scan the QR code in your phone browser. Android app coming soon.</p>
+        <p><a class="appstore" href="https://apps.apple.com/app/id6833247282" rel="noopener"><img src="assets/badges/app-store.svg" width="120" height="40" alt="Download on the App Store"></a></p>
       </article>
       <article class="tile reveal">
         <div class="mock feature-art" aria-hidden="true"><img src="assets/icons/squares-four.svg" width="68" height="68" alt="" loading="lazy"></div>
@@ -850,6 +853,8 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
           <li>Your own account with its vendor.</li>
         </ul>
         <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
+        <p class="alpha-cta"><a href="/alpha">Join the alpha &rarr;</a></p>
+        <div class="phone-apps"><a class="appstore" href="https://apps.apple.com/app/id6833247282" rel="noopener"><img src="assets/badges/app-store.svg" width="120" height="40" alt="Download on the App Store"></a><p class="fine">Or use the pairing link in your phone browser. Android app coming soon.</p></div>
       </div>
       <div class="first reveal">
         <h3>The first time you open it</h3>
@@ -909,9 +914,9 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
 <section class="faq" id="faq" aria-labelledby="faq-h">
   <div class="wrap">
     <h2 class="h2 reveal" id="faq-h">Questions, answered.</h2>
-      <details class="reveal"><summary>What is ctrl+all?</summary><p>ctrl+all is a Mac app that runs coding agents on your Mac. A paired phone browser lets you view chats, send tasks, and answer supported approval requests. Your Mac must stay awake and connected.</p></details>
+      <details class="reveal"><summary>What is ctrl+all?</summary><p>ctrl+all is a Mac app that runs coding agents on your Mac. The iPhone app or a paired phone browser lets you view chats, send tasks, and answer supported approval requests. Your Mac must stay awake and connected.</p></details>
       <details class="reveal"><summary>Why does ctrl+all exist?</summary><p>It started in remote hackathons: every time a teammate wanted to help with a coding agent, helping meant a call and a screen share just to hand over prompts and guidance. ctrl+all keeps the work in one shared session, so the team builds together instead of re-explaining.</p></details>
-      <details class="reveal"><summary>Can I use Android or iPhone?</summary><p>Yes. Scan the pairing QR code on your Mac and open the link in your Android or iPhone browser. You do not need a native phone app.</p></details>
+      <details class="reveal"><summary>Can I use iPhone or Android?</summary><p>Yes. On iPhone, get the <a href="https://apps.apple.com/app/id6833247282" rel="noopener">ctrl+all app</a> from the App Store, or open the pairing link in Safari. The Android app is coming soon; until then, open the pairing link in Chrome.</p></details>
       <details class="reveal" id="faq-watch"><summary>How do Apple Watch shortcuts work?</summary><p>Watch shortcuts are a preview with manual setup. Use a paired iPhone, an awake Mac, and a private connector with HTTPS access. You can dictate a task, read its reply, and answer supported Claude permissions.</p></details>
       <details class="reveal"><summary>How do I start a project chat?</summary><p>Open New chat. Choose your project folder and an available assistant, such as Claude Code or Codex. Sign in to the assistant if required. Send your task, then pair your phone to continue remotely.</p></details>
       <details class="reveal"><summary>Can I control a terminal that is already open?</summary><p>ctrl+all manages its own project shells. You can return to those shells from the app and use terminal controls from a paired phone. It does not attach to an existing Terminal.app or iTerm session.</p></details>

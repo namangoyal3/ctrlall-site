@@ -1,6 +1,6 @@
 # ctrl+all - full content
 > Multiplayer AI: your team watches, corrects and hands off one live agent session. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
-Generated: 2026-12-01
+Generated: 2026-12-10
 
 ---
 <!-- source: https://ctrlall.app/ -->
@@ -9,7 +9,7 @@ Generated: 2026-12-01
 > Multiplayer AI: your team watches, corrects and hands off one live agent session. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-01
+Last updated: 2026-12-10
 
 ## Multiplayer AI for your coding agents, from your pocket.
 
@@ -40,9 +40,9 @@ Today an agent lives in one person's terminal, and the best you can send a teamm
 
 ## From a project chat to your phone.
 
-### Android and iPhone
+### iPhone and Android
 
-Scan the QR code. Continue from your phone browser.
+Get the iPhone app, or scan the QR code in your phone browser. Android app coming soon.
 
 ### Projects and chats
 
@@ -102,6 +102,10 @@ Free Mac app. Needs macOS 14.5 or later. Runs on Apple silicon and Intel. The ho
 
 [Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
 
+[Join the alpha →](https://ctrlall.app/alpha)
+
+Or use the pairing link in your phone browser. Android app coming soon.
+
 ### The first time you open it
 
 1. Open the disk image. Drag ctrl+all to **Applications**.
@@ -147,15 +151,15 @@ Prefer to run your own relay? It's free and [documented](https://ctrlall.app/byo
 
 ### What is ctrl+all?
 
-ctrl+all is a Mac app that runs coding agents on your Mac. A paired phone browser lets you view chats, send tasks, and answer supported approval requests. Your Mac must stay awake and connected.
+ctrl+all is a Mac app that runs coding agents on your Mac. The iPhone app or a paired phone browser lets you view chats, send tasks, and answer supported approval requests. Your Mac must stay awake and connected.
 
 ### Why does ctrl+all exist?
 
 It started in remote hackathons: every time a teammate wanted to help with a coding agent, helping meant a call and a screen share just to hand over prompts and guidance. ctrl+all keeps the work in one shared session, so the team builds together instead of re-explaining.
 
-### Can I use Android or iPhone?
+### Can I use iPhone or Android?
 
-Yes. Scan the pairing QR code on your Mac and open the link in your Android or iPhone browser. You do not need a native phone app.
+Yes. On iPhone, get the [ctrl+all app](https://apps.apple.com/app/id6833247282) from the App Store, or open the pairing link in Safari. The Android app is coming soon; until then, open the pairing link in Chrome.
 
 ### How do Apple Watch shortcuts work?
 
@@ -311,7 +315,8 @@ Rows live in Cloudflare Workers Analytics Engine. Rows expire after 90 days. ctr
 | `key_pasted` | Mac app (screen) | `result`: ok, bad, expired, conflict | A key was pasted and the engine answered. Never the key. | Yes |
 | `exp_exposed` | Mac app (screen) | `exp`: pro\_headline | An experiment variant was rendered. The variant rides in x. | No |
 | `site_download_click` | ctrlall.app | `via`: direct, pricing, other | /download was opened. | Yes |
-| `site_channel_visit` | ctrlall.app | `channel`: ig, yt, hn, ph, reddit, x, email | A channel link (/r/<channel>) was opened. | No |
+| `site_channel_visit` | ctrlall.app | `channel`: ig, yt, hn, ph, reddit, x, email, linkedin, wa | A channel link (/r/<channel>) was opened. | No |
+| `site_alpha_signup` | ctrlall.app | `source`: direct, ig, yt, hn, ph, reddit, x, email, linkedin, wa, other | An alpha signup was accepted. The source is the link channel, never the person. | No |
 | `site_checkout_click` | ctrlall.app | `plan`: monthly, yearly, founders | A pricing-page checkout link was followed (/buy/<plan>). | Yes |
 | `site_gate_signed_in` | ctrlall.app | none | The download gate accepted a Google sign-in. | No |
 | `key_minted` | ctrlall.app | `plan`: monthly, yearly, founders | A licence key was issued after payment. | Yes |
@@ -347,6 +352,7 @@ Last updated 12 November 2026. "We" means the people who make ctrl+all.
 | Google sign-in on a paired phone | Your Mac | Optional. |
 | Google sign-in to download | ctrlall.app and our release-news list | Download from GitHub instead. |
 | Pro payments | Dodo Payments, and a licence record on ctrlall.app | Only if you buy Pro. |
+| Alpha signup form | ctrlall.app, kept on Cloudflare | Optional. Ask us to delete it. |
 | Visits to this website | Google Analytics | Block it in your browser. The site still works. |
 
 ## On your Mac
@@ -398,11 +404,13 @@ The app also downloads the list of models each engine offers from this site (`ct
 
 ## This website
 
-**Google Analytics.** Every page of ctrlall.app loads Google Analytics. Google uses cookies to count visits and to see the pages you open, your browser and device, and your approximate location. A tracker blocker stops it, and the site still works.
+**Google Analytics.** Every page of ctrlall.app except the alpha signup page loads Google Analytics. Google uses cookies to count visits and to see the pages you open, your browser and device, and your approximate location. A tracker blocker stops it, and the site still works.
 
 **Download sign-in.** The download button asks you to sign in with Google. Google then tells us your email address, your name and your Google id. We keep them in our store on Cloudflare and add your email address to our release-news list. We use your email address to give you the download and to send ctrl+all release news, nothing else. You can skip the sign-in: [download from GitHub](https://github.com/namangoyal3/ctrlall-releases/releases/latest).
 
 **Waitlists.** When you join a waitlist on this site, we add the email address you type to the same release-news list.
+
+**Alpha signup.** The form at `ctrlall.app/alpha` collects your name, email address, WhatsApp number, LinkedIn profile URL, the optional note about what you will use ctrl+all for, and the campaign tags of the link you came from (for example `utm_source=linkedin`) with the website you came from. We use them to review requests and to invite approved testers to the WhatsApp group. If you tick "Email me release news", we also add your email address to the release-news list; otherwise we do not. The page sets no cookies and does not load Google Analytics. We keep the request on Cloudflare. To delete it, write to [support@ctrlall.app](mailto:support@ctrlall.app) from the address you used.
 
 **Site counts.** The site counts a few events, such as a press of the download button or a visit through a campaign link (`ctrlall.app/r/<channel>`, which stores only the channel name), in Cloudflare Workers Analytics Engine. They hold no visitor id. Some may be copied to Google Analytics.
 
@@ -416,7 +424,7 @@ We keep a licence record on Cloudflare: the licence id, your key, the plan, the 
 
 - **On your Mac:** run `ctrlall uninstall --purge`. It deletes the app and `~/.ctrlall`.
 - **Usage counts:** turn them off. That stops new events and deletes the install id on your Mac. The rows already sent keep their install id and drop out after Cloudflare's three-month retention.
-- **Download sign-in, release news and licences:** write to [support@ctrlall.app](mailto:support@ctrlall.app) from the address in question. We delete the record and remove you from the list.
+- **Download sign-in, release news, alpha signup and licences:** write to [support@ctrlall.app](mailto:support@ctrlall.app) from the address in question. We delete the record and remove you from the list.
 - **AI providers:** ask the provider whose account you set up. We never had that data.
 
 ## Changes

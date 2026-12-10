@@ -3,7 +3,7 @@
 > Multiplayer AI: your team watches, corrects and hands off one live agent session. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-01
+Last updated: 2026-12-10
 
 ## Multiplayer AI for your coding agents, from your pocket.
 
@@ -34,9 +34,9 @@ Today an agent lives in one person's terminal, and the best you can send a teamm
 
 ## From a project chat to your phone.
 
-### Android and iPhone
+### iPhone and Android
 
-Scan the QR code. Continue from your phone browser.
+Get the iPhone app, or scan the QR code in your phone browser. Android app coming soon.
 
 ### Projects and chats
 
@@ -96,6 +96,10 @@ Free Mac app. Needs macOS 14.5 or later. Runs on Apple silicon and Intel. The ho
 
 [Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
 
+[Join the alpha →](https://ctrlall.app/alpha)
+
+Or use the pairing link in your phone browser. Android app coming soon.
+
 ### The first time you open it
 
 1. Open the disk image. Drag ctrl+all to **Applications**.
@@ -141,15 +145,15 @@ Prefer to run your own relay? It's free and [documented](https://ctrlall.app/byo
 
 ### What is ctrl+all?
 
-ctrl+all is a Mac app that runs coding agents on your Mac. A paired phone browser lets you view chats, send tasks, and answer supported approval requests. Your Mac must stay awake and connected.
+ctrl+all is a Mac app that runs coding agents on your Mac. The iPhone app or a paired phone browser lets you view chats, send tasks, and answer supported approval requests. Your Mac must stay awake and connected.
 
 ### Why does ctrl+all exist?
 
 It started in remote hackathons: every time a teammate wanted to help with a coding agent, helping meant a call and a screen share just to hand over prompts and guidance. ctrl+all keeps the work in one shared session, so the team builds together instead of re-explaining.
 
-### Can I use Android or iPhone?
+### Can I use iPhone or Android?
 
-Yes. Scan the pairing QR code on your Mac and open the link in your Android or iPhone browser. You do not need a native phone app.
+Yes. On iPhone, get the [ctrl+all app](https://apps.apple.com/app/id6833247282) from the App Store, or open the pairing link in Safari. The Android app is coming soon; until then, open the pairing link in Chrome.
 
 ### How do Apple Watch shortcuts work?
 
