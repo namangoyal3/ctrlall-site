@@ -1,15 +1,17 @@
 # ctrl+all
 
-> Multiplayer AI: your team watches, corrects and hands off one live agent session. Control Claude Code and Codex from your phone, with Apple Watch shortcuts in preview. Free Mac app.
+> Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
-## Multiplayer AI for your coding agents, from your pocket.
+## Your coding agent, now multiplayer.
 
-Run Claude Code or Codex on your Mac. Each teammate joins by invite link from their own phone, watches a long-running task, corrects it mid-run and takes it over. A live session for the whole team, not a read-only transcript.
+Teammates with roles and agents in one chat, on your own Mac. Run Claude Code or Codex, then let people watch, steer and approve from their phones. A bot or a second agent can join the chat too.
 
 [Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [Try it live](https://ctrlall.app/#try)
+
+[Join the alpha →](https://ctrlall.app/alpha)
 
 Your team shares one Claude Code and Codex session on one Mac: anyone with the role taps Allow from a phone, and goals keep building after everyone logs off.
 
@@ -30,7 +32,7 @@ Today an agent lives in one person's terminal, and the best you can send a teamm
 
 1. **Watch** One session. Every paired phone sees the same turn, live.
 2. **Correct** Steer it mid-run from any phone. A permission card takes one Allow, from whoever has the role.
-3. **Hand off** Send an invite link. Each teammate joins as owner, operator or viewer. Goals keep building overnight.
+3. **Hand off** Send an invite link. A watch link opens in any browser, no install. Teammates get "Can work" or "Can watch", and a bot can join the chat. Goals keep building overnight.
 
 ## From a project chat to your phone.
 
@@ -60,7 +62,7 @@ Set a goal or schedule a routine. Review the results.
 
 ### Device access choices
 
-Choose View only, Operate, or Full control for each paired phone.
+Give each paired phone "Can work" or "Can watch". The owner stays on the Mac.
 
 ### Desktop updates
 
@@ -173,11 +175,15 @@ Yes. Open History and choose whether ctrl+all can read those local files. The vi
 
 ### Is this just ssh and tmux to my Mac?
 
-Those show one person one terminal. ctrl+all runs the agents on one Mac as a shared session: teammates join with roles, one Allow from anyone with the role answers the prompt for all, and a goal keeps building after everyone logs off.
+Those show one person one terminal. ctrl+all runs the agents on one Mac as a shared session: teammates join with roles ("Can work" or "Can watch"), one Allow from anyone with the role answers the prompt for all, and a goal keeps building after everyone logs off.
+
+### Can a bot or another agent join a chat?
+
+Yes. Choose Add a bot in a chat and connect the bot through the bot gateway. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session. Secrets show as \[redacted\].
 
 ### How does a team use it?
 
-One Mac runs the engine, and the owner invites teammates by role: viewers watch, operators run chats and approve steps, owners also manage people. Each pairs their own phone and sees the same chats, goals and inbox, fenced to their role.
+One Mac runs the engine, and the owner invites teammates. "Can watch" follows a chat; "Can work" also sends tasks and approves steps. The owner manages people. A watch link needs no install: it opens in a browser.
 
 ### Do I need a cloud workspace?
 

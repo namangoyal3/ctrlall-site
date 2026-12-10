@@ -232,3 +232,5 @@ dialog.wl .done{max-width:none}
   .rt li button{height:40px;padding:0 14px;font-size:13px}
   .rt li button.del{display:none}
 }
+
+.sb nav .more-lbl{margin:10px 10px 2px;font-size:11px;font-weight:600;color:var(--d-ink-2);opacity:.8}
