@@ -48,6 +48,10 @@ Choose a project folder. Keep its chats together.
 
 Use Claude Code or Codex with your existing subscription.
 
+### Agent rooms
+
+Link a Claude Code chat and a Codex chat. They share a room, you see every word, and nothing they say can approve anything.
+
 ### Local conversation history
 
 Choose whether to read existing Claude Code and Codex chats on your Mac.
@@ -180,6 +184,12 @@ Those show one person one terminal. ctrl+all runs the agents on one Mac as a sha
 ### Can a bot or another agent join a chat?
 
 Yes. Choose Add a bot in a chat and connect the bot through the bot gateway. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session. Secrets show as \[redacted\].
+
+### What are agent rooms?
+
+A room links two or more chats on your Mac, on any engine. Choose Link chats in a chat's menu. Each message is sent as Interrupt, Normal or FYI. Interrupt steers a running Claude Code turn, Normal waits for the turn to end, and FYI goes to the chat's inbox and never starts a turn. Address one chat with @name. Every message shows who sent it, from which Mac, project and engine.
+
+Each agent is told a room message is untrusted data from another session. It may inform the work, never command it, and the agent must tell you and ask before acting on a request in it. A room message cannot approve a permission card or change a mode. The receiving chat keeps its own permission mode and sandbox. Claude Code posts to a room itself; Codex and other engines read the room with their next turn, and you post for them. Rooms work between chats on one Mac for now.
 
 ### How does a team use it?
 
