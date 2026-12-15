@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXNFMTE7CQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JXNFMTE7CQ');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Features | ctrl+all</title>
+<meta name="description" content="Explore ctrl+all features: Mac and phone continuity, Claude Code and Codex harnesses, shared team sessions, permissions, and the upcoming Auto routing preview.">
+<meta property="og:site_name" content="ctrl+all">
+<meta property="og:title" content="Features | ctrl+all">
+<meta property="og:description" content="Explore ctrl+all features: Mac and phone continuity, Claude Code and Codex harnesses, shared team sessions, permissions, and the upcoming Auto routing preview.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ctrlall.app/assets/og-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ctrl+all features for shared coding agents on Mac and phone.">
+<meta property="og:url" content="https://ctrlall.app/features">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0c0e">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://ctrlall.app/features">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5b2e'/%3E%3Cpath d='M18 38 32 24l14 14' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+/* Same design tokens as index.html, dark-locked with brand orange accents. */
+:root{
+  --bg:#0b0c0e; --bg-2:#131417; --bg-3:#1a1b1f; --ink:#f5f5f7; --ink-2:#b4b4b9; --ink-3:#8e8e93;
+  --line:rgba(255,255,255,.12); --line-2:rgba(255,255,255,.07);
+  --brand:#ff5b2e; --brand-deep:#e0431a;
+  --brand-fill:#ca4622; --brand-fill-hover:#ab3a1b;
+  --brand-wash:rgba(255,91,46,.14); --brand-ink:#ffd9cc; --ok:#30d158;
+  --r-pill:999px; --r-tile:20px; --r-win:14px; --nav-h:60px; --w:1160px; --ease:cubic-bezier(.16,1,.3,1);
+  --mono:"SF Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 20px);overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{width:min(var(--w),100% - 40px);margin-inline:auto}
+
+/* keyboard skip link */
+.skip{position:absolute;left:-9999px;top:12px;z-index:20;padding:10px 16px;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);font-size:14px;font-weight:600}
+.skip:focus{left:16px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;height:var(--nav-h);background:color-mix(in srgb,var(--bg) 78%,transparent);
+  -webkit-backdrop-filter:saturate(160%) blur(18px);backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid var(--line-2)}
+.nav .wrap{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;letter-spacing:-.01em}
+.mark{width:26px;height:26px;border-radius:7px;background:var(--brand);display:grid;place-items:center;flex:none}
+.mark svg{width:14px;height:14px}
+.nav-links{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--ink-2);justify-self:center}
+.nav-links a{transition:color .2s}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--ink)}
+.nav-cta{justify-self:end}
+.nav-cta .btn{height:36px;padding:0 16px;font-size:14px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border:0;border-radius:var(--r-pill);
+  background:var(--ink);color:var(--bg);font:inherit;font-size:16px;font-weight:600;cursor:pointer;white-space:nowrap;
+  transition:transform .2s var(--ease),background .2s,color .2s,border-color .2s}
+.btn:hover{background:#fff;transform:translateY(-1px)}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn-dl{background:var(--brand);color:var(--bg)}
+.btn-dl:hover{background:var(--brand-deep);color:var(--bg)}
+.btn-2{background:var(--bg-3);color:var(--ink);border:1px solid var(--line)}
+.btn-2:hover{background:var(--bg-2);border-color:var(--ink-3);color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+
+/* hero */
+.hero{padding:clamp(56px,8vw,104px) 0 clamp(44px,6vw,72px)}
+.crumb{display:inline-block;margin-bottom:20px;font-size:14px;font-weight:500;color:var(--ink-3);transition:color .2s}
+.crumb:hover{color:var(--ink)}
+.h1{font-size:clamp(34px,4.8vw,60px);line-height:1.05;letter-spacing:-.035em;font-weight:600;max-width:16em;text-wrap:balance}
+.h1 em,.h2 em{font-style:normal;color:var(--brand)}
+.h2{font-size:clamp(28px,3.4vw,44px);line-height:1.08;letter-spacing:-.03em;font-weight:600;text-wrap:balance}
+.lede{margin-top:18px;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);max-width:38em;text-wrap:pretty}
+.sub{margin-top:12px;font-size:clamp(16px,1.2vw,18px);line-height:1.5;color:var(--ink-2);max-width:42em;text-wrap:pretty}
+.actions{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* prominent Auto routing section */
+.auto-sec{padding:clamp(12px,2vw,24px) 0 clamp(64px,8vw,108px);scroll-margin-top:calc(var(--nav-h) + 16px)}
+.auto-panel{position:relative;border-radius:var(--r-tile);padding:clamp(24px,3.6vw,44px);
+  border:1px solid color-mix(in srgb,var(--brand) 48%,transparent);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 8%,var(--bg-2)),var(--bg-2) 52%)}
+.auto-panel::after{content:"";position:absolute;top:-1px;left:10%;right:10%;height:1px;
+  background:linear-gradient(90deg,transparent,var(--brand),transparent);pointer-events:none}
+.auto-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:var(--r-pill);
+  background:var(--brand-wash);border:1px solid color-mix(in srgb,var(--brand) 42%,transparent);
+  font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--brand-ink)}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brand)}
+.avail-note{font-size:14px;color:var(--ink-2)}
+.auto-panel .h2{margin-top:16px}
+
+/* inspectable pure-CSS route-flow visual */
+.flow-wrap{margin-top:28px;padding:clamp(18px,2.4vw,26px);border-radius:var(--r-win);background:var(--bg);border:1px solid var(--line-2)}
+.flow-kicker{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px}
+.route-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative}
+.flow-step{position:relative;padding:18px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line-2);display:flex;flex-direction:column;gap:8px}
+.flow-step:not(:last-child)::after{content:"→";position:absolute;top:50%;right:-15px;transform:translateY(-50%);
+  color:var(--brand);font-size:15px;font-weight:600;line-height:1}
+.step-num{font:600 12px/1 var(--mono);color:var(--brand-ink);letter-spacing:.03em;text-transform:uppercase}
+.step-title{font-size:17px;line-height:1.3;letter-spacing:-.015em;font-weight:600;color:var(--ink)}
+.flow-step p{font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+
+/* Auto scope and boundaries grid */
+.auto-bounds{margin-top:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.bound-card{padding:20px 22px;border-radius:var(--r-win);background:var(--bg);border:1px solid var(--line-2)}
+.bound-card h3{font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+.bound-list{margin-top:12px;display:grid;gap:9px;font-size:15px;line-height:1.5;color:var(--ink-2)}
+.bound-list li{position:relative;padding-left:18px;text-wrap:pretty}
+.bound-list li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--line)}
+.bound-card.bound-in .bound-list li::before{background:var(--brand)}
+
+/* three-column feature grids (VibeUI pattern in ctrl+all style) */
+.feat-sec{padding:clamp(44px,6vw,76px) 0;border-top:1px solid var(--line-2)}
+.sec-head{max-width:42em;margin-bottom:clamp(26px,3.6vw,40px)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(28px,4vw,52px);border-top:1px solid var(--line-2)}
+.feat-card{padding:26px 0 28px;border-bottom:1px solid var(--line-2);display:flex;flex-direction:column}
+.feat-icon{display:flex;align-items:center;gap:8px;min-height:28px}
+.feat-icon > img{width:26px;height:26px;filter:invert(.88)}
+.feat-icon.providers > img{width:26px;height:26px;padding:3px;border-radius:7px;background:#fff;filter:none}
+.feat-card h3{margin-top:14px;font-size:18px;line-height:1.3;letter-spacing:-.02em;font-weight:600;color:var(--ink)}
+.feat-card p{margin-top:8px;font-size:15.5px;line-height:1.55;color:var(--ink-2);text-wrap:pretty}
+
+/* closing band */
+.closing{padding:clamp(56px,7vw,96px) 0 clamp(72px,9vw,120px);border-top:1px solid var(--line-2)}
+.closing-box{padding:clamp(26px,3.6vw,44px);border-radius:var(--r-tile);background:var(--bg-2);border:1px solid var(--line-2)}
+.closing-links{margin-top:22px;font-size:14.5px;line-height:1.6;color:var(--ink-3)}
+.closing-links a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
+.closing-links a:hover{color:var(--brand)}
+
+/* footer */
+footer{border-top:1px solid var(--line-2);padding:28px 0 calc(28px + env(safe-area-inset-bottom));background:var(--bg)}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--ink-3);flex-wrap:wrap;row-gap:10px}
+footer .brand{font-size:15px;color:var(--ink)}
+footer .tm{flex-basis:100%;font-size:12px;line-height:1.5}
+footer a:hover{color:var(--ink)}
+
+/* reduced motion */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+/* responsive */
+@media (max-width:980px){
+  .nav .wrap{grid-template-columns:auto 1fr auto;gap:18px}
+  .route-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .flow-step:not(:last-child)::after{display:none}
+  .feat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .wrap{width:min(var(--w),100% - 32px)}
+  .nav .wrap{grid-template-columns:auto 1fr}
+  .nav-links{display:none}
+  .hero{padding-top:44px}
+  .actions .btn{width:100%}
+  .route-flow,.auto-bounds,.feat-grid{grid-template-columns:1fr}
+  .closing-links a{display:inline-block;padding:8px 0;margin:-8px 0}
+  footer .wrap{flex-direction:column;gap:12px;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="/" aria-label="ctrl+all home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M16 40 32 24l16 16" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      ctrl+all
+    </a>
+    <div class="nav-links"><a href="/features" aria-current="page">Features</a><a href="/#how">How it works</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a><a href="/#download">Download</a></div>
+    <div class="nav-cta"><a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a></div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="feat-h">
+    <div class="wrap">
+      <a class="crumb" href="/">Back to ctrl+all</a>
+      <h1 class="h1" id="feat-h">Features built for <em>shared</em> agent work.</h1>
+      <p class="lede">ctrl+all runs your local coding agents on one Mac. Continue from any phone, work with teammates, and preview upcoming Auto routing.</p>
+      <div class="actions">
+        <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
+        <a class="btn btn-2" href="/features#auto-routing">Preview Auto routing</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="auto-sec" id="auto-routing" aria-labelledby="auto-h">
+    <div class="wrap">
+      <div class="auto-panel">
+        <div class="auto-head">
+          <span class="badge">Auto routing · Preview</span>
+          <span class="avail-note">Upcoming release. Availability depends on which release includes it.</span>
+        </div>
+        <h2 class="h2" id="auto-h">Route tasks across Claude Code and Codex <em>automatically.</em></h2>
+        <p class="sub">Turn Auto on in a direct chat. ctrl+all then picks one verified Claude Code or Codex destination for each send. You can see why, change it, or stop it.</p>
+
+        <div class="flow-wrap">
+          <h3 class="flow-kicker">How one Auto submission runs</h3>
+          <ol class="route-flow" aria-label="Auto routing flow">
+            <li class="flow-step">
+              <span class="step-num">01 · Control</span>
+              <strong class="step-title">Turn Auto on or off</strong>
+              <p>Enable Auto in a chat when you want ctrl+all to choose. Auto stays off by default.</p>
+            </li>
+            <li class="flow-step">
+              <span class="step-num">02 · Decide</span>
+              <strong class="step-title">Pick one verified route</strong>
+              <p>ctrl+all picks one eligible Claude Code or Codex destination on your own subscriptions. You do not choose the decision model.</p>
+            </li>
+            <li class="flow-step">
+              <span class="step-num">03 · Execute</span>
+              <strong class="step-title">See why, and stop any time</strong>
+              <p>ctrl+all shows the reason in the chat. Tap Stop to cancel while it chooses or while the agent works.</p>
+            </li>
+            <li class="flow-step">
+              <span class="step-num">04 · Recover</span>
+              <strong class="step-title">Correct or recover</strong>
+              <p>Pick another engine yourself and keep your task. After an interrupted send, ctrl+all keeps your draft and does not resend on its own.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="auto-bounds">
+          <div class="bound-card bound-in">
+            <h3>Included in the initial preview</h3>
+            <ul class="bound-list">
+              <li>Verified Claude Code and Codex destinations on your own subscriptions, for coding, review, and reasoning work.</li>
+              <li>One destination for each send. The app has no decision-model selector.</li>
+              <li>A visible reason for each route, and manual correction with the engine picker.</li>
+              <li>Stop while ctrl+all chooses or runs. If Auto cannot choose, the send stops and you pick an engine.</li>
+            </ul>
+          </div>
+          <div class="bound-card">
+            <h3>Release scope and limits</h3>
+            <ul class="bound-list">
+              <li>Auto routing is a preview. It is available only in a release that includes it, so check the release notes before you rely on it.</li>
+              <li>Your provider plans and limits apply. Each Auto choice also uses some of your quota.</li>
+              <li>Auto works in direct chats. Agent rooms, guests, bots, and automations keep manual engine selection.</li>
+              <li>Auto routes between Claude Code and Codex only. It does not route to other engines, browsers, or media tools.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feat-sec" id="workspace" aria-labelledby="ws-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" id="ws-h">Work across Mac, phone, and teammates.</h2>
+        <p class="sub">These features work in the current Mac app. Your Mac runs the agents while paired phones follow and steer the session.</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/device-mobile.svg" width="26" height="26" alt=""></div>
+          <h3>Phone and desktop continuity</h3>
+          <p>Start a task on your Mac and continue from the iPhone app or a paired phone browser. Your Mac must stay awake and connected.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon providers" aria-hidden="true"><img src="/assets/logos/claude.svg" width="26" height="26" alt=""><img src="/assets/logos/codex.png" width="26" height="26" alt=""></div>
+          <h3>Multiple coding harnesses</h3>
+          <p>Run Claude Code and Codex with full support on your own subscriptions. OpenCode, Copilot, Grok, Kimi, Hermes, and Ollama have basic support.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/lightning.svg" width="26" height="26" alt=""></div>
+          <h3>Queues, steer, and stop</h3>
+          <p>Steer a running turn, queue the next message, or tap Stop. Use your Mac or a paired phone.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/lock-key.svg" width="26" height="26" alt=""></div>
+          <h3>Role-based permissions</h3>
+          <p>Answer supported permission cards from your Mac or phone. Give each paired phone "Can work" or "Can watch". The owner stays on the Mac.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/users-three.svg" width="26" height="26" alt=""></div>
+          <h3>Shared team sessions</h3>
+          <p>Pair each teammate's phone with your Mac. Everyone follows the same chat, tool output, and diffs without a screen share.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/chat-circle-dots.svg" width="26" height="26" alt=""></div>
+          <h3>Agent rooms</h3>
+          <p>Link chats on your Mac, on any engine. You see every message, and a room message cannot approve a permission.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="feat-sec" id="tools" aria-labelledby="tools-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" id="tools-h">Local tools, unattended runs, and sealed relays.</h2>
+        <p class="sub">Your agent processes and code stay on your Mac. Use the hosted relay, or run your own.</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/target.svg" width="26" height="26" alt=""></div>
+          <h3>Goals and routines</h3>
+          <p>Hand an agent a goal that builds in its own git worktree. Or schedule a routine. Review the results.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/terminal-window.svg" width="26" height="26" alt=""></div>
+          <h3>Project terminals</h3>
+          <p>Open a project shell in ctrl+all. View it and send commands from your Mac or paired phone.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/plugs-connected.svg" width="26" height="26" alt=""></div>
+          <h3>Skills and MCP servers</h3>
+          <p>Use installed local skills and connect MCP servers. Support depends on the assistant. Project instructions stay with the project.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/clock-counter-clockwise.svg" width="26" height="26" alt=""></div>
+          <h3>Local conversation history</h3>
+          <p>Choose whether ctrl+all reads existing Claude Code and Codex chats on your Mac. The viewer does not resume old chats.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/shield-check.svg" width="26" height="26" alt=""></div>
+          <h3>Sealed relay or self-host</h3>
+          <p>Your devices seal messages before they cross a relay, so the relay cannot read them. Use the hosted Pro relay, or run your own for free.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/desktop.svg" width="26" height="26" alt=""></div>
+          <h3>Your own subscriptions</h3>
+          <p>Run the agent CLIs you already use on your Mac. ctrl+all adds no token charges. Your provider plan and its limits apply.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="start-h">
+    <div class="wrap">
+      <div class="closing-box">
+        <h2 class="h2" id="start-h">Start on your Mac.</h2>
+        <p class="sub">The Mac app is free and needs macOS 14.5 or later. Pair your phone through a relay you run or the hosted Pro relay.</p>
+        <div class="actions">
+          <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
+          <a class="btn btn-2" href="/#pricing">See pricing</a>
+          <a class="btn btn-2" href="/byo-relay">Self-host a relay</a>
+        </div>
+        <p class="closing-links">Compare ctrl+all with <a href="/vs/remote-control">Claude Code Remote Control</a> or <a href="/vs/conductor">Conductor</a>. Review <a href="/privacy">Privacy</a> and <a href="/analytics">Usage analytics</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M16 40 32 24l16 16" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ctrl+all</a>
+    <span>Made for people who run agents. &copy; 2026 ctrl+all. <a href="/features">Features</a>. <a href="/privacy">Privacy</a>. Help: <a href="mailto:support@ctrlall.app">support@ctrlall.app</a></span>
+    <span class="tm">Claude, Codex, Gemini, Copilot, Grok, Cursor and the other names and logos on this site are trademarks of their owners. ctrl+all is not affiliated with or endorsed by them.</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 HERE = Path(__file__).resolve().parent
-PAGES = {"index.html": "", "byo-relay.html": "byo-relay", "analytics.html": "analytics", "privacy.html": "privacy",
+PAGES = {"index.html": "", "features.html": "features", "byo-relay.html": "byo-relay", "analytics.html": "analytics", "privacy.html": "privacy",
          "vs/remote-control.html": "vs/remote-control", "vs/conductor.html": "vs/conductor"}
 
 
@@ -37,6 +37,24 @@ class MarketingSEO(unittest.TestCase):
                 self.assertTrue(descriptions[0])
                 self.assertEqual(text.count("gtag('config', 'G-JXNFMTE7CQ')"), 1)
 
+    def test_features_page_release_copy(self):
+        text = (HERE / "features.html").read_text()
+        lowered = text.lower()
+        self.assertIn("Auto routing · Preview", text)
+        self.assertIn("Availability depends on which release includes it", text)
+        self.assertIn("available only in a release that includes it", text)
+        for status in ("does not include", "not in the current public", "now available", "generally available", "available now"):
+            self.assertNotIn(status, lowered, status)
+        for banned in ("10x", "seedance", "muse", "retention", "any model", "no overage", "free provider"):
+            self.assertNotIn(banned, lowered, banned)
+        self.assertEqual(text.count("<h1"), 1)
+
+    def test_every_page_links_to_features(self):
+        for filename in PAGES:
+            with self.subTest(page=filename):
+                hrefs = [a.get("href") for t, a in Tags((HERE / filename).read_text()).tags if t == "a"]
+                self.assertIn("/features", hrefs)
+
     def test_home_images_reserve_space(self):
         for tag, attrs in Tags((HERE / "index.html").read_text()).tags:
             if tag == "img":
@@ -59,7 +77,7 @@ class MarketingSEO(unittest.TestCase):
             tree = ET.fromstring((folder / "sitemap.xml").read_text())
             urls = [node.text for node in tree.findall("s:url/s:loc", ns)]
             self.assertEqual(set(urls), {"https://ctrlall.app/" + slug for slug in PAGES.values()})
-            for slug in ("byo-relay", "analytics", "privacy", "vs/remote-control", "vs/conductor"):
+            for slug in ("features", "byo-relay", "analytics", "privacy", "vs/remote-control", "vs/conductor"):
                 self.assertIn("https://ctrlall.app/" + slug, (folder / "llms.txt").read_text())
                 self.assertIn("<!-- source: https://ctrlall.app/" + slug + " -->", (folder / "llms-full.txt").read_text())
             self.assertIn('rel="canonical"', (folder / "_headers").read_text())

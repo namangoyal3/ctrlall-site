@@ -1,6 +1,6 @@
 # ctrl+all - full content
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
-Generated: 2026-12-11
+Generated: 2026-12-16
 
 ---
 <!-- source: https://ctrlall.app/ -->
@@ -9,7 +9,7 @@ Generated: 2026-12-11
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-11
+Last updated: 2026-12-16
 
 ## Your coding agent, now multiplayer.
 
@@ -81,6 +81,8 @@ See available updates in Settings. Restart when your work can pause.
 ### Your existing tools
 
 Use installed skills and connected MCP servers with supported assistants.
+
+Explore every capability and the upcoming Auto routing preview. [See all features](https://ctrlall.app/features).
 
 ## Zero tokens metered.
 
@@ -240,6 +242,107 @@ No. Since version 1.0.0 the app is signed with an Apple Developer ID and notariz
 ## Related
 - [Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
 - [Support](mailto:support@ctrlall.app)
+
+---
+<!-- source: https://ctrlall.app/features -->
+[Back to ctrl+all](https://ctrlall.app/)
+
+## Features built for shared agent work.
+
+ctrl+all runs your local coding agents on one Mac. Continue from any phone, work with teammates, and preview upcoming Auto routing.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [Preview Auto routing](https://ctrlall.app/features#auto-routing)
+
+Auto routing · Preview Upcoming release. Availability depends on which release includes it.
+
+## Route tasks across Claude Code and Codex automatically.
+
+Turn Auto on in a direct chat. ctrl+all then picks one verified Claude Code or Codex destination for each send. You can see why, change it, or stop it.
+
+### How one Auto submission runs
+
+1. 01 · Control **Turn Auto on or off** Enable Auto in a chat when you want ctrl+all to choose. Auto stays off by default.
+2. 02 · Decide **Pick one verified route** ctrl+all picks one eligible Claude Code or Codex destination on your own subscriptions. You do not choose the decision model.
+3. 03 · Execute **See why, and stop any time** ctrl+all shows the reason in the chat. Tap Stop to cancel while it chooses or while the agent works.
+4. 04 · Recover **Correct or recover** Pick another engine yourself and keep your task. After an interrupted send, ctrl+all keeps your draft and does not resend on its own.
+
+### Included in the initial preview
+
+- Verified Claude Code and Codex destinations on your own subscriptions, for coding, review, and reasoning work.
+- One destination for each send. The app has no decision-model selector.
+- A visible reason for each route, and manual correction with the engine picker.
+- Stop while ctrl+all chooses or runs. If Auto cannot choose, the send stops and you pick an engine.
+
+### Release scope and limits
+
+- Auto routing is a preview. It is available only in a release that includes it, so check the release notes before you rely on it.
+- Your provider plans and limits apply. Each Auto choice also uses some of your quota.
+- Auto works in direct chats. Agent rooms, guests, bots, and automations keep manual engine selection.
+- Auto routes between Claude Code and Codex only. It does not route to other engines, browsers, or media tools.
+
+## Work across Mac, phone, and teammates.
+
+These features work in the current Mac app. Your Mac runs the agents while paired phones follow and steer the session.
+
+### Phone and desktop continuity
+
+Start a task on your Mac and continue from the iPhone app or a paired phone browser. Your Mac must stay awake and connected.
+
+### Multiple coding harnesses
+
+Run Claude Code and Codex with full support on your own subscriptions. OpenCode, Copilot, Grok, Kimi, Hermes, and Ollama have basic support.
+
+### Queues, steer, and stop
+
+Steer a running turn, queue the next message, or tap Stop. Use your Mac or a paired phone.
+
+### Role-based permissions
+
+Answer supported permission cards from your Mac or phone. Give each paired phone "Can work" or "Can watch". The owner stays on the Mac.
+
+### Shared team sessions
+
+Pair each teammate's phone with your Mac. Everyone follows the same chat, tool output, and diffs without a screen share.
+
+### Agent rooms
+
+Link chats on your Mac, on any engine. You see every message, and a room message cannot approve a permission.
+
+## Local tools, unattended runs, and sealed relays.
+
+Your agent processes and code stay on your Mac. Use the hosted relay, or run your own.
+
+### Goals and routines
+
+Hand an agent a goal that builds in its own git worktree. Or schedule a routine. Review the results.
+
+### Project terminals
+
+Open a project shell in ctrl+all. View it and send commands from your Mac or paired phone.
+
+### Skills and MCP servers
+
+Use installed local skills and connect MCP servers. Support depends on the assistant. Project instructions stay with the project.
+
+### Local conversation history
+
+Choose whether ctrl+all reads existing Claude Code and Codex chats on your Mac. The viewer does not resume old chats.
+
+### Sealed relay or self-host
+
+Your devices seal messages before they cross a relay, so the relay cannot read them. Use the hosted Pro relay, or run your own for free.
+
+### Your own subscriptions
+
+Run the agent CLIs you already use on your Mac. ctrl+all adds no token charges. Your provider plan and its limits apply.
+
+## Start on your Mac.
+
+The Mac app is free and needs macOS 14.5 or later. Pair your phone through a relay you run or the hosted Pro relay.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [See pricing](https://ctrlall.app/#pricing) [Self-host a relay](https://ctrlall.app/byo-relay)
+
+Compare ctrl+all with [Claude Code Remote Control](https://ctrlall.app/vs/remote-control) or [Conductor](https://ctrlall.app/vs/conductor). Review [Privacy](https://ctrlall.app/privacy) and [Usage analytics](https://ctrlall.app/analytics).
 
 ---
 <!-- source: https://ctrlall.app/byo-relay -->

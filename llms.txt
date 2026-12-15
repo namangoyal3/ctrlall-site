@@ -8,6 +8,7 @@ Free Mac app. Needs macOS 14.5 or later. Runs on Apple silicon and Intel. The ho
 
 ## Core pages
 - [Home](https://ctrlall.app/index.md): Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone.
+- [Features](https://ctrlall.app/features): Mac and phone continuity, supported harnesses, team sessions, and the upcoming Auto routing preview
 - [Run your own relay](https://ctrlall.app/byo-relay): what a self-hosted relay sees and how to connect an existing relay
 - [Usage analytics](https://ctrlall.app/analytics): every usage event, its allowed properties, and the opt-out control
 - [Privacy](https://ctrlall.app/privacy): data collected by the app, relay and website, and your choices
