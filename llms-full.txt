@@ -336,6 +336,30 @@ Your devices seal messages before they cross a relay, so the relay cannot read t
 
 Run the agent CLIs you already use on your Mac. ctrl+all adds no token charges. Your provider plan and its limits apply.
 
+## One page for each feature.
+
+Each page has its own link you can share, with a preview image of its own.
+
+### Remote control
+
+Send, steer, stop and approve from a paired phone while your Mac runs Claude Code or Codex.
+
+### Multiplayer
+
+Share one chat on your Mac with teammates who can work or can watch.
+
+### Automatic routing
+
+A Preview that chooses between Claude Code and Codex for each message. Other engines stay manual.
+
+### Bots
+
+Bot Gateway, scoped to the chats you share. A two-way connector is a preview and is not released.
+
+### Self-host a relay
+
+Run the relay that carries sealed messages between your Mac and phone, for free.
+
 ## Start on your Mac.
 
 The Mac app is free and needs macOS 14.5 or later. Pair your phone through a relay you run or the hosted Pro relay.
@@ -343,6 +367,234 @@ The Mac app is free and needs macOS 14.5 or later. Pair your phone through a rel
 [Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [See pricing](https://ctrlall.app/#pricing) [Self-host a relay](https://ctrlall.app/byo-relay)
 
 Compare ctrl+all with [Claude Code Remote Control](https://ctrlall.app/vs/remote-control) or [Conductor](https://ctrlall.app/vs/conductor). Review [Privacy](https://ctrlall.app/privacy) and [Usage analytics](https://ctrlall.app/analytics).
+
+---
+<!-- source: https://ctrlall.app/remote-control -->
+[All features](https://ctrlall.app/features)
+
+## Remote control your coding agent from your phone.
+
+ctrl+all runs Claude Code and Codex on your Mac. The iPhone app or a paired phone browser shows the same chat, so you can send a task, steer a turn, or answer an approval when you are away from your desk.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [See all features](https://ctrlall.app/features#workspace)
+
+Illustration of the phone and Mac. It is not a screenshot.
+
+## From your Mac to your phone in four steps.
+
+Your Mac runs the agents. The phone is a window onto the same chat.
+
+1. 01 · Install **Install the Mac app** The Mac app is free. It finds the agent CLIs you already have, such as Claude Code and Codex.
+2. 02 · Pair **Scan one QR code** Scan the pairing QR code with your phone, then approve the device on your Mac. The phone keeps its own keys.
+3. 03 · Work **Send, steer, stop** Send a task, steer a running turn, queue the next message, or tap Stop.
+4. 04 · Approve **Answer from anywhere** Supported permission cards appear on the Mac and the phone. One Allow answers the card, and the card shows it was answered.
+
+## What the phone does, and what it needs.
+
+### From your phone
+
+- View your chats and follow a turn as it runs.
+- Send tasks, steer a running turn, queue the next message, or stop.
+- Answer supported permission cards with Allow or Deny.
+- View a project terminal and send commands to it.
+- Use the iPhone app from the App Store, or open the pairing link in a phone browser. The Android app is coming soon.
+
+### Limits to know
+
+- Your Mac runs the agents and must stay awake and connected. Your code and agent processes stay on it.
+- A phone reaches your Mac through a relay. Use the hosted Pro relay (30 days free, card required) or run your own for free.
+- Your devices seal messages before they cross the relay, so the relay cannot read them.
+- Claude Code and Codex have full support. Other engines have basic support.
+- ctrl+all manages its own project shells. It does not attach to a Terminal.app or iTerm session that is already open.
+
+## Start on your Mac.
+
+The Mac app is free and needs macOS 14.5 or later. Pair your phone through a relay you run or the hosted Pro relay.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [All features](https://ctrlall.app/features)
+
+Bring teammates into the same chat with [Multiplayer](https://ctrlall.app/multiplayer), or [run your own relay](https://ctrlall.app/byo-relay). Compare with [Claude Code Remote Control](https://ctrlall.app/vs/remote-control). Review [Privacy](https://ctrlall.app/privacy).
+
+---
+<!-- source: https://ctrlall.app/multiplayer -->
+[All features](https://ctrlall.app/features)
+
+## Your coding agent, now multiplayer.
+
+Teammates and agents share one session that runs on your Mac. Each person watches, steers or approves from their own phone, so nobody needs a screen share to hand over a prompt.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [See all features](https://ctrlall.app/features#workspace)
+
+Illustration with example names. It is not a screenshot.
+
+## One session, shared with roles.
+
+The owner stays on the Mac and decides who can do what.
+
+1. 01 · Invite **Pair a phone or send a link** Each teammate pairs their own phone. A watch link opens a chat in a browser with no install.
+2. 02 · Role **Can work or Can watch** "Can work" sends tasks and approves steps. "Can watch" follows the chat. The owner manages people.
+3. 03 · Share **Follow the same chat** Everyone sees the same chat, tool output and diffs, live.
+4. 04 · Answer **One Allow for all** One Allow from anyone with the role answers a permission card for everyone, and the card shows who answered.
+
+## What is shared, and what is not.
+
+### Available in the Mac app
+
+- Roles on each paired phone: "Can work" or "Can watch". The owner stays on the Mac.
+- Watch links that open on join.ctrlall.app in any browser. A link guest can ask to send messages to the one chat they watch, and you allow it at the Mac.
+- Keys, tokens, private keys and card numbers show as \[redacted\] to a link guest, a "Can watch" device or a member with limited access.
+- An access log in Settings, Advanced: who opened a link, who watched, who asked to steer, and what you decided.
+- Goals that keep building in their own git worktree while your Mac stays awake.
+
+### Limits to know
+
+- Everything runs on your Mac. It must stay awake and connected for others to join.
+- A watch link through the hosted relay needs Pro, because the Mac needs Pro to use that relay. A relay you run is free.
+- Device collaboration works today. Paid Team subscriptions are coming soon.
+- A "Can watch" phone follows a chat and can ask to send a message. You allow it at the Mac.
+- Claude Code and Codex have full support. Other engines have basic support.
+
+## Share one session.
+
+The Mac app is free and needs macOS 14.5 or later. Each teammate pairs a separate device.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [All features](https://ctrlall.app/features)
+
+Add a bot to a chat with [Bots](https://ctrlall.app/bots), or use your phone alone with [Remote control](https://ctrlall.app/remote-control). Review [Privacy](https://ctrlall.app/privacy).
+
+---
+<!-- source: https://ctrlall.app/automatic-routing -->
+[All features](https://ctrlall.app/features)
+
+Automatic · Preview In the Mac app since 1.0.36. Off by default.
+
+## Automatic routing for Claude Code and Codex.
+
+Claude Code and Codex are coding-agent harnesses. ctrl+all runs the ones you have on your Mac, on your own subscriptions. Automatic is a Preview that chooses between exactly those two for each message and tells you which one it chose.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [What it does and does not do](https://ctrlall.app/#scope-h)
+
+Illustration of the engine menu. It is not a screenshot.
+
+## How one Automatic message runs.
+
+Automatic works in direct chats, on the Mac and the phone.
+
+1. 01 · Control **Choose Automatic** Pick Automatic in the engine menu for a chat. Other engines in the menu stay manual.
+2. 02 · Decide **One destination** ctrl+all picks one eligible Claude Code or Codex destination. You do not choose a decision model.
+3. 03 · Execute **See why, and stop** The chat says which engine was chosen and why, for example "Auto chose Codex for a review task." Stop works while it chooses or runs.
+4. 04 · Recover **Correct or retry** Pick another engine yourself and keep your task. Automatic never repeats a send that failed.
+
+## What Automatic does, and what it does not.
+
+### Today, in the Preview
+
+- Chooses between Claude Code and Codex, for coding, review and reasoning work, or to keep a conversation on one engine.
+- Uses your own Claude Code and Codex subscriptions. Your provider plans and limits apply, and each Auto choice also uses some of your quota.
+- Shows the engine and the reason in the chat. If Automatic cannot choose, the send stops and you pick an engine.
+- Codex uses its own default model.
+
+### Not part of it
+
+- Other engines, such as OpenCode, Copilot, Grok, Kimi, Hermes and Ollama, are manual only. Automatic never picks them.
+- Agent rooms, guests, bots and automations keep manual engine selection.
+- It does not route to browsers or media tools, and it does not split one message across both engines.
+- It is a Preview. Check the release notes for the release you run before you rely on it.
+
+## Try it in a direct chat.
+
+The Mac app is free and needs macOS 14.5 or later. Automatic is off until you choose it.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [All features](https://ctrlall.app/features)
+
+See [Auto routing on the features page](https://ctrlall.app/features#auto-routing), or follow your chats from a phone with [Remote control](https://ctrlall.app/remote-control). Review [Privacy](https://ctrlall.app/privacy).
+
+---
+<!-- source: https://ctrlall.app/bots -->
+[All features](https://ctrlall.app/features)
+
+## Bring a bot into a chat you choose.
+
+A bot you connect gets the chats you share with it and nothing else. This page separates what Bot Gateway does today from a two-way connector that is still a preview.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [Read about the preview](https://ctrlall.app/#preview)
+
+Illustration of the two states. It is not a screenshot.
+
+## Today: Bot Gateway.
+
+Add a bot on the Team page, then share the chats you want it to use.
+
+1. 01 · Add **Add a bot** On the Mac, open Team and add a bot by name. Copy its link with instructions and give the text to the bot.
+2. 02 · Share **Choose a chat and a level** Share a chat as "Can read" or "Can read and send". Nothing else is visible to the bot.
+3. 03 · Connect **Link or gateway** The bot opens its bot link, or connects to the bot gateway with MCP over HTTP.
+4. 04 · Review **See what it did** The Team page shows what each bot did. Stop sharing, New link or Remove takes access away.
+
+Available today
+
+## What a bot can and cannot do.
+
+The Mac applies every rule on each call. A changed or hostile gateway cannot get more than this.
+
+### A bot can
+
+- List the chats you shared with it, and see if it can send to each one.
+- Read the messages of a shared chat.
+- Wait up to 25 seconds for a turn to end, a card to wait for you, or a turn to fail.
+- Send a message into a chat you shared for sending. It starts a turn now or waits in the queue.
+
+### A bot cannot
+
+- See a chat you did not share, tool calls and output, your notes, your keys, or your own agent session.
+- Answer a permission card. Only you approve a tool call.
+- Open a terminal, read a file, change a setting, start a chat, or interrupt a turn.
+- See or join an agent room. Secrets show as \[redacted\] to a bot.
+
+**Share for sending with care.** A bot with send access can ask the agent to print any file the agent can read in that chat's repository, and then read the reply. Share a chat for sending only if you accept this.
+
+Preview · not released
+
+## Next: a two-way connector.
+
+You write to one named bot, and the bot can answer. It is in review and is not in a released app, so you cannot use it yet.
+
+### What the preview adds
+
+- You write to one named bot, in a chat that is shared with it for sending.
+- The bot reads its messages once each, and answers a message once, only in its own chat.
+- The Team page shows a write box on that bot's row, with each message's state and Cancel.
+- The same send limits apply as today, and approval cards still come to you.
+
+### What it does not claim
+
+- It has been checked with a mock bot only. No bot from any vendor is shown or promised to work.
+- It is not a way to talk to every bot, and it does not hand work to bots on its own.
+- Nothing the agent writes is forwarded to the bot automatically.
+- Its timing depends on a later release. Check the release notes.
+
+## Where each part stands.
+
+### Available today
+
+- Bot links and Bot Gateway, scoped to the chats you share.
+- Read-only or read and send access, set per chat.
+- A bot gets none of your notes, none of your API keys, none of ctrl+all's own tools and never your own agent session.
+- "Can work without approval" is off by default. It works only in a Claude chat whose folder is the top of a git repository, so use it only for a project you can restore.
+
+### Preview or not claimed
+
+- The two-way connector is a preview and is not released.
+- No bot from a named vendor is promised to work.
+- There is no automatic delegation of work to bots.
+- A bot cannot approve a step, and it does not join agent rooms.
+
+## Add a bot from the Team page.
+
+The Mac app is free and needs macOS 14.5 or later. Bots reach your Mac through a relay you run or the hosted Pro relay.
+
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [All features](https://ctrlall.app/features)
+
+Share a chat with people too: [Multiplayer](https://ctrlall.app/multiplayer). See [all features](https://ctrlall.app/features), or review [Privacy](https://ctrlall.app/privacy).
 
 ---
 <!-- source: https://ctrlall.app/byo-relay -->

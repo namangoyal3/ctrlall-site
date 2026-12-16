@@ -10,7 +10,8 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 HERE = Path(__file__).resolve().parent
-PAGES = {"index.html": "", "features.html": "features", "byo-relay.html": "byo-relay", "analytics.html": "analytics", "privacy.html": "privacy",
+PAGES = {"index.html": "", "features.html": "features", "remote-control.html": "remote-control", "multiplayer.html": "multiplayer",
+         "automatic-routing.html": "automatic-routing", "bots.html": "bots", "byo-relay.html": "byo-relay", "analytics.html": "analytics", "privacy.html": "privacy",
          "vs/remote-control.html": "vs/remote-control", "vs/conductor.html": "vs/conductor"}
 
 
@@ -77,7 +78,7 @@ class MarketingSEO(unittest.TestCase):
             tree = ET.fromstring((folder / "sitemap.xml").read_text())
             urls = [node.text for node in tree.findall("s:url/s:loc", ns)]
             self.assertEqual(set(urls), {"https://ctrlall.app/" + slug for slug in PAGES.values()})
-            for slug in ("features", "byo-relay", "analytics", "privacy", "vs/remote-control", "vs/conductor"):
+            for slug in ("features", "remote-control", "multiplayer", "automatic-routing", "bots", "byo-relay", "analytics", "privacy", "vs/remote-control", "vs/conductor"):
                 self.assertIn("https://ctrlall.app/" + slug, (folder / "llms.txt").read_text())
                 self.assertIn("<!-- source: https://ctrlall.app/" + slug + " -->", (folder / "llms-full.txt").read_text())
             self.assertIn('rel="canonical"', (folder / "_headers").read_text())

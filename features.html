@@ -134,6 +134,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offs
 .feat-icon > img{width:26px;height:26px;filter:invert(.88)}
 .feat-icon.providers > img{width:26px;height:26px;padding:3px;border-radius:7px;background:#fff;filter:none}
 .feat-card h3{margin-top:14px;font-size:18px;line-height:1.3;letter-spacing:-.02em;font-weight:600;color:var(--ink)}
+.feat-card h3 a{text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:1px;text-underline-offset:4px;transition:color .2s}
+.feat-card h3 a:hover{color:var(--brand)}
 .feat-card p{margin-top:8px;font-size:15.5px;line-height:1.55;color:var(--ink-2);text-wrap:pretty}
 
 /* closing band */
@@ -340,6 +342,37 @@ footer a:hover{color:var(--ink)}
           <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/desktop.svg" width="26" height="26" alt=""></div>
           <h3>Your own subscriptions</h3>
           <p>Run the agent CLIs you already use on your Mac. ctrl+all adds no token charges. Your provider plan and its limits apply.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="feat-sec" id="feature-pages" aria-labelledby="pages-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" id="pages-h">One page for each feature.</h2>
+        <p class="sub">Each page has its own link you can share, with a preview image of its own.</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <h3><a href="/remote-control">Remote control</a></h3>
+          <p>Send, steer, stop and approve from a paired phone while your Mac runs Claude Code or Codex.</p>
+        </article>
+        <article class="feat-card">
+          <h3><a href="/multiplayer">Multiplayer</a></h3>
+          <p>Share one chat on your Mac with teammates who can work or can watch.</p>
+        </article>
+        <article class="feat-card">
+          <h3><a href="/automatic-routing">Automatic routing</a></h3>
+          <p>A Preview that chooses between Claude Code and Codex for each message. Other engines stay manual.</p>
+        </article>
+        <article class="feat-card">
+          <h3><a href="/bots">Bots</a></h3>
+          <p>Bot Gateway, scoped to the chats you share. A two-way connector is a preview and is not released.</p>
+        </article>
+        <article class="feat-card">
+          <h3><a href="/byo-relay">Self-host a relay</a></h3>
+          <p>Run the relay that carries sealed messages between your Mac and phone, for free.</p>
         </article>
       </div>
     </div>
