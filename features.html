@@ -176,6 +176,7 @@ footer a:hover{color:var(--ink)}
   footer .wrap{flex-direction:column;gap:12px;align-items:flex-start}
 }
 </style>
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 
@@ -205,7 +206,42 @@ footer a:hover{color:var(--ink)}
     </div>
   </section>
 
-  <section class="auto-sec" id="auto-routing" aria-labelledby="auto-h">
+  <section class="mo-sec" id="f-remote" aria-labelledby="f-remote-h">
+  <div class="wrap mo-grid">
+    <div class="mo-copy">
+      <h2 class="h2" id="f-remote-h">Tap Allow from your phone.</h2>
+      <p class="sub">Your Mac runs the agent. Your phone shows the same chat, so you can send a task, steer a turn or tap Allow.</p>
+      <a class="mo-link" href="/remote-control">Remote control <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+    </div>
+    <figure class="mo-fig" data-lottie="/assets/lottie/remote-control.json">
+      <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="A phone shows a permission card. A tap on Allow answers it and the Mac chat continues."></div>
+        <span class="mo-ov btn-t" style="left:75.6%;top:75.0%" data-from="78" data-to="120" aria-hidden="true">Allow</span>
+        <span class="mo-ov btn-t mut" style="left:86.9%;top:75.0%" data-from="78" data-to="154" aria-hidden="true">Deny</span>
+      </div>
+      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="72">The agent asks to edit a file</span><span class="mo-cap" data-from="72" data-to="125">Tap Allow on your phone</span><span class="mo-cap" data-from="125">The Mac gets the answer and carries on</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="mo-sec flip" id="f-multi" aria-labelledby="f-multi-h">
+  <div class="wrap mo-grid">
+    <div class="mo-copy">
+      <h2 class="h2" id="f-multi-h">Teammates and agents, one chat.</h2>
+      <p class="sub">Everyone follows the same session. Give each person Can work or Can watch. One Allow answers for everyone.</p>
+      <a class="mo-link" href="/multiplayer">Multiplayer <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+    </div>
+    <figure class="mo-fig" data-lottie="/assets/lottie/multiplayer.json">
+      <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="Two teammates, a Claude Code agent and a bot share one chat thread. One Allow answers a permission card for all."></div>
+        <span class="mo-ov l" style="left:18.8%;top:26.1%" data-from="44" aria-hidden="true">Priya</span>
+        <span class="mo-ov l" style="left:18.8%;top:40.0%" data-from="70" aria-hidden="true">Claude Code</span>
+        <span class="mo-ov l" style="left:18.8%;top:53.9%" data-from="100" aria-hidden="true">Deepak</span>
+        <span class="mo-ov l" style="left:18.8%;top:67.8%" data-from="140" aria-hidden="true">Review bot</span>
+        <span class="mo-ov l" style="left:13.0%;top:85.8%" data-from="182" aria-hidden="true">Allow Edit?</span>
+      </div>
+      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="40">Teammates join the session</span><span class="mo-cap" data-from="40" data-to="130">Everyone sees the same chat, live</span><span class="mo-cap" data-from="130" data-to="176">A bot can join too</span><span class="mo-cap" data-from="176">One Allow answers for all</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="auto-sec" id="auto-routing" aria-labelledby="auto-h">
     <div class="wrap">
       <div class="auto-panel">
         <div class="auto-head">
@@ -214,6 +250,17 @@ footer a:hover{color:var(--ink)}
         </div>
         <h2 class="h2" id="auto-h">Route tasks across Claude Code and Codex <em>automatically.</em></h2>
         <p class="sub">Turn Auto on in a direct chat. ctrl+all then picks one verified Claude Code or Codex destination for each send. You can see why, change it, or stop it.</p>
+
+        <div class="mo-inset">
+    <figure class="mo-fig" data-lottie="/assets/lottie/automatic-routing.json">
+      <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="A message reaches the router. It picks Codex for a review task, then Claude Code for the next message."></div>
+        <span class="mo-ov eng" style="left:82.5%;top:26.7%" aria-hidden="true"><img src="assets/logos/claude.svg" width="28" height="28" alt="" loading="lazy">Claude Code</span>
+        <span class="mo-ov eng" style="left:82.5%;top:73.3%" aria-hidden="true"><img src="assets/logos/codex.png" width="28" height="28" alt="" loading="lazy">Codex</span>
+        <span class="mo-ov mut" style="left:44.6%;top:66.1%" aria-hidden="true">Automatic</span>
+      </div>
+      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="60">You send a message</span><span class="mo-cap" data-from="60" data-to="130">Auto chose Codex for a review task</span><span class="mo-cap" data-from="130" data-to="200">Next message, next choice</span><span class="mo-cap" data-from="200">Auto chose Claude Code for a coding task</span></figcaption>
+    </figure>
+        </div>
 
         <div class="flow-wrap">
           <h3 class="flow-kicker">How one Auto submission runs</h3>
@@ -236,7 +283,7 @@ footer a:hover{color:var(--ink)}
             <li class="flow-step">
               <span class="step-num">04 · Recover</span>
               <strong class="step-title">Correct or recover</strong>
-              <p>Pick another engine yourself and keep your task. After an interrupted send, ctrl+all keeps your draft and does not resend on its own.</p>
+              <p>Pick another coding agent yourself and keep your task. After an interrupted send, ctrl+all keeps your draft and does not resend on its own.</p>
             </li>
           </ol>
         </div>
@@ -247,8 +294,8 @@ footer a:hover{color:var(--ink)}
             <ul class="bound-list">
               <li>Verified Claude Code and Codex destinations on your own subscriptions, for coding, review, and reasoning work.</li>
               <li>One destination for each send. The app has no decision-model selector.</li>
-              <li>A visible reason for each route, and manual correction with the engine picker.</li>
-              <li>Stop while ctrl+all chooses or runs. If Auto cannot choose, the send stops and you pick an engine.</li>
+              <li>A visible reason for each route, and manual correction with the coding agent picker.</li>
+              <li>Stop while ctrl+all chooses or runs. If Auto cannot choose, the send stops and you pick an coding agent.</li>
             </ul>
           </div>
           <div class="bound-card">
@@ -256,14 +303,32 @@ footer a:hover{color:var(--ink)}
             <ul class="bound-list">
               <li>Auto routing is a preview. It is available only in a release that includes it, so check the release notes before you rely on it.</li>
               <li>Your provider plans and limits apply. Each Auto choice also uses some of your quota.</li>
-              <li>Auto works in direct chats. Agent rooms, guests, bots, and automations keep manual engine selection.</li>
-              <li>Auto routes between Claude Code and Codex only. It does not route to other engines, browsers, or media tools.</li>
+              <li>Auto works in direct chats. Agent rooms, guests, bots, and automations keep manual coding agent selection.</li>
+              <li>Auto routes between Claude Code and Codex only. It does not route to other coding agents, browsers, or media tools.</li>
             </ul>
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  <section class="mo-sec" id="f-bots" aria-labelledby="f-bots-h">
+  <div class="wrap mo-grid">
+    <div class="mo-copy">
+      <h2 class="h2" id="f-bots-h">Bring a bot into the chat.</h2>
+      <p class="sub">Share a chat with a bot. Write to it, and its answer lands in the same chat.</p>
+      <a class="mo-link" href="/bots">Bots <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+    </div>
+    <figure class="mo-fig" data-lottie="/assets/lottie/bots.json">
+      <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="A bot joins a shared chat and sends a message into it. You write to the bot and it answers in the chat."></div>
+        <span class="mo-ov mut" style="left:84.2%;top:46.1%" aria-hidden="true">Your bot</span>
+        <span class="mo-ov pill" style="left:32.9%;top:61.1%" data-from="150" aria-hidden="true">Available in 1.0.39</span>
+      </div>
+      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="60">Share a chat with a bot</span><span class="mo-cap" data-from="60" data-to="150">The bot reads it and sends into it</span><span class="mo-cap" data-from="150">You write to the bot, it answers in the chat</span></figcaption>
+    </figure>
+  </div>
+</section>
+
 
   <section class="feat-sec" id="workspace" aria-labelledby="ws-h">
     <div class="wrap">
@@ -279,7 +344,7 @@ footer a:hover{color:var(--ink)}
         </article>
         <article class="feat-card">
           <div class="feat-icon providers" aria-hidden="true"><img src="/assets/logos/claude.svg" width="26" height="26" alt=""><img src="/assets/logos/codex.png" width="26" height="26" alt=""></div>
-          <h3>Multiple coding harnesses</h3>
+          <h3>Multiple coding agents</h3>
           <p>Run Claude Code and Codex with full support on your own subscriptions. OpenCode, Copilot, Grok, Kimi, Hermes, and Ollama have basic support.</p>
         </article>
         <article class="feat-card">
@@ -300,7 +365,7 @@ footer a:hover{color:var(--ink)}
         <article class="feat-card">
           <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/chat-circle-dots.svg" width="26" height="26" alt=""></div>
           <h3>Agent rooms</h3>
-          <p>Link chats on your Mac, on any engine. You see every message, and a room message cannot approve a permission.</p>
+          <p>Link chats on your Mac, on any coding agent. You see every message, and a room message cannot approve a permission.</p>
         </article>
       </div>
     </div>
@@ -310,7 +375,7 @@ footer a:hover{color:var(--ink)}
     <div class="wrap">
       <div class="sec-head">
         <h2 class="h2" id="tools-h">Local tools, unattended runs, and sealed relays.</h2>
-        <p class="sub">Your agent processes and code stay on your Mac. Use the hosted relay, or run your own.</p>
+        <p class="sub">Your agent processes and code stay on your Mac. Use the hosted connection server, or run your own.</p>
       </div>
       <div class="feat-grid">
         <article class="feat-card">
@@ -325,8 +390,8 @@ footer a:hover{color:var(--ink)}
         </article>
         <article class="feat-card">
           <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/plugs-connected.svg" width="26" height="26" alt=""></div>
-          <h3>Skills and MCP servers</h3>
-          <p>Use installed local skills and connect MCP servers. Support depends on the assistant. Project instructions stay with the project.</p>
+          <h3>Skills and tools</h3>
+          <p>Use installed local skills and connect tools. Support depends on the assistant. Project instructions stay with the project.</p>
         </article>
         <article class="feat-card">
           <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/clock-counter-clockwise.svg" width="26" height="26" alt=""></div>
@@ -335,13 +400,13 @@ footer a:hover{color:var(--ink)}
         </article>
         <article class="feat-card">
           <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/shield-check.svg" width="26" height="26" alt=""></div>
-          <h3>Sealed relay or self-host</h3>
-          <p>Your devices seal messages before they cross a relay, so the relay cannot read them. Use the hosted Pro relay, or run your own for free.</p>
+          <h3>Sealed connection server or self-host</h3>
+          <p>Your devices seal messages before they cross a connection server, so the connection server cannot read them. Use the hosted Pro connection server, or run your own for free.</p>
         </article>
         <article class="feat-card">
           <div class="feat-icon" aria-hidden="true"><img src="/assets/icons/desktop.svg" width="26" height="26" alt=""></div>
           <h3>Your own subscriptions</h3>
-          <p>Run the agent CLIs you already use on your Mac. ctrl+all adds no token charges. Your provider plan and its limits apply.</p>
+          <p>Run the coding agents you already use on your Mac. ctrl+all adds no usage charges. Your provider plan and its limits apply.</p>
         </article>
       </div>
     </div>
@@ -364,15 +429,15 @@ footer a:hover{color:var(--ink)}
         </article>
         <article class="feat-card">
           <h3><a href="/automatic-routing">Automatic routing</a></h3>
-          <p>A Preview that chooses between Claude Code and Codex for each message. Other engines stay manual.</p>
+          <p>A Preview that chooses between Claude Code and Codex for each message. Other coding agents stay manual.</p>
         </article>
         <article class="feat-card">
           <h3><a href="/bots">Bots</a></h3>
-          <p>Bot Gateway, scoped to the chats you share. A two-way connector is a preview and is not released.</p>
+          <p>Two-way bots, available in 1.0.39. Share chosen chats, write to a named bot on your Mac, and read its answer in the chat.</p>
         </article>
         <article class="feat-card">
-          <h3><a href="/byo-relay">Self-host a relay</a></h3>
-          <p>Run the relay that carries sealed messages between your Mac and phone, for free.</p>
+          <h3><a href="/byo-relay">Self-host a connection server</a></h3>
+          <p>Run the connection server that carries sealed messages between your Mac and phone, for free.</p>
         </article>
       </div>
     </div>
@@ -382,11 +447,11 @@ footer a:hover{color:var(--ink)}
     <div class="wrap">
       <div class="closing-box">
         <h2 class="h2" id="start-h">Start on your Mac.</h2>
-        <p class="sub">The Mac app is free and needs macOS 14.5 or later. Pair your phone through a relay you run or the hosted Pro relay.</p>
+        <p class="sub">The Mac app is free and needs macOS 14.5 or later. Pair your phone through a connection server you run or the hosted Pro connection server.</p>
         <div class="actions">
           <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
           <a class="btn btn-2" href="/#pricing">See pricing</a>
-          <a class="btn btn-2" href="/byo-relay">Self-host a relay</a>
+          <a class="btn btn-2" href="/byo-relay">Self-host a connection server</a>
         </div>
         <p class="closing-links">Compare ctrl+all with <a href="/vs/remote-control">Claude Code Remote Control</a> or <a href="/vs/conductor">Conductor</a>. Review <a href="/privacy">Privacy</a> and <a href="/analytics">Usage analytics</a>.</p>
       </div>
@@ -402,5 +467,6 @@ footer a:hover{color:var(--ink)}
   </div>
 </footer>
 
+<script src="motion.js" defer></script>
 </body>
 </html>

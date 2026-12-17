@@ -11,24 +11,24 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bots: Bot Gateway today, two-way connector in preview | ctrl+all</title>
-<meta name="description" content="Add a bot to one chat on your Mac with Bot Gateway, scoped to the chats you share. A two-way connector, where you write to a named bot, is a preview that is not released.">
+<title>Bots: Bot Gateway and two-way bot connector | ctrl+all</title>
+<meta name="description" content="Connect a bot to chosen chats on your Mac with Bot Gateway and the two-way bot connector in ctrl+all 1.0.39. Write to one named bot and get its answer in the chat.">
 <meta property="og:site_name" content="ctrl+all">
-<meta property="og:title" content="Bots: Bot Gateway today, two-way connector in preview | ctrl+all">
-<meta property="og:description" content="Add a bot to one chat on your Mac with Bot Gateway, scoped to the chats you share. A two-way connector, where you write to a named bot, is a preview that is not released.">
+<meta property="og:title" content="Bots: Bot Gateway and two-way bot connector | ctrl+all">
+<meta property="og:description" content="Connect a bot to chosen chats on your Mac with Bot Gateway and the two-way bot connector in ctrl+all 1.0.39. Write to one named bot and get its answer in the chat.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ctrlall.app/bots">
-<meta property="og:image" content="https://ctrlall.app/assets/share/bots-v1.png">
-<meta property="og:image:secure_url" content="https://ctrlall.app/assets/share/bots-v1.png">
+<meta property="og:image" content="https://ctrlall.app/assets/share/bots-v2.png">
+<meta property="og:image:secure_url" content="https://ctrlall.app/assets/share/bots-v2.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ctrl+all bots: Bot Gateway is available today, and a two-way connector is a preview that is not released. Illustration, not a screenshot.">
+<meta property="og:image:alt" content="ctrl+all bots: Bot Gateway and the two-way bot connector are available in ctrl+all 1.0.39. Illustration, not a screenshot.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Bots: Bot Gateway today, two-way connector in preview | ctrl+all">
-<meta name="twitter:description" content="Add a bot to one chat on your Mac with Bot Gateway, scoped to the chats you share. A two-way connector, where you write to a named bot, is a preview that is not released.">
-<meta name="twitter:image" content="https://ctrlall.app/assets/share/bots-v1.png">
-<meta name="twitter:image:alt" content="ctrl+all bots: Bot Gateway is available today, and a two-way connector is a preview that is not released. Illustration, not a screenshot.">
+<meta name="twitter:title" content="Bots: Bot Gateway and two-way bot connector | ctrl+all">
+<meta name="twitter:description" content="Connect a bot to chosen chats on your Mac with Bot Gateway and the two-way bot connector in ctrl+all 1.0.39. Write to one named bot and get its answer in the chat.">
+<meta name="twitter:image" content="https://ctrlall.app/assets/share/bots-v2.png">
+<meta name="twitter:image:alt" content="ctrl+all bots: Bot Gateway and the two-way bot connector are available in ctrl+all 1.0.39. Illustration, not a screenshot.">
 <meta name="theme-color" content="#0b0c0e">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://ctrlall.app/bots">
@@ -220,22 +220,22 @@ footer a:hover{color:var(--ink)}
       <div>
         <a class="crumb" href="/features">All features</a>
         <h1 class="h1" id="page-h">Bring a <em>bot</em> into a chat you choose.</h1>
-        <p class="lede">A bot you connect gets the chats you share with it and nothing else. This page separates what Bot Gateway does today from a two-way connector that is still a preview.</p>
+        <p class="lede">A connected bot sees only the chats you share with it. With Bot Gateway and the two-way bot connector in ctrl+all 1.0.39, you write to a named bot from your Mac and read its answer in the chat.</p>
         <div class="actions">
           <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
-          <a class="btn btn-2" href="#preview">Read about the preview</a>
+          <a class="btn btn-2" href="#connector">How the connector works</a>
         </div>
       </div>
       <figure class="fig">
-        <img src="/assets/share/bots-v1.png" width="1200" height="630" alt="ctrl+all bots: Bot Gateway is available today, and a two-way connector is a preview that is not released. Illustration, not a screenshot.">
-        <figcaption>Illustration of the two states. It is not a screenshot.</figcaption>
+        <img src="/assets/share/bots-v2.png" width="1200" height="630" alt="ctrl+all bots: Bot Gateway and the two-way bot connector are available in ctrl+all 1.0.39. Illustration, not a screenshot.">
+        <figcaption>Illustration of Bot Gateway and the two-way bot connector. It is not a screenshot.</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="band" aria-labelledby="how-h">
     <div class="wrap">
-      <div class="sec-head"><h2 class="h2" id="how-h">Today: Bot Gateway.</h2><p class="sub">Add a bot on the Team page, then share the chats you want it to use.</p></div>
+      <div class="sec-head"><h2 class="h2" id="how-h">Bot Gateway setup.</h2><p class="sub">Add a bot on the Team page, then pick which chats it can access from the Bots button or Team page.</p></div>
       <div class="flow-wrap" style="margin-top:0">
     <ol class="route-flow" aria-label="How it works">
       <li class="flow-step">
@@ -246,12 +246,12 @@ footer a:hover{color:var(--ink)}
       <li class="flow-step">
         <span class="step-num">02 · Share</span>
         <strong class="step-title">Choose a chat and a level</strong>
-        <p>Share a chat as "Can read" or "Can read and send". Nothing else is visible to the bot.</p>
+        <p>Use the Bots button above the message box or the Team page to pick "Not in this chat", "Can read", or "Can read and send".</p>
       </li>
       <li class="flow-step">
         <span class="step-num">03 · Connect</span>
         <strong class="step-title">Link or gateway</strong>
-        <p>The bot opens its bot link, or connects to the bot gateway with MCP over HTTP.</p>
+        <p>The bot connects over the existing Bot Gateway (MCP over HTTP with a bearer token), or opens its bot link.</p>
       </li>
       <li class="flow-step">
         <span class="step-num">04 · Review</span>
@@ -290,26 +290,26 @@ footer a:hover{color:var(--ink)}
     </div>
   </section>
 
-  <section class="band" id="preview" aria-labelledby="preview-h">
+  <section class="band" id="connector" aria-labelledby="connector-h">
     <div class="wrap">
-      <div class="sec-head"><div class="stat"><span class="badge preview">Preview · not released</span></div><h2 class="h2" id="preview-h">Next: a two-way connector.</h2><p class="sub">You write to one named bot, and the bot can answer. It is in review and is not in a released app, so you cannot use it yet.</p></div>
+      <div class="sec-head"><div class="stat"><span class="badge live">Available in 1.0.39</span></div><h2 class="h2" id="connector-h">Write to a bot, it answers in the chat.</h2><p class="sub">The two-way bot connector ships in ctrl+all 1.0.39. Pick which connected bots join a chat from your Mac, write directly to one named bot, and read its answer in the chat.</p></div>
       <div class="auto-bounds" style="margin-top:0">
-        <div class="bound-card dashed">
-          <h3>What the preview adds</h3>
+        <div class="bound-card bound-in">
+          <h3>How the connector works</h3>
           <ul class="bound-list">
-            <li>You write to one named bot, in a chat that is shared with it for sending.</li>
-            <li>The bot reads its messages once each, and answers a message once, only in its own chat.</li>
-            <li>The Team page shows a write box on that bot's row, with each message's state and Cancel.</li>
-            <li>The same send limits apply as today, and approval cards still come to you.</li>
+            <li>In a chat in the Mac app, a Bots button above the message box lists connected bots. For each chat, pick "Not in this chat", "Can read", or "Can read and send".</li>
+            <li>A bot that can send gets its own "Write to &lt;bot&gt;" box so you write to that one named bot. The Team page also has a "Write to &lt;bot&gt;" fold on that bot's row.</li>
+            <li>Each sent message tracks its state: sent, read, answering, or answered in this chat. Cancel while unread; a message with no answer within a day expires.</li>
+            <li>The bot's answer lands as an ordinary chat message under the bot's name. A bot can also start a message in a chat shared with it for sending.</li>
           </ul>
         </div>
-        <div class="bound-card dashed">
-          <h3>What it does not claim</h3>
+        <div class="bound-card">
+          <h3>Security and boundaries</h3>
           <ul class="bound-list">
-            <li>It has been checked with a mock bot only. No bot from any vendor is shown or promised to work.</li>
-            <li>It is not a way to talk to every bot, and it does not hand work to bots on its own.</li>
-            <li>Nothing the agent writes is forwarded to the bot automatically.</li>
-            <li>Its timing depends on a later release. Check the release notes.</li>
+            <li>Bots connect over the existing Bot Gateway (MCP with a bearer token) and see only chats shared with them. A bot cannot approve tool steps; you approve them.</li>
+            <li>What you write to one bot is not visible to other bots, paired devices, or link guests.</li>
+            <li>Writing to bots works from the Mac window only. Paired phones show the bot's answer in the chat, not private bot-message status.</li>
+            <li>ctrl+all does not hand work to bots on its own, bots do not orchestrate each other, and no named vendor bot is promised to work.</li>
           </ul>
         </div>
       </div>
@@ -321,21 +321,22 @@ footer a:hover{color:var(--ink)}
       <div class="sec-head"><h2 class="h2" id="scope-h">Where each part stands.</h2></div>
       <div class="auto-bounds" style="margin-top:0">
         <div class="bound-card bound-in">
-          <h3>Available today</h3>
+          <h3>Available in 1.0.39</h3>
           <ul class="bound-list">
-        <li>Bot links and Bot Gateway, scoped to the chats you share.</li>
-        <li>Read-only or read and send access, set per chat.</li>
-        <li>A bot gets none of your notes, none of your API keys, none of ctrl+all's own tools and never your own agent session.</li>
+        <li>Bot links and Bot Gateway (MCP with a bearer token), scoped to the chats you share.</li>
+        <li>Per-chat access from the Bots button or Team page: "Not in this chat", "Can read", or "Can read and send".</li>
+        <li>Two-way bot connector: "Write to &lt;bot&gt;" in a Mac chat and on the Team page, with states, cancel while unread, and one-day expiry.</li>
+        <li>A bot gets none of your notes, none of your API keys, none of ctrl+all's own tools, and never your own agent session.</li>
         <li>"Can work without approval" is off by default. It works only in a Claude chat whose folder is the top of a git repository, so use it only for a project you can restore.</li>
       </ul>
         </div>
-        <div class="bound-card dashed">
-          <h3>Preview or not claimed</h3>
+        <div class="bound-card">
+          <h3>Not claimed</h3>
           <ul class="bound-list">
-        <li>The two-way connector is a preview and is not released.</li>
-        <li>No bot from a named vendor is promised to work.</li>
-        <li>There is no automatic delegation of work to bots.</li>
-        <li>A bot cannot approve a step, and it does not join agent rooms.</li>
+        <li>No named vendor bot is promised to work.</li>
+        <li>There is no automatic routing or delegation of work to bots, and bots do not orchestrate each other.</li>
+        <li>Writing to bots works from the Mac window only, with no phone-side status for bot messages.</li>
+        <li>A bot cannot approve a tool step, and it does not join agent rooms.</li>
       </ul>
         </div>
       </div>

@@ -71,10 +71,9 @@ test("/features links every feature page, and the generated files list them", ()
 test("feature copy stays inside what ships", () => {
   const strip = (s) => s.replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
   const bots = strip(read("bots.html"));
-  assert.match(bots, /Preview · not released/);
-  assert.match(bots, /mock bot only/);
+  assert.match(bots, /Available in 1\.0\.39/);
   assert.match(bots, /does not hand work to bots on its own/);
-  for (const bad of [/\bPR ?#?466\b/, /Grok Bot/, /Claude Duet/, /works with (any|every|all) bots?/i, /delegat(es|ion) (is )?(available|live)/i]) {
+  for (const bad of [/Preview · not released/, /not released/i, /is a preview/i, /\bPR ?#?466\b/, /Grok Bot/, /Claude Duet/, /Instinct|Muse|Dots|Telegram/i, /works with (any|every|all) bots?/i, /delegat(es|ion) (is )?(available|live)/i]) {
     assert.doesNotMatch(bots, bad);
   }
   const auto = strip(read("automatic-routing.html"));

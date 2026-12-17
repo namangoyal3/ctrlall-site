@@ -1,0 +1,75 @@
+/* Feature sections with Lottie stages. Shared by index.html and features.html.
+   Tokens come from the page (:root --bg, --ink, --brand ...). Motion rules: transform and opacity only,
+   one easing curve (--ease), nothing loops without a reason, and prefers-reduced-motion gets the end state. */
+
+.mo-sec{padding:clamp(72px,9vw,128px) 0 0}
+.mo-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
+.mo-sec.flip .mo-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.mo-sec.flip .mo-copy{order:2}
+.mo-copy .h2{max-width:11em}
+.mo-copy .sub{max-width:26em}
+.mo-tag{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:5px 12px;border-radius:var(--r-pill);border:1px solid var(--line);font-size:13px;font-weight:500;color:var(--ink-2)}
+.mo-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.mo-link{display:inline-flex;align-items:center;gap:8px;margin-top:24px;min-height:44px;font-size:16px;font-weight:600;color:var(--ink);transition:color .2s}
+.mo-link svg{width:16px;height:16px;transition:transform .25s var(--ease)}
+.mo-link:hover{color:var(--brand)} .mo-link:hover svg{transform:translateX(3px)}
+
+/* centred variant: headline on top, wide stage below */
+.mo-sec.mid .mo-grid{grid-template-columns:1fr;justify-items:center;text-align:center;gap:clamp(28px,4vw,44px)}
+.mo-sec.mid .mo-copy{display:flex;flex-direction:column;align-items:center}
+.mo-sec.mid .mo-copy .h2{max-width:14em} .mo-sec.mid .mo-copy .sub{max-width:34em}
+.mo-sec.mid .mo-fig{width:min(720px,100%)}
+
+/* the stage: a fixed 4:3 box so nothing shifts when the animation loads */
+.mo-fig{position:relative;margin:0;container-type:inline-size}
+.mo-stage{position:relative;aspect-ratio:4/3;border-radius:var(--r-tile);background:var(--bg-2);border:1px solid var(--line-2);overflow:hidden;
+  transition:opacity .35s var(--ease)}
+.mo-stage.fade{opacity:0}
+.mo-canvas{position:absolute;inset:0}
+.mo-canvas svg{display:block;width:100%;height:100%}
+
+/* text that sits on the animation, switched on by frame number (data-from / data-to) */
+.mo-ov{position:absolute;transform:translate(-50%,-50%);font-size:max(11px,2.5cqw);line-height:1.2;font-weight:600;color:var(--ink);white-space:nowrap;
+  pointer-events:none;opacity:0;transition:opacity .3s var(--ease)}
+.mo-ov.l{transform:translate(0,-50%)}
+.mo-ov.mut{color:var(--ink-3);font-weight:500}
+.mo-stage.ready .mo-ov:not([data-from]),.mo-ov[data-from].on{opacity:1}
+.mo-ov.pill{padding:3px 9px;border-radius:var(--r-pill);background:var(--bg-2);border:1px solid var(--line)}
+.mo-ov img{display:block;width:max(22px,6cqw);height:max(22px,6cqw);margin:0 auto 4px;border-radius:7px}
+.mo-ov.eng{display:flex;flex-direction:column;align-items:center;text-align:center}
+.mo-ov.btn-t{font-size:max(10px,2.2cqw);color:#fff}
+.mo-ov.btn-t.mut{color:var(--ink-3)}
+
+/* captions under the stage: one at a time, in a fixed-height slot so nothing shifts; a plain list when motion is off */
+.mo-caps{margin-top:16px;position:relative;height:22px;font-size:15px;line-height:22px;color:var(--ink-2)}
+.mo-cap{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(6px);transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.mo-cap.on{opacity:1;transform:none;color:var(--ink)}
+@media (max-width:480px){.mo-caps{height:44px}}
+@media (prefers-reduced-motion:reduce){
+  .mo-caps{height:auto;display:grid;gap:4px;line-height:1.4}
+  .mo-cap{position:static;opacity:1;transform:none;color:var(--ink-2)}
+}
+.mo-sec.mid .mo-caps{text-align:center}
+.mo-pv{color:var(--brand-ink);font-weight:600}
+
+/* section entrance: fade and rise once. The hidden state only exists when motion.js added .js-mo */
+.mo-sec .mo-copy,.mo-sec .mo-fig{transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js-mo .mo-sec .mo-copy:not(.in),.js-mo .mo-sec .mo-fig:not(.in){opacity:0;transform:translateY(16px)}
+.js-mo .mo-sec .mo-fig:not(.in){transition-delay:.08s}
+
+@media (max-width:860px){
+  .mo-grid,.mo-sec.flip .mo-grid{grid-template-columns:1fr;gap:28px}
+  .mo-sec.flip .mo-copy{order:0}
+  .mo-copy .h2,.mo-copy .sub{max-width:none}
+  .mo-sec{padding-top:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  .mo-sec .mo-copy,.mo-sec .mo-fig{opacity:1!important;transform:none!important;transition:none!important}
+  .mo-stage,.mo-ov,.mo-cap{transition:none!important}
+}
+
+/* features.html: spacing around the stacked sections, and the routing stage inside the Auto panel */
+.mo-sec + .auto-sec{margin-top:clamp(64px,8vw,108px)}
+.auto-sec + .mo-sec{padding-bottom:clamp(40px,5vw,64px)}
+.mo-inset{width:min(560px,100%);margin:28px auto 0}
+.mo-inset .mo-caps{text-align:center}
