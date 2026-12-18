@@ -125,44 +125,23 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .st-bar i{width:12px;height:12px;border-radius:50%;display:block}
 .st-bar i:nth-child(1){background:#ff5f57} .st-bar i:nth-child(2){background:#febc2e} .st-bar i:nth-child(3){background:#28c840}
 .st-bar span{margin-inline:auto;font-size:12px;color:var(--ink-3)}
-.st-body{display:grid;grid-template-columns:200px minmax(0,1fr) 290px;min-height:540px}
-.st-side{border-right:1px solid var(--line-2);padding:16px 12px;font-size:13px;color:var(--ink-3);display:flex;flex-direction:column;gap:4px}
-.st-side .lbl{font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding:6px 10px;color:var(--ink-3)}
-.st-side .proj{padding:8px 10px;border-radius:8px;display:flex;justify-content:space-between;gap:8px} .st-side .proj.on{background:var(--bg-3);color:var(--ink)}
-.st-side .proj small{font-size:11px;color:var(--ink-3)}
-.st-side .eng{margin-top:auto;display:flex;align-items:center;gap:8px;padding:8px 10px;color:var(--ink-2)}
+.shot{position:relative;line-height:0}
+.shot img{width:100%;height:auto}
+.shot .after-tap{position:absolute;inset:0;opacity:0}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);display:inline-block;animation:pulse 1.6s ease-in-out infinite}
-.st-chat{padding:18px 24px;font-size:13.5px;line-height:1.45;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.st-head{align-self:stretch;display:flex;gap:10px;align-items:center;font-weight:600;color:var(--ink);padding-bottom:12px;border-bottom:1px solid var(--line-2)}
 .pill{font-style:normal;font-size:11px;font-weight:600;padding:3px 9px;border-radius:var(--r-pill);background:var(--brand-wash);color:var(--brand-ink)}
-.st-live{margin-left:auto;font-size:11px;font-weight:500;color:var(--ink-3);display:flex;align-items:center;gap:6px}
-.st-user{align-self:flex-end;max-width:72%;background:var(--bg-3);padding:10px 14px;border-radius:14px 14px 4px 14px;color:var(--ink)}
-.st-row{align-self:stretch;display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:9px 12px;border:1px solid var(--line-2);border-radius:10px;color:var(--ink-2)}
-.st-row b{color:var(--ink);font-weight:600} .st-row code{font:12px var(--mono);color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ok{color:var(--ok);font-size:12px;font-weight:600} .wait{color:var(--brand);font-size:12px;font-weight:600}
-.swap{position:relative;display:inline-grid} .swap > *{grid-area:1/1}
-.st-card{align-self:stretch;border:1px solid var(--brand);border-radius:12px;padding:12px 14px;display:grid} .st-card > *{grid-area:1/1}
-.st-card .q b{color:var(--ink)} .st-card code{font:12px var(--mono);background:var(--bg-3);padding:2px 6px;border-radius:5px}
-.btns{display:flex;gap:8px;margin-top:9px} .btns span{padding:5px 12px;border-radius:var(--r-pill);font-size:12px;font-weight:600;border:1px solid var(--line);color:var(--ink)} .btns .pri{background:var(--ink);color:var(--bg);border-color:transparent}
-.ans{color:var(--ink-2);font-size:13px;display:flex;flex-wrap:wrap;align-items:center;gap:8px} .ans b{color:var(--ink)}
 .diff{font:600 12px var(--mono);color:var(--ok)} .diff s{text-decoration:none;color:#ff6b6b;margin-left:4px}
-.st-commit{align-self:center;display:inline-flex;gap:8px;align-items:center;padding:7px 14px;border-radius:var(--r-pill);border:1px solid var(--line);font-size:12px;font-weight:600;color:var(--ink);background:var(--bg-3)}
-.st-commit small{background:var(--bg);border-radius:999px;padding:1px 7px;color:var(--ink-3)}
-.st-phone{position:absolute;right:24px;bottom:-6%;width:min(250px,22vw);z-index:2;aspect-ratio:393/800;border-radius:38px;background:#1d1d1f;padding:9px;box-shadow:var(--shadow),inset 0 0 0 2px #3a3a3c}
-.st-screen{height:100%;border-radius:30px;background:#0f1012;overflow:hidden;padding:20px 12px 14px;display:flex;flex-direction:column;gap:8px;font-size:11.5px;line-height:1.4;color:var(--ink-2)}
-.st-screen .top{font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center}
-.st-screen .bub{align-self:flex-end;background:var(--bg-3);color:var(--ink);padding:8px 10px;border-radius:12px 12px 3px 12px;max-width:90%}
-.st-screen .r{display:flex;justify-content:space-between;gap:8px;padding:6px 8px;border:1px solid var(--line-2);border-radius:8px} .st-screen .r b{color:var(--ink)}
-.st-screen .card{border:1px solid var(--brand);border-radius:10px;padding:10px;display:grid} .st-screen .card > *{grid-area:1/1}
-.st-screen .btns span{padding:4px 10px;font-size:11px}
-.tap{position:relative} .tap::after{content:"";position:absolute;inset:-7px;border-radius:999px;border:2px solid var(--brand);opacity:0}
-.st-screen .who{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:11px;color:var(--ink-3)}
-.av{width:18px;height:18px;border-radius:50%;flex:none;background:linear-gradient(135deg,#ffb199,#ff5b2e);display:inline-block}
-.av.b{background:linear-gradient(135deg,#9ad0ff,#3a7bd5)} .av.c{background:linear-gradient(135deg,#c8ffd4,#30d158)}
-/* choreography: --t is when a thing appears, --x is when it leaves */
-.stage .a{opacity:0} .stage.play .a{animation:st-in .55s var(--ease) both;animation-delay:var(--t)}
-.stage.play .x{animation:st-in .55s var(--ease) both var(--t),st-out .25s ease forwards var(--x)}
-.stage.play .tap::after{animation:ring .7s ease-out both 6.2s} .stage.play .tap{animation:press .35s ease both 6.3s}
+.st-phone{position:absolute;right:24px;bottom:-6%;width:min(250px,22vw);z-index:2;border-radius:38px;background:#1d1d1f;padding:9px;box-shadow:var(--shadow),inset 0 0 0 2px #3a3a3c}
+.st-phone .shot{border-radius:30px;overflow:hidden}
+/* one turn, replayed every 13.5 s: the card waits, a tap on Allow answers it on the phone, then the Mac carries on.
+   Without motion or script the card state stays. */
+.tap{position:absolute;left:16.8%;top:63.2%;width:22%;aspect-ratio:1;margin:-11% 0 0 -11%;border-radius:50%;border:2px solid var(--brand);opacity:0}
+.stage.play .tap{animation:ring .7s ease-out 3s forwards}
+.stage.play .st-phone .after-tap{animation:shot-in 13.5s var(--ease) both}
+.stage.play .st-mac .after-tap{animation:shot-in-late 13.5s var(--ease) both}
+@keyframes shot-in{0%,26%{opacity:0}30%,94%{opacity:1}100%{opacity:0}}
+@keyframes shot-in-late{0%,31%{opacity:0}36%,94%{opacity:1}100%{opacity:0}}
 
 /* marquee */
 .marquee{padding:clamp(44px,5vw,64px) 0 0}
@@ -192,27 +171,13 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .walk-step:last-child{min-height:46vh} .walk-step[data-active]{opacity:1}
 .walk-step b{display:block;font-size:24px;letter-spacing:-.025em;font-weight:600}
 .walk-step p{margin-top:6px;font-size:16px;color:var(--ink-2);max-width:26em}
-.walk-stage{position:sticky;top:calc(var(--nav-h) + 28px);height:min(420px,calc(100vh - var(--nav-h) - 56px));border-radius:var(--r-tile);background:var(--bg-2);border:1px solid var(--line-2);overflow:hidden;isolation:isolate}
+.walk-stage{position:sticky;top:calc(var(--nav-h) + 28px);height:min(620px,calc(100vh - var(--nav-h) - 56px));padding:28px 0;display:grid;place-items:center;border-radius:var(--r-tile);background:var(--bg-2);border:1px solid var(--line-2);overflow:hidden;isolation:isolate}
 .walk-stage::after{content:"";position:absolute;inset:auto -20% -40% -20%;height:70%;z-index:-1;background:radial-gradient(closest-side,rgba(255,91,46,.18),transparent 70%)}
-.walk-stage .pane{position:absolute;inset:0;padding:clamp(18px,2.6vw,32px);display:none;flex-direction:column;gap:10px;font-size:13.5px;line-height:1.45;color:var(--ink-2)}
-.walk-stage[data-step="1"] .pane-1,.walk-stage[data-step="2"] .pane-2,.walk-stage[data-step="3"] .pane-3{display:flex;animation:fade .4s both}
-.walk-stage .pane .p{animation:print .5s var(--ease) both;animation-delay:calc(.25s * var(--i))}
-.walk-stage .pane .st-head{font-size:13.5px}
-.avs{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:11px;color:var(--ink-3)} .avs .av{margin-left:-6px;border:2px solid var(--bg-2);width:22px;height:22px} .avs .av:first-child{margin-left:0}
-.walk-stage .pane .st-row{grid-template-columns:48px 1fr auto}
+/* a phone that shows the step in view: view-only, then the Allow card, then a finished goal */
+.walk-phone{position:relative;height:100%;aspect-ratio:408/862;border-radius:36px;background:#1d1d1f;box-shadow:var(--shadow),inset 0 0 0 2px #3a3a3c}
+.walk-shot{position:absolute;inset:9px;width:calc(100% - 18px);height:calc(100% - 18px);border-radius:28px;opacity:0;transition:opacity .4s var(--ease)}
+.walk-stage[data-step="1"] .walk-shot-1,.walk-stage[data-step="2"] .walk-shot-2,.walk-stage[data-step="3"] .walk-shot-3{opacity:1}
 .agent{color:var(--ink-2);max-width:40em} .agent b{color:var(--ink)}
-.from{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--ink-3);align-self:flex-end;margin-top:6px}
-.walk-stage .pane .bub{align-self:flex-end;max-width:70%;background:var(--brand-fill);color:#fff;padding:10px 14px;border-radius:14px 14px 4px 14px}
-.mode{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-3);border:1px solid var(--line-2);border-radius:var(--r-pill);padding:5px 10px 5px 12px}
-.mode em{font-style:normal;color:var(--ink);font-weight:600} .mode .pill{animation:pop .4s var(--ease) both 1.8s}
-.people{display:grid;gap:8px;align-self:stretch}
-.person{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line-2);border-radius:10px;color:var(--ink)} .person small{margin-left:auto;font-size:12px;color:var(--ink-3)}
-.person .pill{margin-left:0}
-.goal{align-self:stretch;margin-top:6px;border:1px solid var(--line-2);border-radius:12px;padding:14px;display:grid;gap:10px;background:var(--bg-3)}
-.goal b{color:var(--ink)} .goal small{color:var(--ink-3);font-size:12px}
-.bar{height:6px;border-radius:999px;background:var(--bg);overflow:hidden} .bar i{display:block;height:100%;width:62%;background:var(--brand);transform-origin:0 50%;animation:grow 1.4s var(--ease) both 1.2s}
-.phases{display:flex;gap:6px} .phases i{flex:1;height:4px;border-radius:2px;background:var(--line)} .phases i.on{background:var(--brand)}
-.inbox{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:var(--r-pill);background:var(--brand-wash);color:var(--brand-ink);font-size:12px;font-weight:600}
 
 /* the live demo */
 .window-sec{padding:clamp(96px,12vw,150px) 0 0;overflow-x:clip}
@@ -295,8 +260,8 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 /* hero story: on desktop the hero pins for ~3 screens of scroll. The copy clears and the stage rises to dock
    under the nav and plays a turn; then the hole zooms (uZoom) and swallows the stage (scale into the centre,
    uCollapse flares the ring); the statement scrolls in over the dark tail. Off under prefers-reduced-motion: the hero is
-   then the plain flow layout above. Below 981px the phone mock leaves the stage while the story runs, so the
-   Mac window fits the pin; the pin uses the small viewport height so iOS Safari's toolbar never covers it. The story script owns the inline
+   then the plain flow layout above. From 641px to 980px the phone leaves the stage while the story runs, so the
+   Mac window fits the pin; at 640px and below the phone takes the Mac window's place; the pin uses the small viewport height so iOS Safari's toolbar never covers it. The story script owns the inline
    transforms; CSS here only pins and disables the one entry animation that would override them. */
 .story.story-on{height:calc(var(--story,3.1) * (100vh - var(--nav-h)));padding:0}
 .story.story-on .pin{position:sticky;top:var(--nav-h);height:calc(100vh - var(--nav-h));overflow:clip;padding-top:clamp(40px,5vw,64px)}
@@ -306,7 +271,7 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .story.story-on .stage{animation:none;will-change:transform}
 .story.story-on .st-mac,.story.story-on .st-phone{animation:upo 1.1s var(--ease) .9s both}
 @supports (height:100svh){.story.story-on{height:calc(var(--story,3.1) * (100svh - var(--nav-h)))} .story.story-on .pin{height:calc(100svh - var(--nav-h))}}
-@media (max-width:980px){.story.story-on .st-phone{display:none}}
+@media (min-width:641px) and (max-width:980px){.story.story-on .st-phone{display:none}}
 @keyframes upo{from{opacity:0}to{opacity:1}}
 
 /* pricing */
@@ -356,10 +321,16 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 /* faq */
 .faq{padding:clamp(96px,12vw,150px) 0 0}
 .faq .wrap{max-width:760px} .faq .h2{margin-bottom:clamp(20px,3vw,32px)}
+/* wide screens: the heading stays in view on the left while the questions scroll past on the right */
+@media (min-width:981px){
+  .faq .wrap{max-width:var(--w);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);column-gap:clamp(36px,5vw,84px);align-items:start}
+  .faq .h2{grid-row:1/span 30;position:sticky;top:calc(var(--nav-h) + 28px)}
+  .faq details{grid-column:2}
+}
 details{border-top:1px solid var(--line)} details:last-of-type{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-size:18px;font-weight:600;letter-spacing:-.015em;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:24px;font-weight:300;color:var(--ink-3);transition:transform .25s var(--ease)}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:24px;font-weight:300;color:var(--ink-3);transition:transform .25s var(--ease),color .2s} summary:hover::after{color:var(--brand)}
 details[open] summary::after{transform:rotate(45deg)}
 details p{padding:0 0 20px;font-size:16px;line-height:1.55;color:var(--ink-2);max-width:40em;animation:up .4s var(--ease) both}
 
@@ -422,8 +393,7 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal,.stage .a,.channels li{opacity:1!important;transform:none!important}
-  .stage .x{display:none}
+  .reveal,.channels li{opacity:1!important;transform:none!important}
   .stmt .w,.stmt .chip:not(.ok){color:var(--ink);opacity:1}
   .walk-step{opacity:1}
 }
@@ -431,10 +401,9 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
 /* responsive */
 @media (max-width:980px){
   .nav .wrap{grid-template-columns:auto 1fr auto;gap:18px} .nav-links{justify-self:center}
-  .st-body{grid-template-columns:170px minmax(0,1fr)} .st-side{display:none} .st-body{grid-template-columns:1fr}
   .st-phone{position:static;width:min(260px,70vw);margin:24px auto 0}
   .marquee .wrap{grid-template-columns:1fr;gap:14px}
-  .walk-grid{grid-template-columns:1fr;gap:20px} .walk-stage{order:-1;top:calc(var(--nav-h) + 8px);height:min(380px,44vh);z-index:3} .walk-steps{margin-top:8px;padding-bottom:0} .walk-step{min-height:36vh} .walk-step:last-child{min-height:50vh}
+  .walk-grid{grid-template-columns:1fr;gap:20px} .walk-stage{order:-1;top:calc(var(--nav-h) + 8px);height:min(440px,50vh);z-index:3} .walk-steps{margin-top:8px;padding-bottom:0} .walk-step{min-height:36vh} .walk-step:last-child{min-height:50vh}
   .bento{grid-template-columns:1fr}
   .duo{grid-template-columns:1fr} .duo .phone-wrap{margin:8px auto 0}
   .zero .wrap{grid-template-columns:1fr}
@@ -445,12 +414,12 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
   .wrap{width:min(var(--w),100% - 32px)}
   .nav .wrap{grid-template-columns:auto 1fr} .nav-links{display:none}
   .hero{padding-top:40px} .ctas .btn{width:100%}
-  .stage::before{display:none} .st-body{min-height:0} .st-chat{padding:14px}
+  .stage::before{display:none} .st-mac{display:none} .st-phone{width:min(280px,76vw);margin:0 auto}
   .stmt p{font-size:26px}
   .form{flex-direction:column} .form input{width:100%;flex:none} .form .btn{width:100%}
   .channels{gap:8px} .channels li{font-size:12px}
   .caps,.steps,.faq,.window-sec,.walk,.dl,.stmt{padding-top:72px} .zero{margin-top:72px} .tile > p{font-size:16px}
-  .walk-stage .pane{padding:14px;gap:6px;font-size:12px} .walk-stage .pane .st-row{padding:7px 10px} .walk-stage .pane .goal{padding:10px;gap:7px}
+  .walk-stage{padding:14px 0}
   .cta{padding:64px 0 160px}
   footer .wrap{flex-direction:column;gap:12px;align-items:flex-start}
 }
@@ -458,8 +427,7 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
 </style>
 <noscript><style>
 .mo-caps{height:auto;display:grid;gap:4px;line-height:1.4}.mo-cap{position:static;opacity:1;transform:none}.mo-sec .mo-copy,.mo-sec .mo-fig{opacity:1;transform:none}
-.reveal,.stage .a,.channels li{opacity:1;transform:none}
-.stage .x{display:none}
+.reveal,.channels li{opacity:1;transform:none}
 .stmt .w,.stmt .chip:not(.ok){color:var(--ink);opacity:1}.walk-step{opacity:1}
 </style></noscript>
 <script src="https://accounts.google.com/gsi/client" async defer></script>
@@ -493,44 +461,19 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
     </div>
     <p class="alpha-cta"><a href="/alpha">Join the alpha &rarr;</a></p>
     </div>
-    <div class="stage mock" aria-hidden="true">
+    <div class="stage">
       <div class="st-mac">
         <div class="st-bar"><i></i><i></i><i></i><span>ctrl+all</span></div>
-        <div class="st-body">
-          <aside class="st-side">
-            <span class="lbl">Projects</span>
-            <span class="proj on">ps-e2e-demo <small>running</small></span>
-            <span class="proj">onboarding <small>idle</small></span>
-            <span class="proj">billing-api <small>goal</small></span>
-            <span class="eng"><span class="dot"></span>This Mac · engine</span>
-          </aside>
-          <div class="st-chat">
-            <div class="st-head">ps-e2e-demo <em class="pill">Claude Code</em><span class="st-live"><span class="dot"></span>Running</span></div>
-            <div class="st-user a" style="--t:.4s">Add a JSDoc line above greet in app.js, then stop.</div>
-            <div class="st-row a" style="--t:1.8s"><b>Read</b><code>~/ps-e2e-demo/app.js</code><span class="ok">Done</span></div>
-            <div class="st-row a" style="--t:2.6s"><b>Edit</b><code>~/ps-e2e-demo/app.js</code><span class="swap"><span class="wait x" style="--t:2.6s;--x:7s">Waiting</span><span class="ok a" style="--t:7s">Done</span></span></div>
-            <div class="st-card a" style="--t:3.3s">
-              <div class="q x" style="--t:3.3s;--x:6.9s">Allow <b>Edit</b> to edit <code>app.js</code>?<div class="btns"><span class="pri">Allow</span><span>Deny</span></div></div>
-              <div class="ans a" style="--t:7s"><b>Answered</b> Allow <span class="av"></span>Priya, from her iPhone</div>
-            </div>
-            <div class="st-row a" style="--t:7.9s"><b>app.js</b><code>/** Greets the given name. */</code><span class="diff">+1<s>−0</s></span></div>
-            <div class="agent a" style="--t:8.7s">Done. One JSDoc line above <b>greet</b>, nothing else touched.</div>
-            <div class="st-commit a" style="--t:9.5s">↑ Commit &amp; Push <small>1</small></div>
-          </div>
+        <div class="shot">
+          <img src="assets/product/mac-card-1200.webp" srcset="assets/product/mac-card-1200.webp 1200w, assets/product/mac-card.webp 2400w" sizes="(max-width:1192px) calc(100vw - 32px), 1160px" width="1200" height="760" alt="The ctrl+all Mac app. The agent asks to edit a file and waits for an answer." fetchpriority="high">
+          <img class="after-tap" src="assets/product/mac-done-1200.webp" srcset="assets/product/mac-done-1200.webp 1200w, assets/product/mac-done.webp 2400w" sizes="(max-width:1192px) calc(100vw - 32px), 1160px" width="1200" height="760" alt="" decoding="async">
         </div>
       </div>
       <div class="st-phone">
-        <div class="st-screen">
-          <div class="top">ps-e2e-demo <span class="diff a" style="--t:7.9s">+1</span></div>
-          <div class="bub a" style="--t:.6s">Add a JSDoc line above greet in app.js, then stop.</div>
-          <div class="r a" style="--t:1.9s"><b>Read</b><span class="ok">Done</span></div>
-          <div class="r a" style="--t:2.7s"><b>Edit</b><span class="swap"><span class="wait x" style="--t:2.7s;--x:7s">Waiting</span><span class="ok a" style="--t:7s">Done</span></span></div>
-          <div class="card a" style="--t:3.4s">
-            <div class="x" style="--t:3.4s;--x:6.9s">Allow <b>Edit</b>?<div class="btns"><span class="pri tap">Allow</span><span>Deny</span></div></div>
-            <div class="ans a" style="--t:7s"><b>You allowed</b> Edit</div>
-          </div>
-          <div class="agent a" style="--t:8.8s">Done. One line above greet.</div>
-          <div class="who a" style="--t:1s"><span class="av"></span>Priya · Can work<span class="av b" style="margin-left:auto"></span><span class="av c"></span></div>
+        <div class="shot">
+          <img src="assets/product/phone-card.webp" width="390" height="844" alt="The same chat on a phone, with Allow and Deny.">
+          <img class="after-tap" src="assets/product/phone-done.webp" width="390" height="844" alt="" decoding="async">
+          <span class="tap" aria-hidden="true"></span>
         </div>
       </div>
     </div>
@@ -656,35 +599,11 @@ footer .brand{font-size:15px;color:var(--ink)} footer .tm{flex-basis:100%;font-s
           <li class="walk-step" data-step="3"><b>Hand off</b><p>Send an invite link. A watch link opens in any browser, no install. Goals keep building overnight.</p></li>
         </ol>
       </div>
-      <div class="walk-stage mock" data-step="1" aria-hidden="true">
-        <div class="pane pane-1">
-          <div class="st-head">billing-api <em class="pill">Codex</em><span class="avs"><span class="av"></span><span class="av b"></span><span class="av c"></span>3 watching</span></div>
-          <div class="st-user p" style="--i:0">Fix the flaky session-refresh test.</div>
-          <div class="st-row p" style="--i:1"><b>Read</b><code>src/auth/session.ts</code><span class="ok">Done</span></div>
-          <div class="st-row p" style="--i:2"><b>Grep</b><code>"refreshToken"</code><span class="ok">4 matches</span></div>
-          <div class="st-row p" style="--i:3"><b>Edit</b><code>src/auth/session.test.ts</code><span class="diff">+12<s>−3</s></span></div>
-          <div class="st-row p" style="--i:4"><b>Bash</b><code>npm test -- session</code><span class="wait"><span class="dot"></span> running</span></div>
-          <div class="agent p" style="--i:5">The test raced the refresh timer. Pinned the mock clock, re-running.</div>
-        </div>
-        <div class="pane pane-2">
-          <div class="st-head">onboarding <em class="pill">Claude Code</em><span class="mode">Mode <em>Ask</em><span class="pill">Auto-edit</span></span></div>
-          <div class="st-row p" style="--i:0"><b>Edit</b><code>src/dates.ts</code><span class="wait">adding dayjs…</span></div>
-          <div class="bub p" style="--i:1">Use the existing formatDate helper, no new dependency.</div>
-          <div class="from p" style="--i:2"><span class="av"></span>Priya · iPhone · 14:02</div>
-          <div class="agent p" style="--i:3">Switching to <b>formatDate</b>. Removing dayjs from package.json.</div>
-          <div class="st-row p" style="--i:4"><b>Edit</b><code>src/dates.ts</code><span class="diff">+4<s>−19</s></span></div>
-          <div class="st-card p" style="--i:5"><div class="ans"><b>Answered</b> Allow Bash <code>npm test</code><span class="av b"></span>Deepak, from his MacBook</div></div>
-        </div>
-        <div class="pane pane-3">
-          <div class="st-head">Team <span class="avs"><span class="av"></span><span class="av b"></span><span class="av c"></span></span></div>
-          <div class="people">
-            <div class="person p" style="--i:0"><span class="av"></span>You<span class="pill">Owner</span><small>this Mac</small></div>
-            <div class="person p" style="--i:1"><span class="av b"></span>Priya<span class="pill">Can work</span><small>iPhone · paired</small></div>
-            <div class="person p" style="--i:2"><span class="av c"></span>Deepak<span class="pill">Can watch</span><small>MacBook · paired</small></div>
-            <div class="person p" style="--i:3"><span class="av"></span>Review bot<span class="pill">Can work</span><small>joined as a bot</small></div>
-          </div>
-          <div class="goal p" style="--i:4"><b>Goal · Ship the onboarding redesign</b><div class="phases"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><div class="bar"><i></i></div><small>Phase 3 of 4 · worktree <code>goal/onboarding</code> · running overnight</small></div>
-          <div class="inbox p" style="--i:5">Inbox · 1 waiting for anyone</div>
+      <div class="walk-stage" data-step="1">
+        <div class="walk-phone">
+          <img class="walk-shot walk-shot-1" src="assets/product/phone-viewer.webp" width="390" height="844" alt="A teammate with view-only access follows the same chat on a phone." loading="lazy">
+          <img class="walk-shot walk-shot-2" src="assets/product/phone-card.webp" width="390" height="844" alt="A teammate who can work sees Steer and the Allow and Deny buttons." loading="lazy">
+          <img class="walk-shot walk-shot-3" src="assets/product/phone-goals.webp" width="390" height="844" alt="A goal on the phone with every phase done." loading="lazy">
         </div>
       </div>
     </div>
