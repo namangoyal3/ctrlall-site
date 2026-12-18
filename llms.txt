@@ -11,7 +11,7 @@ Free Mac app. Needs macOS 14.5 or later. Runs on Apple silicon and Intel. The ho
 - [Features](https://ctrlall.app/features): Mac and phone continuity, supported harnesses, team sessions, and the upcoming Auto routing preview
 - [Remote control](https://ctrlall.app/remote-control): send, steer, stop and approve from a paired phone while your Mac runs Claude Code or Codex
 - [Multiplayer](https://ctrlall.app/multiplayer): one shared chat on your Mac, with roles for teammates
-- [Automatic routing](https://ctrlall.app/automatic-routing): a Preview that chooses between Claude Code and Codex, with other engines manual
+- [Automatic routing](https://ctrlall.app/automatic-routing): a Preview that picks any of your coding agents for each message
 - [Bots](https://ctrlall.app/bots): Bot Gateway and the two-way bot connector, available in 1.0.39, scoped to the chats you share
 - [Run your own relay](https://ctrlall.app/byo-relay): what a self-hosted relay sees and how to connect an existing relay
 - [Usage analytics](https://ctrlall.app/analytics): every usage event, its allowed properties, and the opt-out control

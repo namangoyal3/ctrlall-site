@@ -213,10 +213,8 @@ footer a:hover{color:var(--ink)}
       <p class="sub">Your Mac runs the agent. Your phone shows the same chat, so you can send a task, steer a turn or tap Allow.</p>
       <a class="mo-link" href="/remote-control">Remote control <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
     </div>
-    <figure class="mo-fig" data-lottie="/assets/lottie/remote-control.json">
+    <figure class="mo-fig" data-scene="/assets/scenes/remote-control.html" data-end="6.4">
       <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="A phone shows a permission card. A tap on Allow answers it and the Mac chat continues."></div>
-        <span class="mo-ov btn-t" style="left:75.6%;top:75.0%" data-from="78" data-to="120" aria-hidden="true">Allow</span>
-        <span class="mo-ov btn-t mut" style="left:86.9%;top:75.0%" data-from="78" data-to="154" aria-hidden="true">Deny</span>
       </div>
       <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="72">The agent asks to edit a file</span><span class="mo-cap" data-from="72" data-to="125">Tap Allow on your phone</span><span class="mo-cap" data-from="125">The Mac gets the answer and carries on</span></figcaption>
     </figure>
@@ -229,15 +227,10 @@ footer a:hover{color:var(--ink)}
       <p class="sub">Everyone follows the same session. Give each person Can work or Can watch. One Allow answers for everyone.</p>
       <a class="mo-link" href="/multiplayer">Multiplayer <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
     </div>
-    <figure class="mo-fig" data-lottie="/assets/lottie/multiplayer.json">
+    <figure class="mo-fig" data-scene="/assets/scenes/multiplayer.html" data-end="7.4">
       <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="Two teammates, a Claude Code agent and a bot share one chat thread. One Allow answers a permission card for all."></div>
-        <span class="mo-ov l" style="left:18.8%;top:26.1%" data-from="44" aria-hidden="true">Priya</span>
-        <span class="mo-ov l" style="left:18.8%;top:40.0%" data-from="70" aria-hidden="true">Claude Code</span>
-        <span class="mo-ov l" style="left:18.8%;top:53.9%" data-from="100" aria-hidden="true">Deepak</span>
-        <span class="mo-ov l" style="left:18.8%;top:67.8%" data-from="140" aria-hidden="true">Review bot</span>
-        <span class="mo-ov l" style="left:13.0%;top:85.8%" data-from="182" aria-hidden="true">Allow Edit?</span>
       </div>
-      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="40">Teammates join the session</span><span class="mo-cap" data-from="40" data-to="130">Everyone sees the same chat, live</span><span class="mo-cap" data-from="130" data-to="176">A bot can join too</span><span class="mo-cap" data-from="176">One Allow answers for all</span></figcaption>
+      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="60">Teammates join the session</span><span class="mo-cap" data-from="60" data-to="90">Everyone sees the same chat, live</span><span class="mo-cap" data-from="90" data-to="126">A bot can join too</span><span class="mo-cap" data-from="126">One Allow answers for all</span></figcaption>
     </figure>
   </div>
 </section>
@@ -248,15 +241,12 @@ footer a:hover{color:var(--ink)}
           <span class="badge">Auto routing · Preview</span>
           <span class="avail-note">Upcoming release. Availability depends on which release includes it.</span>
         </div>
-        <h2 class="h2" id="auto-h">Route tasks across Claude Code and Codex <em>automatically.</em></h2>
-        <p class="sub">Turn Auto on in a direct chat. ctrl+all then picks one verified Claude Code or Codex destination for each send. You can see why, change it, or stop it.</p>
+        <h2 class="h2" id="auto-h">Route tasks across your coding agents <em>automatically.</em></h2>
+        <p class="sub">Turn Auto on in a direct chat. ctrl+all then picks one verified agent for each send. You can see why, change it, or stop it.</p>
 
         <div class="mo-inset">
-    <figure class="mo-fig" data-lottie="/assets/lottie/automatic-routing.json">
+    <figure class="mo-fig" data-scene="/assets/scenes/automatic-routing.html" data-end="8.2">
       <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="A message reaches the router. It picks Codex for a review task, then Claude Code for the next message."></div>
-        <span class="mo-ov eng" style="left:82.5%;top:26.7%" aria-hidden="true"><img src="assets/logos/claude.svg" width="28" height="28" alt="" loading="lazy">Claude Code</span>
-        <span class="mo-ov eng" style="left:82.5%;top:73.3%" aria-hidden="true"><img src="assets/logos/codex.png" width="28" height="28" alt="" loading="lazy">Codex</span>
-        <span class="mo-ov mut" style="left:44.6%;top:66.1%" aria-hidden="true">Automatic</span>
       </div>
       <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="60">You send a message</span><span class="mo-cap" data-from="60" data-to="130">Auto chose Codex for a review task</span><span class="mo-cap" data-from="130" data-to="200">Next message, next choice</span><span class="mo-cap" data-from="200">Auto chose Claude Code for a coding task</span></figcaption>
     </figure>
@@ -273,7 +263,7 @@ footer a:hover{color:var(--ink)}
             <li class="flow-step">
               <span class="step-num">02 · Decide</span>
               <strong class="step-title">Pick one verified route</strong>
-              <p>ctrl+all picks one eligible Claude Code or Codex destination on your own subscriptions. You do not choose the decision model.</p>
+              <p>ctrl+all picks one eligible agent on your own subscriptions. You do not choose the decision model.</p>
             </li>
             <li class="flow-step">
               <span class="step-num">03 · Execute</span>
@@ -304,7 +294,7 @@ footer a:hover{color:var(--ink)}
               <li>Auto routing is a preview. It is available only in a release that includes it, so check the release notes before you rely on it.</li>
               <li>Your provider plans and limits apply. Each Auto choice also uses some of your quota.</li>
               <li>Auto works in direct chats. Agent rooms, guests, bots, and automations keep manual coding agent selection.</li>
-              <li>Auto routes between Claude Code and Codex only. It does not route to other coding agents, browsers, or media tools.</li>
+              <li>Auto routes to any coding agent on your Mac. It does not route to browsers or media tools.</li>
             </ul>
           </div>
         </div>
@@ -315,16 +305,15 @@ footer a:hover{color:var(--ink)}
   <section class="mo-sec" id="f-bots" aria-labelledby="f-bots-h">
   <div class="wrap mo-grid">
     <div class="mo-copy">
+      <span class="mo-tag">Available in 1.0.39</span>
       <h2 class="h2" id="f-bots-h">Bring a bot into the chat.</h2>
       <p class="sub">Share a chat with a bot. Write to it, and its answer lands in the same chat.</p>
       <a class="mo-link" href="/bots">Bots <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
     </div>
-    <figure class="mo-fig" data-lottie="/assets/lottie/bots.json">
+    <figure class="mo-fig" data-scene="/assets/scenes/bots.html" data-end="7.2">
       <div class="mo-stage"><div class="mo-canvas" role="img" aria-label="A bot joins a shared chat and sends a message into it. You write to the bot and it answers in the chat."></div>
-        <span class="mo-ov mut" style="left:84.2%;top:46.1%" aria-hidden="true">Your bot</span>
-        <span class="mo-ov pill" style="left:32.9%;top:61.1%" data-from="150" aria-hidden="true">Available in 1.0.39</span>
       </div>
-      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="60">Share a chat with a bot</span><span class="mo-cap" data-from="60" data-to="150">The bot reads it and sends into it</span><span class="mo-cap" data-from="150">You write to the bot, it answers in the chat</span></figcaption>
+      <figcaption class="mo-caps"><span class="mo-cap" data-from="0" data-to="60">Share a chat with a bot</span><span class="mo-cap" data-from="60" data-to="117">The bot reads it and sends into it</span><span class="mo-cap" data-from="117">You write to the bot, it answers in the chat</span></figcaption>
     </figure>
   </div>
 </section>
@@ -429,7 +418,7 @@ footer a:hover{color:var(--ink)}
         </article>
         <article class="feat-card">
           <h3><a href="/automatic-routing">Automatic routing</a></h3>
-          <p>A Preview that chooses between Claude Code and Codex for each message. Other coding agents stay manual.</p>
+          <p>A Preview that chooses a coding agent for each message.</p>
         </article>
         <article class="feat-card">
           <h3><a href="/bots">Bots</a></h3>

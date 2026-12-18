@@ -1,14 +1,13 @@
-/* Lottie stages. Each .mo-fig[data-lottie] loads its JSON and the pinned lottie-web light player only when it
+/* Feature scenes. Each .mo-fig[data-scene] fetches its scene (plain HTML; the CSS is in motion.css) when it
    scrolls near the viewport, plays while it is on screen, and pauses when it is not. data-from / data-to on
-   overlays and captions are frame numbers. With prefers-reduced-motion the animation shows its last frame and
-   every caption stays visible as a plain list. */
+   captions are frames at 30 per second; data-end is the length of the scene in seconds. With
+   prefers-reduced-motion the scene shows its last frame and every caption stays visible as a plain list. */
 (function () {
-  var figs = document.querySelectorAll('.mo-fig[data-lottie]');
+  var figs = document.querySelectorAll('.mo-fig[data-scene]');
   var secs = document.querySelectorAll('.mo-sec .mo-copy, .mo-sec .mo-fig');
   if (!figs.length && !secs.length) return;
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var PLAYER = '/assets/vendor/lottie_light-5.12.2.min.js';
-  var MAX_PLAYS = 3, REST_MS = 2600;
+  var MAX_PLAYS = 3, REST_MS = 2600, FPS = 30;
 
   /* entrance: fade and rise once. Elements start visible without JS (the hidden state hangs off .js-mo). */
   if (!reduce && 'IntersectionObserver' in window) {
@@ -18,74 +17,93 @@
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     secs.forEach(function (el) { rio.observe(el); });
   }
-  if (!figs.length || !('IntersectionObserver' in window)) return;
+  if (!figs.length || !('IntersectionObserver' in window) || !window.fetch) return;
+  var canPath = window.CSS && CSS.supports && CSS.supports('offset-path', "path('M 0 0')");
 
-  var playerPromise = null;
-  function loadPlayer() {
-    if (window.lottie) return Promise.resolve(window.lottie);
-    if (playerPromise) return playerPromise;
-    playerPromise = new Promise(function (ok, fail) {
-      var s = document.createElement('script');
-      s.src = PLAYER; s.async = true;
-      s.onload = function () { ok(window.lottie); };
-      s.onerror = fail;
-      document.head.appendChild(s);
+  /* where an element sits in its scene: offsets ignore the transforms the scene animates */
+  function at(sc, el, fx, fy) {
+    var x = el.offsetWidth * fx, y = el.offsetHeight * fy;
+    for (; el && el !== sc; el = el.offsetParent) { x += el.offsetLeft; y += el.offsetTop; }
+    return [x, y];
+  }
+  /* aim the cursors, taps and light beams at what they point to */
+  function layout(sc) {
+    sc.querySelectorAll('[data-at]').forEach(function (el) {
+      var t = sc.querySelector(el.getAttribute('data-at'));
+      if (!t) return;
+      var p = at(sc, t, 0.5, 0.5);
+      el.style.setProperty('--tx', p[0] + 'px'); el.style.setProperty('--ty', p[1] + 'px');
     });
-    return playerPromise;
+    sc.querySelectorAll('[data-beam]').forEach(function (b) {
+      var q = b.getAttribute('data-beam').split('|'), from = sc.querySelector(q[0]), to = sc.querySelector(q[1]);
+      if (!canPath || !from || !to) { b.style.display = 'none'; return; }
+      var a = at(sc, from, 0.5, 0.5), z = at(sc, to, 0.72, 0.5), k = sc.offsetWidth / 960;
+      var d = 'M ' + a[0] + ' ' + a[1] + ' C ' + (a[0] - 30 * k) + ' ' + (a[1] - 170 * k) + ', ' + (z[0] + 90 * k) + ' ' + (z[1] - 150 * k) + ', ' + z[0] + ' ' + z[1];
+      b.style.offsetPath = "path('" + d + "')";
+      var trail = sc.querySelector(b.getAttribute('data-trail')), flash = sc.querySelector(b.getAttribute('data-flash'));
+      if (trail) trail.setAttribute('d', d);
+      if (flash) { flash.style.left = (z[0] - flash.offsetWidth / 2) + 'px'; flash.style.top = (z[1] - flash.offsetHeight / 2) + 'px'; }
+    });
   }
 
   function setup(fig) {
     var stage = fig.querySelector('.mo-stage'), host = fig.querySelector('.mo-canvas');
-    var timed = fig.querySelectorAll('[data-from]');
-    var state = { anim: null, visible: false, plays: 0, timer: 0, finished: false };
+    var timed = fig.querySelectorAll('[data-from]'), end = (+fig.getAttribute('data-end') || 8) * 1000;
+    var st = { sc: null, visible: false, running: false, plays: 0, t: 0, last: 0, raf: 0, timer: 0 };
 
-    function frame(f) {
+    function frame(ms) {
+      var f = ms * FPS / 1000;
       for (var i = 0; i < timed.length; i++) {
         var el = timed[i], from = +el.getAttribute('data-from'), to = el.hasAttribute('data-to') ? +el.getAttribute('data-to') : 1e9;
         el.classList.toggle('on', f >= from && f < to);
       }
     }
-    function start() {
-      if (!state.anim) return;
-      clearTimeout(state.timer);
-      if (state.finished) { state.finished = false; state.plays = 0; frame(0); state.anim.goToAndPlay(0, true); }
-      else state.anim.play();
+    function seek(ms) {
+      if (!st.sc.getAnimations) return;
+      st.sc.getAnimations({ subtree: true }).forEach(function (a) { a.currentTime = ms; });
+    }
+    function tick(now) {
+      st.t += now - st.last; st.last = now; frame(st.t);
+      if (st.t >= end) { stop(); rest(); return; }
+      st.raf = requestAnimationFrame(tick);
+    }
+    function play() {
+      if (!st.sc || st.running) return;
+      clearTimeout(st.timer);
+      if (st.t >= end) { st.plays = 0; st.t = 0; seek(0); frame(0); }
+      st.running = true; st.sc.classList.add('sc-play');
+      st.last = performance.now(); st.raf = requestAnimationFrame(tick);
+    }
+    function stop() {
+      st.running = false; cancelAnimationFrame(st.raf);
+      if (st.sc) st.sc.classList.remove('sc-play');
     }
     function rest() {
-      state.plays++; state.finished = true;
-      if (state.plays >= MAX_PLAYS) return;
-      state.timer = setTimeout(function () {
-        if (!state.visible) return;
+      st.plays++;
+      if (st.plays >= MAX_PLAYS) return;
+      st.timer = setTimeout(function () {
+        if (!st.visible) return;
         stage.classList.add('fade');
-        state.timer = setTimeout(function () {
-          state.finished = false; state.anim.goToAndPlay(0, true); frame(0);
-          stage.classList.remove('fade');
+        st.timer = setTimeout(function () {
+          st.t = 0; seek(0); frame(0); stage.classList.remove('fade'); play();
         }, 380);
       }, REST_MS);
     }
 
     function init() {
-      loadPlayer().then(function (lottie) {
-        var anim = lottie.loadAnimation({
-          container: host, renderer: 'svg', loop: false, autoplay: false,
-          path: fig.getAttribute('data-lottie'),
-          rendererSettings: { preserveAspectRatio: 'xMidYMid meet', progressiveLoad: false }
-        });
-        state.anim = anim;
-        anim.addEventListener('DOMLoaded', function () {
-          host.setAttribute('data-ready', ''); stage.classList.add('ready');
-          if (reduce) {
-            anim.goToAndStop(anim.totalFrames - 1, true);
-            frame(anim.totalFrames - 1);
-            return;
-          }
-          stage.classList.add('live');
-          anim.addEventListener('enterFrame', function (e) { frame(e.currentTime); });
-          anim.addEventListener('complete', rest);
-          frame(0);
-          if (state.visible) start();
-        });
-      }).catch(function () { /* player failed: the captions stay as a plain list */ });
+      fetch(fig.getAttribute('data-scene')).then(function (r) {
+        if (!r.ok) throw new Error('scene ' + r.status);
+        return r.text();
+      }).then(function (html) {
+        host.innerHTML = html; st.sc = host.firstElementChild;
+        layout(st.sc);
+        if ('ResizeObserver' in window) new ResizeObserver(function () { layout(st.sc); }).observe(stage);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { layout(st.sc); });
+        host.setAttribute('data-ready', ''); stage.classList.add('ready');
+        if (reduce) { seek(end); frame(end); return; }
+        stage.classList.add('live'); frame(0);
+        if (st.visible) play();
+      }).catch(function () { /* no scene: the captions stay as a plain list */ });
     }
 
     /* load a little before it is visible, play only while it is */
@@ -95,16 +113,16 @@
     near.observe(fig);
 
     var vis = new IntersectionObserver(function (es) {
-      state.visible = es[0].isIntersecting;
-      if (reduce || !state.anim) return;
-      if (state.visible) start(); else { state.anim.pause(); clearTimeout(state.timer); stage.classList.remove('fade'); }
+      st.visible = es[0].isIntersecting;
+      if (reduce || !st.sc) return;
+      if (st.visible) play(); else { stop(); clearTimeout(st.timer); stage.classList.remove('fade'); }
     }, { threshold: 0.35 });
     vis.observe(fig);
 
     document.addEventListener('visibilitychange', function () {
-      if (reduce || !state.anim) return;
-      if (document.hidden) { state.anim.pause(); clearTimeout(state.timer); }
-      else if (state.visible) start();
+      if (reduce || !st.sc) return;
+      if (document.hidden) { stop(); clearTimeout(st.timer); }
+      else if (st.visible) play();
     });
   }
   figs.forEach(setup);

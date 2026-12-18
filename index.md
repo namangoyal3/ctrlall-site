@@ -3,7 +3,7 @@
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## Your coding agent, now multiplayer.
 
@@ -28,39 +28,45 @@ Full support for Claude Code and Codex. Other coding agents have basic support.
 - Hermes
 - Ollama
 
-## Tap Allow from your phone.
+## Built for shared sessions.
+
+Control agents from your phone, invite your team, route tasks, and add bots.
+
+The agent asks to edit a file Tap Allow on your phone The Mac gets the answer and carries on
+
+### Tap Allow from your phone.
 
 Your Mac runs the agent. Your phone shows the same chat, so you can send a task, steer a turn or tap Allow.
 
 [Remote control](https://ctrlall.app/remote-control)
 
-The agent asks to edit a file Tap Allow on your phone The Mac gets the answer and carries on
+Teammates join the session Everyone sees the same chat, live A bot can join too One Allow answers for all
 
-## Teammates and agents, one chat.
+### Teammates and agents, one chat.
 
 Everyone follows the same session. Give each person Can work or Can watch. One Allow answers for everyone.
 
 [Multiplayer](https://ctrlall.app/multiplayer)
 
-Teammates join the session Everyone sees the same chat, live A bot can join too One Allow answers for all
+You send a message Auto chose Codex for a review task Next message, next choice Auto chose Claude Code for a coding task
+
+### Let ctrl+all pick the coding agent.
 
 Preview · off by default
 
-## Let ctrl+all pick the coding agent.
-
-Automatic is a Preview for direct chats. It picks Claude Code or Codex for each message and tells you which one.
+Automatic is a Preview for direct chats. It picks the coding agent for each message and tells you which one.
 
 [Automatic routing](https://ctrlall.app/automatic-routing)
 
-You send a message Auto chose Codex for a review task Next message, next choice Auto chose Claude Code for a coding task
+Share a chat with a bot The bot reads it and sends into it You write to the bot, it answers in the chat
 
-## Bring a bot into the chat.
+### Bring a bot into the chat.
+
+Available in 1.0.39
 
 Share a chat with a bot. Write to it, and its answer lands in the same chat.
 
 [Bots](https://ctrlall.app/bots)
-
-Share a chat with a bot The bot reads it and sends into it You write to the bot, it answers in the chat
 
 ## Watch. Correct. Hand off.
 
@@ -71,6 +77,8 @@ Y Combinator's Fall 2026 Requests for Startups calls this Multiplayer AI: agent 
 3. **Hand off** Send an invite link. A watch link opens in any browser, no install. Goals keep building overnight.
 
 ## From a project chat to your phone.
+
+Press ctrl to light up every agent key.
 
 ### iPhone and Android
 
@@ -108,21 +116,9 @@ See available updates in Settings. Restart when your work can pause.
 
 Use installed skills and connected tools with supported assistants.
 
+**all** Every agent, every teammate, one room.
+
 Explore every capability and the upcoming Auto routing preview. [See all features](https://ctrlall.app/features).
-
-## No usage fees from us.
-
-Use your existing agent subscriptions on your Mac. ctrl+all adds no usage charges. The Mac app is free; the hosted connection server costs extra.
-
-**8** coding agents verified live
-
-**~140** operations a paired phone can call
-
-## Up in three steps.
-
-1. **Install on your Mac.** It finds the agent CLIs you already have.
-2. **Pair your phone.** Scan the QR in any phone browser. It keeps its own keys.
-3. **Invite your team.** Each teammate pairs their own phone, with a role.
 
 ## Download ctrl+all.
 
@@ -149,9 +145,23 @@ Or use the pairing link in your phone browser. Android app coming soon.
 
 Signed with an Apple Developer ID and notarized by Apple. Updates arrive in the sidebar: click "Restart to update".
 
+### Up in three steps.
+
+1. **Install on your Mac.** It finds the agent CLIs you already have.
+2. **Pair your phone.** Scan the QR in any phone browser. It keeps its own keys.
+3. **Invite your team.** Each teammate pairs their own phone, with a role.
+
 ## Free to run. Pay for the connection server.
 
 Everything on the Mac is free. Pro is the connection server we run for you.
+
+### No usage fees from us.
+
+Use your existing agent subscriptions on your Mac. ctrl+all adds no usage charges. The Mac app is free; the hosted connection server costs extra.
+
+**8** coding agents verified live
+
+**~140** operations a paired phone can call
 
 **Free** $0
 
@@ -182,6 +192,8 @@ Device collaboration works today. Paid Team subscriptions are coming soon.
 Prefer to run your own connection server? It's free and [documented](https://ctrlall.app/byo-relay).
 
 ## Questions, answered.
+
+Everything about roles, agents, relays, and privacy.
 
 ### What is ctrl+all?
 
