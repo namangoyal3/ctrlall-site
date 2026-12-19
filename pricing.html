@@ -61,6 +61,17 @@ a:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
 .cmp td{color:var(--ink-2)}
 .cmp td.us{color:var(--ink);background:color-mix(in srgb,var(--brand) 6%,transparent)}
 .cmp-scroll{overflow-x:auto;margin:0 -4px;padding:0 4px}
+/* on a phone each feature is a block and every plan is a labelled line, so no column runs off the edge */
+@media (max-width:640px){
+  .cmp,.cmp tbody,.cmp tr,.cmp tbody th{display:block;width:auto}
+  .cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .cmp tr{padding:18px 0;border-bottom:1px solid var(--line-2)}
+  .cmp tbody th{padding:0 12px 8px;border:0;font-size:17px}
+  .cmp td{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:9px 12px;border:0;border-radius:10px}
+  .cmp td::before{font-size:13px;line-height:1.67;font-weight:600;color:var(--ink-3)}
+  .cmp td.us::before{color:var(--ink)}
+  .cmp td:nth-child(2)::before{content:"Free"} .cmp td:nth-child(3)::before{content:"Pro"} .cmp td:nth-child(4)::before{content:"Team"}
+}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .doc ul{margin:12px 0 0;padding-left:20px;color:var(--ink-2)}
 .doc li{margin-top:8px;line-height:1.55}
@@ -102,9 +113,9 @@ a:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
     <h1 class="h1" id="page-h">Free to run. Pay for the connection server.</h1>
     <p class="lede">Everything on your Mac is free. Pro is the connection server we run for you. ctrl+all adds no usage charges: your agent vendor bills your own account.</p>
     <div class="body">
-<div class="cmp-scroll"><table class="cmp"><thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th><th scope="col">Team</th></tr></thead><tbody><tr><th scope="row">Price</th><td>$0</td><td>$12 a month, or $120 a year (saves $24). First 30 days free, card required</td><td class="us">$30 per seat a month, coming soon</td></tr>
-<tr><th scope="row">What you get</th><td>The Mac app, every agent, and every update; pairing on your own Wi-Fi or Tailscale network; a connection server you host and keep running</td><td>Everything in Free, plus the connection server we run for you: pair any phone in one scan, push when an agent needs your answer, no ports to open</td><td class="us">Device collaboration works today; paid Team subscriptions are coming soon</td></tr>
-<tr><th scope="row">Token charges</th><td>None from ctrl+all. Agents run on the subscriptions you already pay for</td><td>None from ctrl+all</td><td class="us">None from ctrl+all</td></tr>
+<div class="cmp-scroll"><table class="cmp"><thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th><th scope="col">Team</th></tr></thead><tbody><tr><th scope="row">Price</th><td>$0</td><td class="us">$12 a month, or $120 a year (saves $24). First 30 days free, card required</td><td>$30 per seat a month, coming soon</td></tr>
+<tr><th scope="row">What you get</th><td>The Mac app, every agent, and every update; pairing on your own Wi-Fi or Tailscale network; a connection server you host and keep running</td><td class="us">Everything in Free, plus the connection server we run for you: pair any phone in one scan, push when an agent needs your answer, no ports to open</td><td>Device collaboration works today; paid Team subscriptions are coming soon</td></tr>
+<tr><th scope="row">Token charges</th><td>None from ctrl+all. Agents run on the subscriptions you already pay for</td><td class="us">None from ctrl+all</td><td>None from ctrl+all</td></tr>
 </tbody></table></div>
 <h2>Which one do you need?</h2>
 <ul><li><b>Free</b> if you are happy to run your own connection server, documented at <a href="/byo-relay">Run your own relay</a>.</li>

@@ -35,3 +35,8 @@
   menu.addEventListener('toggle', function (e) { menuBtn.setAttribute('aria-expanded', e.newState === 'open' ? 'true' : 'false'); });
   menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.hidePopover(); });
 })();
+
+/* a box that scrolls sideways (wide table, code block) must be reachable by keyboard; Safari does not do it alone */
+document.querySelectorAll('main pre, main .tbl, main .cmp-scroll').forEach(function (box) {
+  if (box.scrollWidth > box.clientWidth) box.tabIndex = 0;
+});

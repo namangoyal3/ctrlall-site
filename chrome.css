@@ -32,6 +32,9 @@
 .btn:hover{transform:translateY(-1px);filter:brightness(1.06)} .btn:active{transform:translateY(1px) scale(.98)} .btn[disabled]{opacity:.6;cursor:default}
 .btn-dl{background:var(--brand-fill);color:var(--brand-ink-on);box-shadow:0 8px 22px -12px rgba(255,91,46,.55)}
 .btn-dl:hover{background:var(--brand-fill-hover);color:var(--brand-ink-on);filter:none}
+/* a button inside page copy keeps its own colours: the pages style .doc .body a as an underlined link */
+.doc .body a.btn{text-decoration:none}
+.doc .body a.btn-dl,.doc .body a.btn-dl:hover{color:var(--brand-ink-on)}
 .btn-2{background:var(--bg-3);color:var(--ink);border:1px solid var(--line)} .btn-2:hover{background:var(--bg-el);border-color:var(--line-hi);filter:none}
 .btn:focus-visible,.nav a:focus-visible,.nav button:focus-visible,.nav-menu a:focus-visible,.foot a:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
 
@@ -55,6 +58,11 @@
 .theme-btn,.menu-btn{width:36px;height:36px;border-radius:var(--r-pill);border:1px solid var(--line);background:transparent;
   color:var(--ink-2);display:grid;place-items:center;cursor:pointer;padding:0;flex:none;font:inherit;
   transition:background .2s,color .2s,border-color .2s,transform .2s var(--ease)}
+/* 44px touch area around the 36px controls; the gap between them is 8px, so the areas meet and do not overlap */
+.theme-btn,.menu-btn,.nav-cta .btn{position:relative}
+.theme-btn::after,.menu-btn::after{content:"";position:absolute;inset:-5px}
+.nav-cta .btn::after{content:"";position:absolute;inset:-4px}
+.nav .brand{padding-block:9px}
 .theme-btn:hover,.menu-btn:hover{background:var(--bg-3);color:var(--ink);border-color:var(--line-hi)}
 .theme-btn:active,.menu-btn:active{transform:scale(.94)}
 .theme-btn svg,.menu-btn svg{width:16px;height:16px}
@@ -105,5 +113,7 @@
   .foot .wrap{width:min(var(--w),100% - 28px)}
   .foot ul a{padding:10px 0;font-size:15px}
 }
+/* the comparison tables fit the narrowest phones without a sideways scroll */
+@media (max-width:360px){.doc .cmp th,.doc .cmp td{padding:10px 7px;font-size:14px;overflow-wrap:anywhere}}
 /* the phone menu carries Download on the narrowest phones */
 @media (max-width:400px){.nav-cta .btn-dl{display:none}}
