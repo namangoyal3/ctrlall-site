@@ -91,8 +91,11 @@
     }
 
     function init() {
-      fetch(fig.getAttribute('data-scene')).then(function (r) {
+      var src = fig.getAttribute('data-scene');
+      if (!/^\/assets\/scenes\/[a-z0-9-]+\.html$/.test(src)) return; // only our own scene files
+      fetch(src).then(function (r) {
         if (!r.ok) throw new Error('scene ' + r.status);
+        if ((r.headers.get('content-type') || '').indexOf('text/html') !== 0) throw new Error('scene type');
         return r.text();
       }).then(function (html) {
         host.innerHTML = html; st.sc = host.firstElementChild;

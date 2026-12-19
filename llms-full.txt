@@ -961,3 +961,177 @@ ctrl+all runs the agent CLIs you already pay for, on your own Mac, and adds no t
 [Download ctrl+all for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
 
 We checked the Conductor facts on 6 December 2026 against [conductor.build](https://www.conductor.build), its [documentation](https://www.conductor.build/llms-full.txt) and its privacy notice. Something out of date? Write to [support@ctrlall.app](mailto:support@ctrlall.app) and we will fix it.
+
+---
+<!-- source: https://ctrlall.app/pricing -->
+[Back to ctrl+all](https://ctrlall.app/)
+
+## Free to run. Pay for the connection server.
+
+Everything on your Mac is free. Pro is the connection server we run for you. ctrl+all adds no usage charges: your agent vendor bills your own account.
+
+|  | Free | Pro | Team |
+| --- | --- | --- | --- |
+| Price | $0 | $12 a month, or $120 a year (saves $24). First 30 days free, card required | $30 per seat a month, coming soon |
+| --- | --- | --- | --- |
+| What you get | The Mac app, every agent, and every update; pairing on your own Wi-Fi or Tailscale network; a connection server you host and keep running | Everything in Free, plus the connection server we run for you: pair any phone in one scan, push when an agent needs your answer, no ports to open | Device collaboration works today; paid Team subscriptions are coming soon |
+| --- | --- | --- | --- |
+| Token charges | None from ctrl+all. Agents run on the subscriptions you already pay for | None from ctrl+all | None from ctrl+all |
+| --- | --- | --- | --- |
+
+## Which one do you need?
+
+- **Free** if you are happy to run your own connection server, documented at [Run your own relay](https://ctrlall.app/byo-relay).
+- **Pro** if you want to pair a phone from anywhere with one scan and get a push when an agent needs your answer.
+
+Pro is $12/month or $120/year in US dollars. Regional prices, taxes, and currency fees appear at checkout. The Mac app needs macOS 14.5 or later and runs on Apple silicon and Intel. Early access is also open at [ctrlall.app/alpha](https://ctrlall.app/alpha).
+
+[Start 30 days free, yearly](https://ctrlall.app/buy/yearly) or [start monthly](https://ctrlall.app/buy/monthly).
+
+[Download ctrl+all for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
+
+Prices as listed on ctrlall.app on 18 December 2026. Questions: [support@ctrlall.app](mailto:support@ctrlall.app).
+
+---
+<!-- source: https://ctrlall.app/faq -->
+[Back to ctrl+all](https://ctrlall.app/)
+
+## Questions, answered.
+
+Phone control, multiplayer sessions, routing, subscriptions, encryption, pricing and alpha access.
+
+## What is ctrl+all?
+
+ctrl+all is a Mac app that runs coding agents on your Mac. The iPhone app or a paired phone browser lets you view chats, send tasks, and answer supported approval requests. Your Mac must stay awake and connected.
+
+## Can I control Claude Code or Codex from my phone?
+
+Yes. Pair your phone and you can view chats, send and steer tasks, stop a turn, and answer supported approval requests while Claude Code or Codex runs on your Mac. On iPhone, get the ctrl+all app from the App Store or open the pairing link in Safari. The Android app is coming soon; until then, open the pairing link in Chrome.
+
+## Can my team join the same agent session?
+
+Yes. One Mac runs the coding agent and the owner invites teammates. "Can watch" follows a chat; "Can work" also sends tasks and approves steps. A watch link needs no install: it opens in a browser.
+
+## Can a bot or another agent join a chat?
+
+Yes. Choose Add a bot in a chat and connect the bot. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session.
+
+## Does ctrl+all route tasks between Claude Code and Codex?
+
+Automatic routing is a Preview that chooses between Claude Code and Codex for supported tasks, with other engines manual. Availability depends on which release includes it. See the automatic routing page for the current state.
+
+## Do I need API keys, or can I use my existing subscriptions?
+
+You use your own account with each agent vendor. Claude Code and Codex run as they do in your terminal, on the subscription you already have. ctrl+all adds no usage charges and meters no tokens.
+
+## Which agents does it run?
+
+Claude Code and Codex have full support. The app also runs OpenCode, Grok, Hermes, Kimi, GitHub Copilot and a local Ollama model with basic support, labelled "Basic" in the app.
+
+## Is it end-to-end encrypted? What does the connection server see?
+
+The connection server sees connection details and message sizes. Your devices encrypt each message with end-to-end encryption, so the connection server cannot read their contents. Your agent processes and code stay on your Mac.
+
+## Can I run my own connection server?
+
+Yes, free. The ctrlall CLI ships inside the app. For a phone on your Wi-Fi or Tailscale network, the install script runs a connection server on the Mac; for a phone anywhere, put Tailscale Funnel in front of it or run ctrlall relay tunnel.
+
+## Does it work on Windows or Linux?
+
+The host app is for Mac: macOS 14.5 or later, Apple silicon and Intel. Teammates and phones join from any browser, Android or iPhone, with no app to install for a watch link.
+
+## How much does ctrl+all cost?
+
+The Mac app and a self-hosted connection server are free. Pro, the hosted relay, is $12 a month or $120 a year in US dollars, with a 30-day free trial and a card required. Taxes appear at checkout. See the pricing page.
+
+## How do I get access?
+
+Download the free Mac app, or request early access at ctrlall.app/alpha for the alpha and a seat in the testers' WhatsApp group.
+
+## Is this just ssh and tmux to my Mac?
+
+Those show one person one terminal. ctrl+all runs the agents on one Mac as a shared session: teammates join with roles, one Allow from anyone with the role answers the prompt for all, and a goal keeps building after everyone logs off.
+
+[Download ctrl+all for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
+
+Answers as of 18 December 2026. More detail on the [features page](https://ctrlall.app/features) and [pricing page](https://ctrlall.app/pricing).
+
+---
+<!-- source: https://ctrlall.app/vs/happy -->
+[Back to ctrl+all](https://ctrlall.app/)
+
+## ctrl+all and Happy.
+
+Happy puts your coding-agent sessions on your phone, free and open source. ctrl+all does phone control too, and adds the team: teammates with roles and bots in one shared session on your Mac.
+
+|  | Happy | ctrl+all |
+| --- | --- | --- |
+| What it is | A free, open-source (MIT) harness and phone app for coding agents on your computer or team server | A Mac app that runs coding agents as one shared session for a team |
+| --- | --- | --- |
+| Agents | Claude Code, Codex, Grok and Gemini, plus ACP agents | Claude Code and Codex with full support; OpenCode, Copilot, Grok, Kimi, Hermes and a local Ollama model with basic support |
+| --- | --- | --- |
+| Team | Share a server with your team: chats, bots, documents and todos, with a feed of what shipped | Invite link with a role: Can work or Can watch. Approvals go by role. A bot can join a chat |
+| --- | --- | --- |
+| On the phone | iPhone and Android apps; pair by QR code; approve, steer and start sessions | iPhone app or any phone browser, Android or iPhone; a watch link needs no install |
+| --- | --- | --- |
+| Encryption | End-to-end encrypted sessions through a relay that passes ciphertext it cannot read; self-hosting possible | End-to-end encrypted; the relay carries sealed messages it cannot read, and you can run your own relay free |
+| --- | --- | --- |
+| Routing | Switch models and effort in a chat | Automatic routing Preview chooses between Claude Code and Codex for supported tasks, on your existing subscriptions |
+| --- | --- | --- |
+| Price | Free; voice is the paid feature, with 20 free minutes every 30 days | The Mac app is free with a relay you run. The Pro relay is $12 a month or $120 a year, with 30 days free |
+| --- | --- | --- |
+
+## Choose Happy if
+
+- You want free and open source, on Mac, Windows or Linux.
+- Voice calls with your agents matter to you.
+
+## Choose ctrl+all if
+
+- Your team steers one session together, with approvals by role.
+- You want tasks routed between Claude Code and Codex subscriptions automatically.
+- Teammates join from a browser link with no app to install.
+
+Both run the agent subscriptions you already pay for and add no token charges of their own for model use.
+
+[Download ctrl+all for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
+
+Facts checked on 18 December 2026 against [happy.engineering](https://happy.engineering/mobile-app/). Something out of date? Write to [support@ctrlall.app](mailto:support@ctrlall.app) and we will fix it.
+
+---
+<!-- source: https://ctrlall.app/vs/poly -->
+[Back to ctrl+all](https://ctrlall.app/)
+
+## ctrl+all and Poly.
+
+Poly is a shared room in the browser where a team works with one AI agent in Poly’s sandboxes, models included. ctrl+all keeps the agent and your code on your Mac, on the subscriptions you already pay for.
+
+|  | Poly | ctrl+all |
+| --- | --- | --- |
+| What it is | A multiplayer AI coding workspace: a shared room in the browser, nothing to install | A Mac app that runs coding agents as one shared session for a team |
+| --- | --- | --- |
+| Where the agent runs | Poly’s per-turn sandboxes, with a git workspace behind the room | Only on your Mac. Agent processes and code stay there |
+| --- | --- | --- |
+| Models and keys | Claude, GPT, Grok and Muse included; nobody brings an API key or a subscription | Claude Code and Codex run on your existing subscriptions; no API keys, no token charges from ctrl+all |
+| --- | --- | --- |
+| Team | Any member prompts, approves a change before it happens, and gets a receipt naming who ran each turn and what it cost | Invite link with a role: Can work or Can watch. Approvals go by role. A bot can join a chat |
+| --- | --- | --- |
+| On the phone | In the browser | iPhone app or any phone browser, Android or iPhone; push when an agent needs your answer on Pro |
+| --- | --- | --- |
+| Price | Free to start; Pro $20 and Max $50 a month per person who runs the AI, watching and approving free | The Mac app is free with a relay you run. The Pro relay is $12 a month or $120 a year, with 30 days free |
+| --- | --- | --- |
+
+## Choose Poly if
+
+- You want nothing to install and no subscriptions to bring.
+- Your group includes people who do not code, steering one build in a browser room.
+
+## Choose ctrl+all if
+
+- Your repository must stay on your Mac, not in a hosted sandbox.
+- You already pay for Claude Code or Codex and want to use those subscriptions.
+- You want bots in the session and routing between engines.
+
+[Download ctrl+all for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest)
+
+Facts checked on 18 December 2026 against [usepoly.co](https://usepoly.co/what-is-poly) and its [pricing page](https://usepoly.co/pricing). Something out of date? Write to [support@ctrlall.app](mailto:support@ctrlall.app) and we will fix it.
