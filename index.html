@@ -228,6 +228,18 @@ h1,h2,h3,p,ul,ol{margin:0} ul,ol{padding:0;list-style:none}
 .mo-card .mo-link:hover{color:var(--brand)}
 .mo-card .mo-copy .mo-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
 .mo-card .mo-copy .mo-title-row .mo-tag{margin:0;flex:none}
+/* rhythm: one wide panel, two halves, one wide panel. Title sizes stay in chrome.css. */
+@media (min-width:861px){
+  .mo-card#f-remote,.mo-card#f-bots{grid-column:1/-1;padding:0;overflow:hidden}
+  .mo-card#f-remote .mo-grid,.mo-card#f-bots .mo-grid{display:grid;align-items:stretch;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+  .mo-card#f-bots .mo-grid{grid-template-columns:minmax(0,1.28fr) minmax(0,.72fr)}
+  .mo-card#f-remote .mo-copy,.mo-card#f-bots .mo-copy{margin:0;border:0;padding:clamp(28px,3.4vw,48px);justify-content:flex-end}
+  .mo-card#f-remote .mo-copy{order:0}
+  .mo-card#f-remote .mo-link,.mo-card#f-bots .mo-link{margin-top:10px}
+  .mo-card#f-remote .mo-stage,.mo-card#f-bots .mo-stage{border:0;border-radius:0}
+  .mo-card#f-remote .mo-caps,.mo-card#f-bots .mo-caps{position:absolute;left:24px;right:24px;bottom:18px;margin:0;z-index:2;--ink:#f5f5f5;--ink-3:#a3a3a3} /* the stage is dark in both themes */
+  .mo-card#f-bots .mo-title-row{flex-direction:column-reverse;align-items:flex-start}
+}
 @media (max-width:860px){
   .mo-cards{grid-template-columns:1fr}
   .mo-card{padding:18px}
