@@ -3,7 +3,7 @@
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 ## Your coding agent, now multiplayer.
 
@@ -229,7 +229,7 @@ Those show one person one terminal. ctrl+all runs the agents on one Mac as a sha
 
 ### Can a bot or another agent join a chat?
 
-Yes. Choose Add a bot in a chat and connect the bot. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session. Secrets show as \[redacted\].
+Yes. In the chat's menu, open Bots in this chat and choose Connect a bot. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session. Secrets show as \[redacted\].
 
 ### What are agent rooms?
 

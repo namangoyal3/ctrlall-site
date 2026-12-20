@@ -1,6 +1,6 @@
 # ctrl+all - full content
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
-Generated: 2026-12-19
+Generated: 2026-12-20
 
 ---
 <!-- source: https://ctrlall.app/ -->
@@ -9,7 +9,7 @@ Generated: 2026-12-19
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 ## Your coding agent, now multiplayer.
 
@@ -235,7 +235,7 @@ Those show one person one terminal. ctrl+all runs the agents on one Mac as a sha
 
 ### Can a bot or another agent join a chat?
 
-Yes. Choose Add a bot in a chat and connect the bot. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session. Secrets show as \[redacted\].
+Yes. In the chat's menu, open Bots in this chat and choose Connect a bot. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session. Secrets show as \[redacted\].
 
 ### What are agent rooms?
 
@@ -515,7 +515,7 @@ The owner stays on the Mac and decides who can do what.
 - Roles on each paired phone: "Can work" or "Can watch". The owner stays on the Mac.
 - Watch links that open on join.ctrlall.app in any browser. A link guest can ask to send messages to the one chat they watch, and you allow it at the Mac.
 - Keys, tokens, private keys and card numbers show as \[redacted\] to a link guest, a "Can watch" device or a member with limited access.
-- An access log in Settings, Advanced: who opened a link, who watched, who asked to steer, and what you decided.
+- An access log in Settings: who opened a link, who watched, who asked to steer, and what you decided.
 - Goals that keep building in their own git worktree while your Mac stays awake.
 
 ### Limits to know
@@ -532,7 +532,7 @@ The Mac app is free and needs macOS 14.5 or later. Each teammate pairs a separat
 
 [Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [All features](https://ctrlall.app/features)
 
-Add a bot to a chat with [Bots](https://ctrlall.app/bots), or use your phone alone with [Remote control](https://ctrlall.app/remote-control). Review [Privacy](https://ctrlall.app/privacy).
+Connect a bot to a chat with [Bots](https://ctrlall.app/bots), or use your phone alone with [Remote control](https://ctrlall.app/remote-control). Review [Privacy](https://ctrlall.app/privacy).
 
 ---
 <!-- source: https://ctrlall.app/automatic-routing -->
@@ -594,11 +594,11 @@ Illustration of Bot Gateway and the two-way bot connector. It is not a screensho
 
 ## Bot Gateway setup.
 
-Add a bot on the Bots page, then pick which chats it can access from the Bots button or Bots page.
+Connect a bot on the Bots page, then pick which chats it can access.
 
-1. 01 · Add **Add a bot** On the Mac, open Bots and select Connect beside the app. Send the link to the bot, then approve it when the codes match.
-2. 02 · Share **Choose a chat and a level** Use the Bots button above the message box or the Bots page to pick "Not in this chat", "Can read", or "Can read and send".
-3. 03 · Connect **Link or gateway** The bot connects over the existing Bot Gateway (MCP over HTTP with a bearer token), or opens its bot link.
+1. 01 · Connect **Connect a bot** On the Mac, open Bots, select Connect a bot and pick the app. Send the link to the bot, then approve it when the codes match.
+2. 02 · Share **Choose a chat and a level** Use the bots in the chat's header or the Bots page to pick "Not in this chat", "Can read", or "Can read and send".
+3. 03 · Join **Link or gateway** The bot connects over the existing Bot Gateway (MCP over HTTP with a bearer token), or opens its bot link.
 4. 04 · Review **See what it did** The Bots page shows what each bot did. Stop sharing or Remove takes access away.
 
 Available today
@@ -660,7 +660,7 @@ The two-way bot connector ships in ctrl+all 1.0.39. Pick which connected bots jo
 - Writing to bots works from the Mac window only, with no phone-side status for bot messages.
 - A bot cannot approve a tool step, and it does not join agent rooms.
 
-## Add a bot from the Bots page.
+## Connect a bot from the Bots page.
 
 The Mac app is free and needs macOS 14.5 or later. Bots reach your Mac through a relay you run or the hosted Pro relay.
 
@@ -1014,7 +1014,7 @@ Yes. One Mac runs the coding agent and the owner invites teammates. "Can watch" 
 
 ## Can a bot or another agent join a chat?
 
-Yes. Choose Add a bot in a chat and connect the bot. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session.
+Yes. In the chat's menu, open Bots in this chat and choose Connect a bot. It gets the same limits as a person you let steer: none of your notes, keys or ctrl+all tools, and never your own agent session.
 
 ## Does ctrl+all route tasks between Claude Code and Codex?
 
