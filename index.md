@@ -3,7 +3,7 @@
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-20
+Last updated: 2026-12-22
 
 ## Your coding agent, now multiplayer.
 

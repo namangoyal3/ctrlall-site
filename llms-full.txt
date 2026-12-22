@@ -1,6 +1,6 @@
 # ctrl+all - full content
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
-Generated: 2026-12-20
+Generated: 2026-12-22
 
 ---
 <!-- source: https://ctrlall.app/ -->
@@ -9,7 +9,7 @@ Generated: 2026-12-20
 > Your coding agent, now multiplayer. Teammates with roles and agents share one chat on your own Mac. Claude Code and Codex, from any phone. Free Mac app.
 
 Canonical: https://ctrlall.app/
-Last updated: 2026-12-20
+Last updated: 2026-12-22
 
 ## Your coding agent, now multiplayer.
 
@@ -682,7 +682,7 @@ A relay you run is yours: your machine or your account, your logs, no bill from 
 
 ## Connect a relay you already run
 
-The CLI ships inside the Mac app. Open Terminal and set a short name for this session:
+The [command line](https://ctrlall.app/cli) is part of the Mac app. Open Terminal and set a short name for this session:
 
 ```
 alias ctrlall='/Applications/ctrl+all.app/Contents/MacOS/ctrlall'
@@ -717,6 +717,104 @@ A localhost address works only on the Mac. A LAN address needs the same network.
 For access from another network, use a reachable public relay address. Keep the relay's phone client compatible with your Mac app.
 
 For a new relay deployment or help with a tunnel, contact [support@ctrlall.app](mailto:support@ctrlall.app).
+
+Stuck? Write to [support@ctrlall.app](mailto:support@ctrlall.app).
+
+---
+<!-- source: https://ctrlall.app/cli -->
+[Back to features](https://ctrlall.app/features)
+
+## ctrl+all in Terminal.
+
+The Mac app includes a command, `ctrlall`. It starts chats, sends messages and runs goals on the same engine as the app.
+
+## Install the command
+
+Open ctrl+all on your Mac. Go to Settings, then Tools. Under Command line, click Install.
+
+If your version does not have this button, paste these lines in Terminal. Your Mac asks for your password.
+
+```
+sudo mkdir -p /usr/local/bin
+sudo ln -s '/Applications/ctrl+all.app/Contents/MacOS/ctrlall' \
+  /usr/local/bin/ctrlall
+```
+
+The command is a link to the app, so an app update also updates the command. Check that it works:
+
+```
+ctrlall doctor
+```
+
+This lists the coding agents on your Mac and shows which ones are ready. Keep ctrl+all open when you use the chat and goal commands.
+
+## Start a chat and read the answer
+
+`chat new` prints the id and the name of the new chat. Use either one in the next commands.
+
+```
+cd ~/code/my-app
+ctrlall chat new --cwd "$PWD" --provider codex "Find the slowest test"
+ctrlall chat wait <chat>
+ctrlall chat log <chat> --tail 5
+```
+
+`chat wait` stops when the agent finishes. It exits with code 3 if the agent still works when the time is up.
+
+## Send a message to a chat
+
+```
+ctrlall chat send <chat> "Now fix it and run the tests"
+ctrlall chat mode <chat> plan
+```
+
+The modes are `plan`, `ask`, `auto-edit` and `full-auto`. The message also shows in the app and on your phone.
+
+## Run a goal
+
+A goal works until your test command passes or the goal stops. It uses the quota of your own subscription.
+
+```
+ctrlall goal start --cwd "$PWD" --title "Green tests" \
+  --goal "Make every test pass" --test-cmd "npm test"
+ctrlall goal status
+```
+
+## Get two reviews of your changes
+
+`review` gives the same git diff to two agents. Both can read your files, and neither can change them.
+
+```
+ctrlall review --providers claude,codex --diff staged
+```
+
+## Use it in a script
+
+Add `--json` to a chat, goal or watch command to get JSON. `call` runs any engine operation, and `ops` lists them.
+
+```
+ctrlall watch --json
+ctrlall ops
+ctrlall call chats.list
+```
+
+**Use `call` with care.** It runs as the owner of this Mac, with the same rights as the app.
+
+## Pair a phone
+
+```
+ctrlall pair
+ctrlall devices
+ctrlall devices approve <prefix>
+```
+
+Scan the QR code with your phone. `devices` shows each phone that waits and the first characters of its key. Approve only a phone that you connected. To compare the security code, approve the phone in the app instead.
+
+## See every command
+
+```
+ctrlall --help
+```
 
 Stuck? Write to [support@ctrlall.app](mailto:support@ctrlall.app).
 

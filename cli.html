@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXNFMTE7CQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JXNFMTE7CQ');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The ctrl+all command line | ctrl+all</title>
+<script>(function(){try{var t=localStorage.getItem('ctrlall-site-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);if(t==='light'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.content='#ffffff';}}}catch(e){}})();</script>
+<meta name="description" content="Start chats, send messages and run goals from Terminal. How to install the ctrlall command, the main commands, and examples for scripts.">
+<meta property="og:title" content="The ctrl+all command line | ctrl+all">
+<meta property="og:description" content="Start chats, send messages and run goals from Terminal. How to install the ctrlall command, the main commands, and examples for scripts.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ctrlall.app/assets/og-v2.png">
+<meta property="og:image:secure_url" content="https://ctrlall.app/assets/og-v2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ctrl+all">
+<meta property="og:url" content="https://ctrlall.app/cli">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The ctrl+all command line | ctrl+all">
+<meta name="twitter:description" content="Start chats, send messages and run goals from Terminal. How to install the ctrlall command, the main commands, and examples for scripts.">
+<meta name="twitter:image" content="https://ctrlall.app/assets/og-v2.png">
+<meta name="twitter:image:alt" content="ctrl+all">
+<meta name="theme-color" content="#0b0c0e">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://ctrlall.app/cli">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5b2e'/%3E%3Cpath d='M18 38 32 24l14 14' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/chrome.css">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,p{margin:0}
+.wrap{width:min(var(--w),100% - 40px);margin-inline:auto}
+a:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+/* the document */
+.doc{padding:clamp(72px,10vw,120px) 0 clamp(96px,12vw,150px)}
+.doc .wrap{max-width:720px}
+.crumb{display:inline-block;margin-bottom:22px;font-size:14px;font-weight:500;color:var(--ink-3);transition:color .2s}
+.crumb:hover{color:var(--ink)}
+.lede{margin-top:18px;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.doc .body p{margin-top:18px;font-size:17px;line-height:1.6;color:var(--ink-2);text-wrap:pretty}
+.doc .body p b{color:var(--ink);font-weight:600}
+.doc code{font:500 .92em var(--mono);color:var(--ink);background:var(--bg-3);padding:2px 6px;border-radius:5px;white-space:nowrap}
+.doc .body{margin-top:10px;padding-top:10px;border-top:1px solid var(--line-2)}
+.doc h2{margin:32px 0 12px}
+.doc pre{margin:14px 0;padding:16px;overflow-x:auto;border:1px solid var(--line-2);border-radius:12px;background:var(--bg-2)}
+.doc pre code{padding:0;background:none;white-space:pre}
+.doc .btn{margin-top:32px}
+.fine{margin-top:28px;font-size:14px;line-height:1.5;color:var(--ink-3)}
+.fine a,.doc .body a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
+.fine a:hover,.doc .body a:hover{color:var(--brand)}
+@media (max-width:640px){
+  .doc{padding-top:56px}
+  .doc .btn{width:100%}
+  .fine a{display:inline-block;padding:10px 0;margin:-10px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="/" aria-label="ctrl+all home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M16 40 32 24l16 16" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      ctrl+all
+    </a>
+    <div class="nav-links"><a href="/features">Features</a><a href="/#how">How it works</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/#download">Download</a></div>
+    <div class="nav-cta">
+      <button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to light theme" title="Toggle theme">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
+      <button type="button" class="menu-btn" popovertarget="nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </nav>
+  <div id="nav-menu" class="nav-menu" popover>
+    <ul><li><a href="/features">Features</a></li><li><a href="/#how">How it works</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/faq">FAQ</a></li><li><a href="/#download">Download</a></li></ul>
+    <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="doc" aria-labelledby="cli-h">
+  <div class="wrap">
+    <a class="crumb" href="/features">Back to features</a>
+    <h1 class="h1" id="cli-h">ctrl+all in Terminal.</h1>
+    <p class="lede">The Mac app includes a command, <code>ctrlall</code>. It starts chats, sends messages and runs goals on the same engine as the app.</p>
+    <div class="body">
+      <h2>Install the command</h2>
+      <p>Open ctrl+all on your Mac. Go to Settings, then Tools. Under Command line, click Install.</p>
+      <p>If your version does not have this button, paste these lines in Terminal. Your Mac asks for your password.</p>
+      <pre tabindex="0"><code>sudo mkdir -p /usr/local/bin
+sudo ln -s '/Applications/ctrl+all.app/Contents/MacOS/ctrlall' \
+  /usr/local/bin/ctrlall</code></pre>
+      <p>The command is a link to the app, so an app update also updates the command. Check that it works:</p>
+      <pre tabindex="0"><code>ctrlall doctor</code></pre>
+      <p>This lists the coding agents on your Mac and shows which ones are ready. Keep ctrl+all open when you use the chat and goal commands.</p>
+
+      <h2>Start a chat and read the answer</h2>
+      <p><code>chat new</code> prints the id and the name of the new chat. Use either one in the next commands.</p>
+      <pre tabindex="0"><code>cd ~/code/my-app
+ctrlall chat new --cwd "$PWD" --provider codex "Find the slowest test"
+ctrlall chat wait &lt;chat&gt;
+ctrlall chat log &lt;chat&gt; --tail 5</code></pre>
+      <p><code>chat wait</code> stops when the agent finishes. It exits with code 3 if the agent still works when the time is up.</p>
+
+      <h2>Send a message to a chat</h2>
+      <pre tabindex="0"><code>ctrlall chat send &lt;chat&gt; "Now fix it and run the tests"
+ctrlall chat mode &lt;chat&gt; plan</code></pre>
+      <p>The modes are <code>plan</code>, <code>ask</code>, <code>auto-edit</code> and <code>full-auto</code>. The message also shows in the app and on your phone.</p>
+
+      <h2>Run a goal</h2>
+      <p>A goal works until your test command passes or the goal stops. It uses the quota of your own subscription.</p>
+      <pre tabindex="0"><code>ctrlall goal start --cwd "$PWD" --title "Green tests" \
+  --goal "Make every test pass" --test-cmd "npm test"
+ctrlall goal status</code></pre>
+
+      <h2>Get two reviews of your changes</h2>
+      <p><code>review</code> gives the same git diff to two agents. Both can read your files, and neither can change them.</p>
+      <pre tabindex="0"><code>ctrlall review --providers claude,codex --diff staged</code></pre>
+
+      <h2>Use it in a script</h2>
+      <p>Add <code>--json</code> to a chat, goal or watch command to get JSON. <code>call</code> runs any engine operation, and <code>ops</code> lists them.</p>
+      <pre tabindex="0"><code>ctrlall watch --json
+ctrlall ops
+ctrlall call chats.list</code></pre>
+      <p><b>Use <code>call</code> with care.</b> It runs as the owner of this Mac, with the same rights as the app.</p>
+
+      <h2>Pair a phone</h2>
+      <pre tabindex="0"><code>ctrlall pair
+ctrlall devices
+ctrlall devices approve &lt;prefix&gt;</code></pre>
+      <p>Scan the QR code with your phone. <code>devices</code> shows each phone that waits and the first characters of its key. Approve only a phone that you connected. To compare the security code, approve the phone in the app instead.</p>
+
+      <h2>See every command</h2>
+      <pre tabindex="0"><code>ctrlall --help</code></pre>
+    </div>
+    <p class="fine">Stuck? Write to <a href="mailto:support@ctrlall.app">support@ctrlall.app</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M16 40 32 24l16 16" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ctrl+all</a>
+        <p>Made for people who run agents. A free Mac app for Claude Code, Codex and your team.</p>
+      </div>
+      <nav class="foot-cols" aria-label="Site" style="display:contents"><div><p class="foot-h">Product</p><ul><li><a href="/features">Features</a></li><li><a href="/remote-control">Remote control</a></li><li><a href="/multiplayer">Multiplayer</a></li><li><a href="/automatic-routing">Automatic routing</a></li><li><a href="/bots">Bots</a></li><li><a href="/pricing">Pricing</a></li></ul></div><div><p class="foot-h">Compare</p><ul><li><a href="/vs/remote-control">vs Claude Code Remote Control</a></li><li><a href="/vs/conductor">vs Conductor</a></li><li><a href="/vs/happy">vs Happy</a></li><li><a href="/vs/poly">vs Poly</a></li></ul></div><div><p class="foot-h">Help</p><ul><li><a href="/faq">FAQ</a></li><li><a href="/cli" aria-current="page">Command line</a></li><li><a href="/byo-relay">Run your own relay</a></li><li><a href="/alpha">Join the alpha</a></li><li><a href="mailto:support@ctrlall.app">support@ctrlall.app</a></li></ul></div><div><p class="foot-h">Legal</p><ul><li><a href="/privacy">Privacy</a></li><li><a href="/analytics">Usage analytics</a></li></ul></div></nav>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 ctrl+all. Help: <a href="mailto:support@ctrlall.app">support@ctrlall.app</a></span>
+      <span class="tm">Claude, Codex, Gemini, Copilot, Grok, Cursor and the other names and logos on this page are trademarks of their owners. ctrl+all is not affiliated with or endorsed by them.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/chrome.js" defer></script>
+</body>
+</html>
