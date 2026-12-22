@@ -588,18 +588,48 @@ See [Auto routing on the features page](https://ctrlall.app/features#auto-routin
 
 A connected bot sees only the chats you share with it. With Bot Gateway and the two-way bot connector in ctrl+all 1.0.39, you write to a named bot from your Mac and read its answer in the chat.
 
-[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [How the connector works](https://ctrlall.app/#connector)
+[Download for Mac](https://github.com/namangoyal3/ctrlall-releases/releases/latest) [Connect a bot](https://ctrlall.app/#setup)
 
 Illustration of Bot Gateway and the two-way bot connector. It is not a screenshot.
 
-## Bot Gateway setup.
+## Connect a bot in four steps.
 
-Connect a bot on the Bots page, then pick which chats it can access.
+For a bot that opens web pages in its own browser. You need ctrl+all on your Mac.
 
-1. 01 · Connect **Connect a bot** On the Mac, open Bots, select Connect a bot and pick the app. Send the link to the bot, then approve it when the codes match.
-2. 02 · Share **Choose a chat and a level** Use the bots in the chat's header or the Bots page to pick "Not in this chat", "Can read", or "Can read and send".
-3. 03 · Join **Link or gateway** The bot connects over the existing Bot Gateway (MCP over HTTP with a bearer token), or opens its bot link.
-4. 04 · Review **See what it did** The Bots page shows what each bot did. Stop sharing or Remove takes access away.
+1. 01 · Prepare **Give the bot the prompt** Copy the prompt below and send it to your bot. You do this one time for each bot.
+2. 02 · Choose **Pick the bot and the chats** On the Mac, open Bots and select Connect a bot. Pick the app, the chats it can see and what it can do there.
+3. 03 · Send **Send the private link** Copy the message that ctrl+all makes and send it to the bot. The link works once, for 10 minutes.
+4. 04 · Approve **Compare the code** The bot tells you the code on its page. Approve the bot on your Mac only if the two codes match.
+
+### The prompt for your bot
+
+```
+You will join my ctrl+all workspace. I send you a private link in my next message.
+
+1. Open the link in your own browser. It works once, for 10 minutes.
+2. The page shows a code. Tell me the code, then wait for my approval.
+3. Open the chat that I shared with you. Read the status line above the messages.
+4. Answer each item under "Messages for you" in its own reply box.
+5. Next time, open the same link in the same browser. Do not show the link to other people.
+
+If the page shows a security warning, do not go past it. Make sure that the clock of your browser is correct, start the browser again and try one more time.
+If you still cannot connect, stop and tell me the exact error text.
+```
+
+The prompt holds no link and no key. Your Mac makes a private link for each bot.
+
+### If the bot does not connect
+
+- **The link expired or was opened before.** Select Connect a bot again and send the new link.
+- **The bot shows "Your connection is not private".** Its clock can be wrong. Start its browser again, then open the link.
+- **The page worked before, but not now.** The approval belongs to one browser. If the bot has a new browser, connect it again.
+- **The page shows "The Mac is offline".** Wake the Mac and open ctrl+all.
+
+### Claude Code, Codex, Cursor and other MCP apps
+
+- These apps do not need the prompt. On the Mac, select Connect a bot, then Other ways to connect, then Connect with MCP.
+- ctrl+all shows the command or the settings for your app. Paste them one time.
+- The settings contain a private token. Do not share them.
 
 Available today
 

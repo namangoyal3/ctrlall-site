@@ -157,6 +157,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offs
 .more a:hover{color:var(--brand)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 @media (max-width:980px){.hero-grid{grid-template-columns:1fr}}
+.prompt{margin-top:22px;border-radius:var(--r-win);background:var(--bg-2);border:1px solid var(--line);overflow:hidden}
+.prompt-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:18px 22px;border-bottom:1px solid var(--line-2)}
+.prompt pre{margin:0;padding:22px;font:500 14.5px/1.65 var(--mono);color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre:focus-visible{outline:2px solid var(--brand);outline-offset:-3px}
+.prompt-note{padding:14px 22px;border-top:1px solid var(--line-2);font-size:14.5px;color:var(--ink-2)}
+.bound-list strong{color:var(--ink);font-weight:600}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:640px){.prompt-head .btn{width:100%}}
 </style>
 </head>
 <body>
@@ -194,7 +202,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offs
         <p class="lede">A connected bot sees only the chats you share with it. With Bot Gateway and the two-way bot connector in ctrl+all 1.0.39, you write to a named bot from your Mac and read its answer in the chat.</p>
         <div class="actions">
           <a class="btn btn-dl" href="https://ctrlall.app/download">Download for Mac</a>
-          <a class="btn btn-2" href="#connector">How the connector works</a>
+          <a class="btn btn-2" href="#setup">Connect a bot</a>
         </div>
       </div>
       <figure class="fig">
@@ -204,32 +212,69 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offs
     </div>
   </section>
 
-  <section class="band" aria-labelledby="how-h">
+  <section class="band" id="setup" aria-labelledby="how-h">
     <div class="wrap">
-      <div class="sec-head"><h2 class="h2" id="how-h">Bot Gateway setup.</h2><p class="sub">Connect a bot on the Bots page, then pick which chats it can access.</p></div>
+      <div class="sec-head"><h2 class="h2" id="how-h">Connect a bot in four steps.</h2><p class="sub">For a bot that opens web pages in its own browser. You need ctrl+all on your Mac.</p></div>
       <div class="flow-wrap" style="margin-top:0">
-    <ol class="route-flow" aria-label="How it works">
+    <ol class="route-flow" aria-label="How to connect a bot">
       <li class="flow-step">
-        <span class="step-num">01 · Connect</span>
-        <strong class="step-title">Connect a bot</strong>
-        <p>On the Mac, open Bots, select Connect a bot and pick the app. Send the link to the bot, then approve it when the codes match.</p>
+        <span class="step-num">01 · Prepare</span>
+        <strong class="step-title">Give the bot the prompt</strong>
+        <p>Copy the prompt below and send it to your bot. You do this one time for each bot.</p>
       </li>
       <li class="flow-step">
-        <span class="step-num">02 · Share</span>
-        <strong class="step-title">Choose a chat and a level</strong>
-        <p>Use the bots in the chat's header or the Bots page to pick "Not in this chat", "Can read", or "Can read and send".</p>
+        <span class="step-num">02 · Choose</span>
+        <strong class="step-title">Pick the bot and the chats</strong>
+        <p>On the Mac, open Bots and select Connect a bot. Pick the app, the chats it can see and what it can do there.</p>
       </li>
       <li class="flow-step">
-        <span class="step-num">03 · Join</span>
-        <strong class="step-title">Link or gateway</strong>
-        <p>The bot connects over the existing Bot Gateway (MCP over HTTP with a bearer token), or opens its bot link.</p>
+        <span class="step-num">03 · Send</span>
+        <strong class="step-title">Send the private link</strong>
+        <p>Copy the message that ctrl+all makes and send it to the bot. The link works once, for 10 minutes.</p>
       </li>
       <li class="flow-step">
-        <span class="step-num">04 · Review</span>
-        <strong class="step-title">See what it did</strong>
-        <p>The Bots page shows what each bot did. Stop sharing or Remove takes access away.</p>
+        <span class="step-num">04 · Approve</span>
+        <strong class="step-title">Compare the code</strong>
+        <p>The bot tells you the code on its page. Approve the bot on your Mac only if the two codes match.</p>
       </li>
     </ol>
+      </div>
+      <div class="prompt">
+        <div class="prompt-head">
+          <h3 id="prompt-h">The prompt for your bot</h3>
+          <button type="button" class="btn btn-dl" id="copy-prompt" aria-describedby="prompt-h">Copy the prompt</button>
+          <span class="sr" role="status" id="copy-status"></span>
+        </div>
+        <pre id="bot-prompt" tabindex="0" aria-labelledby="prompt-h">You will join my ctrl+all workspace. I send you a private link in my next message.
+
+1. Open the link in your own browser. It works once, for 10 minutes.
+2. The page shows a code. Tell me the code, then wait for my approval.
+3. Open the chat that I shared with you. Read the status line above the messages.
+4. Answer each item under "Messages for you" in its own reply box.
+5. Next time, open the same link in the same browser. Do not show the link to other people.
+
+If the page shows a security warning, do not go past it. Make sure that the clock of your browser is correct, start the browser again and try one more time.
+If you still cannot connect, stop and tell me the exact error text.</pre>
+        <p class="prompt-note">The prompt holds no link and no key. Your Mac makes a private link for each bot.</p>
+      </div>
+      <div class="auto-bounds">
+        <div class="bound-card">
+          <h3>If the bot does not connect</h3>
+          <ul class="bound-list">
+            <li><strong>The link expired or was opened before.</strong> Select Connect a bot again and send the new link.</li>
+            <li><strong>The bot shows "Your connection is not private".</strong> Its clock can be wrong. Start its browser again, then open the link.</li>
+            <li><strong>The page worked before, but not now.</strong> The approval belongs to one browser. If the bot has a new browser, connect it again.</li>
+            <li><strong>The page shows "The Mac is offline".</strong> Wake the Mac and open ctrl+all.</li>
+          </ul>
+        </div>
+        <div class="bound-card">
+          <h3>Claude Code, Codex, Cursor and other MCP apps</h3>
+          <ul class="bound-list">
+            <li>These apps do not need the prompt. On the Mac, select Connect a bot, then Other ways to connect, then Connect with MCP.</li>
+            <li>ctrl+all shows the command or the settings for your app. Paste them one time.</li>
+            <li>The settings contain a private token. Do not share them.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -346,5 +391,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offs
 </footer>
 
 <script src="/chrome.js" defer></script>
+<script>
+(function(){
+  var b=document.getElementById('copy-prompt'),p=document.getElementById('bot-prompt'),s=document.getElementById('copy-status');
+  function pick(){var r=document.createRange();r.selectNodeContents(p);var g=getSelection();g.removeAllRanges();g.addRange(r);p.focus();b.textContent='Press Copy on your keyboard';s.textContent='The prompt is selected. Copy it with your keyboard.';}
+  b.addEventListener('click',function(){
+    if(!navigator.clipboard)return pick();
+    navigator.clipboard.writeText(p.textContent).then(function(){b.textContent='Copied';s.textContent='Prompt copied';setTimeout(function(){b.textContent='Copy the prompt';s.textContent='';},2000);},pick);
+  });
+})();
+</script>
 </body>
 </html>
