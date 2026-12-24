@@ -1,28 +1,34 @@
 {
   "v": 1,
-  "updated": "2026-12-15",
-  "note": "The model picker in ctrl+all reads this file (core/src/model_manifest.rs). An engine listed here replaces that engine's built-in list; an engine left out keeps it. Rows need id and name; blurb is optional. local is never listed: Ollama reports its own models.",
+  "updated": "2026-12-23",
+  "note": "The model picker in ctrl+all reads this file (core/src/model_manifest.rs). When an engine's own CLI lists its models on the Mac (Codex, Claude Code, Gemini, Grok, Copilot, Cursor, OpenCode), that list decides which models show, and a row here only gives a listed id its name and blurb. For any other engine, or before its CLI answers, an engine listed here replaces that engine's built-in list; an engine left out keeps it. Rows need id and name; blurb is optional. local is never listed: Ollama reports its own models.",
   "engines": {
     "claude": [
+      { "id": "claude-opus-5-6", "name": "Claude Opus 5.6", "blurb": "Deep reasoning; complex work, long multi-file tasks and reviews" },
+      { "id": "claude-sonnet-5-6", "name": "Claude Sonnet 5.6", "blurb": "The everyday coding model; fast with strong judgement" },
       { "id": "claude-fable-5-2", "name": "Claude Fable 5.2", "blurb": "Most capable; the hardest reasoning, reviews and long multi-file work" },
-      { "id": "claude-opus-5-5", "name": "Claude Opus 5.5", "blurb": "Deep reasoning; long, multi-file tasks and reviews" },
-      { "id": "claude-opus-5-5[1m]", "name": "Claude Opus 5.5 · 1M context", "blurb": "Opus 5.5 with the 1M-token window; whole-repo reads" },
-      { "id": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5", "blurb": "The everyday coding model; fast with strong judgement" },
       { "id": "claude-haiku-5-5", "name": "Claude Haiku 5.5", "blurb": "Cheapest and quickest; small edits, questions, glue" },
+      { "id": "claude-opus-5-5", "name": "Claude Opus 5.5", "blurb": "The previous Opus; deep reasoning" },
+      { "id": "claude-opus-5-5[1m]", "name": "Claude Opus 5.5 · 1M context", "blurb": "Opus 5.5 with the 1M-token window; whole-repo reads" },
+      { "id": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5", "blurb": "The previous Sonnet; fast with strong judgement" },
       { "id": "claude-fable-5-1", "name": "Claude Fable 5.1", "blurb": "The previous Fable; still strong on hard work" }
     ],
     "codex": [
       { "id": "gpt-6.3-astra", "name": "GPT-6.3 Astra", "blurb": "OpenAI's most capable model; hard, long coding work" },
+      { "id": "gpt-6.2-astra", "name": "GPT-6.2 Astra", "blurb": "The previous Astra; complex coding and professional work" },
       { "id": "gpt-6.2-sol", "name": "GPT-6.2 Sol", "blurb": "Fast, go-to model for coding and everyday work" },
-      { "id": "gpt-6.2-astra", "name": "GPT-6.2 Astra", "blurb": "The previous Astra; still strong on complex coding" },
       { "id": "gpt-6.1-terra", "name": "GPT-6.1 Terra", "blurb": "Efficient; strong at visual understanding and computer use" },
-      { "id": "gpt-6-luna", "name": "GPT-6 Luna", "blurb": "Fast and cheap; easier tasks" }
+      { "id": "gpt-6.1-sol", "name": "GPT-6.1 Sol", "blurb": "The previous Sol; near-Astra on complex work at a lower cost" },
+      { "id": "gpt-6-astra", "name": "GPT-6 Astra", "blurb": "An older Astra; complex coding and professional work" },
+      { "id": "gpt-6-sol", "name": "GPT-6 Sol", "blurb": "Legacy model for coding and everyday work" },
+      { "id": "gpt-6-luna", "name": "GPT-6 Luna", "blurb": "Fast and cheap; easier tasks" },
+      { "id": "gpt-5.6-luna", "name": "GPT-5.6 Luna", "blurb": "Legacy fast model for simpler tasks" }
     ],
     "gemini": [
-      { "id": "gemini-3.1-pro-preview", "name": "Gemini 3.1 Pro (preview)", "blurb": "Google's strongest reasoning model" },
-      { "id": "gemini-3-flash-preview", "name": "Gemini 3 Flash (preview)", "blurb": "Fast; fine for routine edits" },
-      { "id": "gemini-2.5-pro", "name": "Gemini 2.5 Pro", "blurb": "Previous generation; stable" },
-      { "id": "gemini-2.5-flash", "name": "Gemini 2.5 Flash", "blurb": "Previous generation; fast and cheap" }
+      { "id": "auto", "name": "Auto", "blurb": "Gemini CLI picks the model for each task" },
+      { "id": "gemini-2.5-pro", "name": "Gemini 2.5 Pro", "blurb": "The Pro model; deeper reasoning for harder work" },
+      { "id": "gemini-3.5-flash", "name": "Gemini 3.5 Flash", "blurb": "Fast; fine for routine edits" },
+      { "id": "gemini-3.1-flash-lite", "name": "Gemini 3.1 Flash Lite", "blurb": "Fastest and cheapest; small edits" }
     ]
   }
 }

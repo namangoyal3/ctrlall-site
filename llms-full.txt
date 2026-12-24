@@ -778,7 +778,33 @@ ctrlall doctor
 
 This lists the coding agents on your Mac and shows which ones are ready. Keep ctrl+all open when you use the chat and goal commands.
 
-## Start a chat and read the answer
+## Chat in Terminal
+
+Go to your project and type `ctrlall`. A chat opens in this folder. It is the same chat as in the app and on your phone.
+
+```
+cd ~/code/my-app
+ctrlall
+```
+
+When the agent asks for permission, answer in the same window. Type `/` to see the commands. `ctrlall --continue` opens the last chat of the folder again.
+
+## Work with several agents and bots
+
+Start a message with a name. If the agent is not in the chat, ctrl+all adds it.
+
+```
+@codex review this change
+@all what did we miss?
+@muse is this text clear?
+ask codex to check the tests
+```
+
+Each answer shows under a name. ctrl+all asks you before a bot joins, and says what the bot can read. It also asks before it acts on plain words, as in the last line.
+
+Codex can read and review in a chat that it joins this way, but it cannot change files there. To let it change files, open its own chat with `/chats`.
+
+## Start a chat from a script
 
 `chat new` prints the id and the name of the new chat. Use either one in the next commands.
 
