@@ -110,7 +110,7 @@ td code{white-space:normal}
     <h1 class="h1" id="pv-h">Privacy.</h1>
     <p class="lede">Your agents, chats and code stay on your Mac. This page lists everything else: what leaves your Mac or this website, where it goes, and how to turn it off.</p>
     <div class="body">
-      <p>Last updated 12 November 2026. &quot;We&quot; means the people who make ctrl+all.</p>
+      <p>Last updated 25 December 2026. &quot;We&quot; means the people who make ctrl+all.</p>
 
       <h2>The short version</h2>
       <div class="tbl"><table class="stack">
@@ -123,7 +123,8 @@ td code{white-space:normal}
 <tr><td>Update checks</td><td>GitHub</td><td>None needed: no id is sent.</td></tr>
 <tr><td>Google sign-in on a paired phone</td><td>Your Mac</td><td>Optional.</td></tr>
 <tr><td>Google sign-in to download</td><td>ctrlall.app and our release-news list</td><td>Download from GitHub instead.</td></tr>
-<tr><td>Pro payments</td><td>Dodo Payments, and a licence record on ctrlall.app</td><td>Only if you buy Pro.</td></tr>
+<tr><td>Pro account and payments</td><td>Dodo Payments, and an account record on ctrlall.app that holds your email address</td><td>Only if you sign in for Pro.</td></tr>
+<tr><td>Notifications on your phone or Watch</td><td>The push service of your browser maker, or Apple</td><td>Turn off notifications. They never hold chat text.</td></tr>
 <tr><td>Alpha signup form</td><td>ctrlall.app, kept on Cloudflare</td><td>Optional. Ask us to delete it.</td></tr>
 <tr><td>Visits to this website</td><td>Google Analytics</td><td>Block it in your browser. The site still works.</td></tr>
 </tbody>
@@ -169,15 +170,29 @@ td code{white-space:normal}
       <p><b>Alpha signup.</b> The form at <code>ctrlall.app/alpha</code> collects your name, email address, WhatsApp number, LinkedIn profile URL, the optional note about what you will use ctrl+all for, and the campaign tags of the link you came from (for example <code>utm_source=linkedin</code>) with the website you came from. We use them to review requests and to invite approved testers to the WhatsApp group. If you tick &quot;Email me release news&quot;, we also add your email address to the release-news list; otherwise we do not. The page sets no cookies and does not load Google Analytics. We keep the request on Cloudflare. To delete it, write to <a href="mailto:support@ctrlall.app">support@ctrlall.app</a> from the address you used.</p>
       <p><b>Site counts.</b> The site counts a few events, such as a press of the download button or a visit through a campaign link (<code>ctrlall.app/r/&lt;channel&gt;</code>, which stores only the channel name), in Cloudflare Workers Analytics Engine. They hold no visitor id. Some may be copied to Google Analytics.</p>
 
-      <h2>Pro payments</h2>
-      <p>Dodo Payments runs the Pro checkout. Your card details go to Dodo, never to us. When you pay, Dodo sends us a notice of the payment. From it we use your email address, your payment or subscription id, the plan and the date you have paid through. Dodo&apos;s privacy policy covers the checkout.</p>
-      <p>We keep a licence record on Cloudflare: the licence id, your key, the plan, the Dodo id, the dates, and a salted hash of your email address. The record does not hold the address itself. We email your key to you through Resend, our email service.</p>
+      <h2>Notifications</h2>
+      <p>If you turn on notifications on a paired phone, your Mac sends them through the push service of your phone&apos;s browser maker, for example Apple or Google. The content is encrypted for your phone. It holds only internal ids and a time, never chat text. The push service sees that a notification was sent, when, and your phone&apos;s push address.</p>
+      <p>If you turn on Apple Watch notifications, your Mac sends the Watch&apos;s notification token to our relay, and the relay asks Apple to show one fixed sentence. It names no chat and no project.</p>
+
+      <h2>Pro account and payments</h2>
+      <p>Dodo Payments runs the Pro checkout. Your card details go to Dodo, never to us. Dodo&apos;s privacy policy covers the checkout.</p>
+      <p>When you sign in with Google for Pro, we keep an account record on Cloudflare:</p>
+      <ul>
+        <li><b>Your account:</b> your email address, your Google id and your Dodo customer id. We keep the email address in readable form, to show which account is signed in, to link your payments and to answer support requests.</li>
+        <li><b>Your Macs:</b> the public key of each Mac you attach, and when you attached or removed it.</li>
+        <li><b>Your payments:</b> the plan, the Dodo ids, the amounts, the dates, and any refund or dispute.</li>
+        <li><b>Your free trial:</b> keyed hashes of your email address, account id and Mac key, so that each person gets one trial.</li>
+      </ul>
+      <p>Older purchases with a licence key have a licence record instead: the licence id, the key, the plan, the Dodo id, the dates and a salted hash of the email address. We emailed those keys through Resend, our email service.</p>
+      <p><b>Sign-in cookies.</b> The Pro sign-in sets three cookies on ctrlall.app. One protects the sign-in itself and lasts 10 minutes. One keeps you signed in and one protects your account from forged requests; both last 7 days. None of them tracks you.</p>
+      <p><b>How long we keep it.</b> Sign-in sessions end after 7 days. We delete finished payment notices after 90 days. We keep the account and payment records until you ask us to delete them.</p>
 
       <h2>Deleting your data</h2>
       <ul>
         <li><b>On your Mac:</b> run <code>ctrlall uninstall --purge</code>. It deletes the app and <code>~/.ctrlall</code>.</li>
         <li><b>Usage counts:</b> turn them off. That stops new events and deletes the install id on your Mac. The rows already sent keep their install id and drop out after Cloudflare&apos;s three-month retention.</li>
-        <li><b>Download sign-in, release news, alpha signup and licences:</b> write to <a href="mailto:support@ctrlall.app">support@ctrlall.app</a> from the address in question. We delete the record and remove you from the list.</li>
+        <li><b>Pro account:</b> cancel the subscription first, then write to <a href="mailto:support@ctrlall.app">support@ctrlall.app</a> from the address on the account. There is no delete button yet. Dodo keeps its own payment records. We may keep the free-trial hashes, so that a trial is used once.</li>
+        <li><b>Download sign-in, release news, alpha signup and older licences:</b> write to <a href="mailto:support@ctrlall.app">support@ctrlall.app</a> from the address in question. We delete the record and remove you from the list.</li>
         <li><b>AI providers:</b> ask the provider whose account you set up. We never had that data.</li>
       </ul>
 

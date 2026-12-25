@@ -124,6 +124,12 @@ ask codex to check the tests</code></pre>
       <p>Each answer shows under a name. ctrl+all asks you before a bot joins, and says what the bot can read. It also asks before it acts on plain words, as in the last line.</p>
       <p>Codex can read and review in a chat that it joins this way, but it cannot change files there. To let it change files, open its own chat with <code>/chats</code>.</p>
 
+      <h2>List the open chats</h2>
+      <p><code>chats</code> prints one line for each open chat. The line shows the name, the title, the mode, and idle or running.</p>
+      <pre tabindex="0"><code>ctrlall chats
+ctrlall version</code></pre>
+      <p><code>version</code> prints the version and the commit of this command. <code>ctrlall --version</code> prints the same line.</p>
+
       <h2>Start a chat from a script</h2>
       <p><code>chat new</code> prints the id and the name of the new chat. Use either one in the next commands.</p>
       <pre tabindex="0"><code>cd ~/code/my-app
@@ -148,10 +154,10 @@ ctrlall goal status</code></pre>
       <pre tabindex="0"><code>ctrlall review --providers claude,codex --diff staged</code></pre>
 
       <h2>Use it in a script</h2>
-      <p>Add <code>--json</code> to a chat, goal or watch command to get JSON. <code>call</code> runs any engine operation, and <code>ops</code> lists them.</p>
+      <p>Add <code>--json</code> to a chat, goal, watch or chats command to get JSON. <code>call</code> runs any engine operation, and <code>ops</code> lists them.</p>
       <pre tabindex="0"><code>ctrlall watch --json
 ctrlall ops
-ctrlall call chats.list</code></pre>
+ctrlall chats --json</code></pre>
       <p><b>Use <code>call</code> with care.</b> It runs as the owner of this Mac, with the same rights as the app.</p>
 
       <h2>Pair a phone</h2>
